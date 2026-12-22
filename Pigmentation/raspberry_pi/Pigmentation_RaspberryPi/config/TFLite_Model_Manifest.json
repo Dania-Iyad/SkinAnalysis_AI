@@ -1,0 +1,128 @@
+[
+  {
+    "variant": "Float32",
+    "role": "PRIMARY_CANDIDATE",
+    "decision": "ACCEPT_FOR_FORMAL_PREDICTION_PARITY",
+    "filename": "Pigmentation_V4_Epoch06_Float32.tflite",
+    "path": "/kaggle/working/SmartMirror_AI/Pigmentation/04_Deployment/TFLite_Conversion/CELL_78B_Conversion_Finalization_20261128T143235_271493Z/Models/Pigmentation_V4_Epoch06_Float32.tflite",
+    "source_path": "/kaggle/working/SmartMirror_AI/Pigmentation/04_Deployment/TFLite_Conversion/CELL_78_Final_Corrected_Conversion_20261128T142933_909184Z/Models/Pigmentation_V4_Epoch06_Float32.tflite",
+    "sha256": "ffeaa803bcb8b6d0743a146b4ef8eed3ff5f8242365de20a48c797f8cff2ee9a",
+    "size_bytes": 10816760,
+    "size_mib": 10.315666198730469,
+    "input": {
+      "tensor_index": 0,
+      "tensor_name": "whole_face_rgb",
+      "shape": [
+        1,
+        224,
+        224,
+        3
+      ],
+      "dtype": "float32",
+      "pixel_range": [
+        0,
+        255
+      ]
+    },
+    "output_mapping": {
+      "classification": {
+        "tensor_index": 241,
+        "tensor_name": "Identity",
+        "shape": [
+          1,
+          1
+        ],
+        "dtype": "float32"
+      },
+      "segmentation": {
+        "tensor_index": 237,
+        "tensor_name": "Identity_1",
+        "shape": [
+          1,
+          224,
+          224,
+          1
+        ],
+        "dtype": "float32"
+      }
+    },
+    "signature_list": {},
+    "output_identification_method": "Distinct output shapes and numerical comparison",
+    "structural_checks_passed": true,
+    "structural_error": null,
+    "synthetic_tests_total": 4,
+    "synthetic_tests_passed": 4,
+    "synthetic_tests_failed": 0,
+    "synthetic_smoke_tests_passed": true,
+    "historical_failed_tests": [],
+    "historical_failure_preserved": false,
+    "eligible_for_primary_formal_parity": true,
+    "formal_prediction_parity_completed": false,
+    "actual_raspberry_pi_verified": false,
+    "production_approved": false
+  },
+  {
+    "variant": "Float16",
+    "role": "EXPERIMENTAL_ALTERNATIVE",
+    "decision": "HOLD_NUMERICAL_PARITY_FAILURE",
+    "filename": "Pigmentation_V4_Epoch06_Float16.tflite",
+    "path": "/kaggle/working/SmartMirror_AI/Pigmentation/04_Deployment/TFLite_Conversion/CELL_78B_Conversion_Finalization_20261128T143235_271493Z/Models/Pigmentation_V4_Epoch06_Float16.tflite",
+    "source_path": "/kaggle/working/SmartMirror_AI/Pigmentation/04_Deployment/TFLite_Conversion/CELL_78_Final_Corrected_Conversion_20261128T142933_909184Z/Models/Pigmentation_V4_Epoch06_Float16.tflite",
+    "sha256": "90f317ab2e107ef17ec861b07c151cd4de77ba5c4edf237c98d81c81a57fc544",
+    "size_bytes": 5499832,
+    "size_mib": 5.245048522949219,
+    "input": {
+      "tensor_index": 0,
+      "tensor_name": "whole_face_rgb",
+      "shape": [
+        1,
+        224,
+        224,
+        3
+      ],
+      "dtype": "float32",
+      "pixel_range": [
+        0,
+        255
+      ]
+    },
+    "output_mapping": {
+      "classification": {
+        "tensor_index": 382,
+        "tensor_name": "Identity",
+        "shape": [
+          1,
+          1
+        ],
+        "dtype": "float32"
+      },
+      "segmentation": {
+        "tensor_index": 378,
+        "tensor_name": "Identity_1",
+        "shape": [
+          1,
+          224,
+          224,
+          1
+        ],
+        "dtype": "float32"
+      }
+    },
+    "signature_list": {},
+    "output_identification_method": "Distinct output shapes and numerical comparison",
+    "structural_checks_passed": true,
+    "structural_error": null,
+    "synthetic_tests_total": 4,
+    "synthetic_tests_passed": 3,
+    "synthetic_tests_failed": 1,
+    "synthetic_smoke_tests_passed": false,
+    "historical_failed_tests": [
+      "black"
+    ],
+    "historical_failure_preserved": true,
+    "eligible_for_primary_formal_parity": false,
+    "formal_prediction_parity_completed": false,
+    "actual_raspberry_pi_verified": false,
+    "production_approved": false
+  }
+]

@@ -1,0 +1,191 @@
+[
+    {
+        "test_id": "PI_01",
+        "requirement": "Verify Raspberry Pi 4 hardware",
+        "responsible": "Shahd",
+        "status": "PENDING",
+        "evidence": null
+    },
+    {
+        "test_id": "PI_02",
+        "requirement": "Verify Raspberry Pi OS Trixie 64-bit",
+        "responsible": "Shahd",
+        "status": "PENDING",
+        "evidence": null
+    },
+    {
+        "test_id": "PI_03",
+        "requirement": "Verify ARM64 architecture and Python cp313",
+        "responsible": "Shahd",
+        "status": "PENDING",
+        "evidence": null
+    },
+    {
+        "test_id": "PI_04",
+        "requirement": "Verify existing unified virtual environment",
+        "responsible": "Shahd",
+        "status": "PENDING",
+        "evidence": null
+    },
+    {
+        "test_id": "PI_05",
+        "requirement": "Verify locked library versions",
+        "responsible": "Shahd",
+        "status": "PENDING",
+        "evidence": null
+    },
+    {
+        "test_id": "PI_06",
+        "requirement": "Verify package SHA256 integrity",
+        "responsible": "Shahd",
+        "status": "PENDING",
+        "evidence": null
+    },
+    {
+        "test_id": "PI_07",
+        "requirement": "Import runtime in a fresh Python process",
+        "responsible": "Shahd",
+        "status": "PENDING",
+        "evidence": null
+    },
+    {
+        "test_id": "PI_08",
+        "requirement": "Initialize actual LiteRT interpreter",
+        "responsible": "Shahd",
+        "status": "PENDING",
+        "evidence": null
+    },
+    {
+        "test_id": "PI_09",
+        "requirement": "Verify input and output tensor contracts",
+        "responsible": "Shahd",
+        "status": "PENDING",
+        "evidence": null
+    },
+    {
+        "test_id": "PI_10",
+        "requirement": "Verify numerical parity against reference tensors",
+        "responsible": "Shahd",
+        "status": "PENDING",
+        "evidence": null
+    },
+    {
+        "test_id": "PI_11",
+        "requirement": "Verify presence, count and localization parity",
+        "responsible": "Shahd",
+        "status": "PENDING",
+        "evidence": null
+    },
+    {
+        "test_id": "PI_12",
+        "requirement": "Verify RGB and BGR camera interfaces",
+        "responsible": "Shahd",
+        "status": "PENDING",
+        "evidence": null
+    },
+    {
+        "test_id": "PI_13",
+        "requirement": "Verify EXIF-corrected file interface",
+        "responsible": "Shahd",
+        "status": "PENDING",
+        "evidence": null
+    },
+    {
+        "test_id": "PI_14",
+        "requirement": "Verify safe invalid-input handling",
+        "responsible": "Shahd",
+        "status": "PENDING",
+        "evidence": null
+    },
+    {
+        "test_id": "PI_15",
+        "requirement": "Benchmark 1, 2 and 4 CPU threads",
+        "responsible": "Shahd",
+        "status": "PENDING",
+        "evidence": null
+    },
+    {
+        "test_id": "PI_16",
+        "requirement": "Verify functional parity across thread counts",
+        "responsible": "Shahd",
+        "status": "PENDING",
+        "evidence": null
+    },
+    {
+        "test_id": "PI_17",
+        "requirement": "Measure preprocessing latency",
+        "responsible": "Shahd",
+        "status": "PENDING",
+        "evidence": null
+    },
+    {
+        "test_id": "PI_18",
+        "requirement": "Measure inference latency",
+        "responsible": "Shahd",
+        "status": "PENDING",
+        "evidence": null
+    },
+    {
+        "test_id": "PI_19",
+        "requirement": "Measure postprocessing latency",
+        "responsible": "Shahd",
+        "status": "PENDING",
+        "evidence": null
+    },
+    {
+        "test_id": "PI_20",
+        "requirement": "Measure complete end-to-end latency",
+        "responsible": "Shahd",
+        "status": "PENDING",
+        "evidence": null
+    },
+    {
+        "test_id": "PI_21",
+        "requirement": "Measure process memory and CPU usage",
+        "responsible": "Shahd",
+        "status": "PENDING",
+        "evidence": null
+    },
+    {
+        "test_id": "PI_22",
+        "requirement": "Verify repeated inference stability",
+        "responsible": "Shahd",
+        "status": "PENDING",
+        "evidence": null
+    },
+    {
+        "test_id": "PI_23",
+        "requirement": "Verify fixed camera and LED lighting integration",
+        "responsible": "Shahd",
+        "status": "PENDING",
+        "evidence": null
+    },
+    {
+        "test_id": "PI_24",
+        "requirement": "Verify application JSON output",
+        "responsible": "Shahd",
+        "status": "PENDING",
+        "evidence": null
+    },
+    {
+        "test_id": "PI_25",
+        "requirement": "Verify integration with unified Smart Mirror runtime",
+        "responsible": "Shahd",
+        "status": "PENDING",
+        "evidence": null
+    },
+    {
+        "test_id": "PI_26",
+        "requirement": "Verify no raw face image is persisted or uploaded",
+        "responsible": "Shahd",
+        "status": "PENDING",
+        "evidence": null
+    },
+    {
+        "test_id": "PI_27",
+        "requirement": "Return Raspberry Pi verification report",
+        "responsible": "Shahd",
+        "status": "PENDING",
+        "evidence": null
+    }
+]

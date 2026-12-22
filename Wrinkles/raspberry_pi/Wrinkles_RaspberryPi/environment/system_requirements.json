@@ -1,0 +1,40 @@
+{
+    "target_hardware": "Raspberry Pi 4",
+    "target_os": "Raspberry Pi OS 64-bit Trixie",
+    "target_distribution": "Debian 13",
+    "architecture": "aarch64",
+    "python": "CPython 3.13.x",
+    "python_abi": "cp313",
+    "virtual_environment_required": true,
+    "python_bootstrap_packages": [
+        "python3",
+        "python3-venv",
+        "python3-pip"
+    ],
+    "native_library_candidates": [
+        "libgl1",
+        "libglib2.0-0t64",
+        "libgomp1"
+    ],
+    "camera_system_packages": [
+        "python3-picamera2",
+        "rpicam-apps"
+    ],
+    "camera_library": "Picamera2",
+    "camera_library_version": null,
+    "camera_python_access_strategy": "To be verified on target hardware",
+    "native_library_list_exhaustively_verified": false,
+    "system_packages_included_as_deb_files": false,
+    "system_package_versions_locked": false,
+    "python_wheels_available_offline": true,
+    "fully_offline_system_installation_verified": false,
+    "actual_arm64_runtime_verified": false,
+    "notes": [
+        "Python wheel dependencies were resolved offline for the requested target tags.",
+        "The cross-platform pip check is static and does not execute ARM64 binaries.",
+        "Host-dependent environment markers and native shared libraries require target checks.",
+        "Picamera2 and libcamera are OS-managed components and are not included in this wheelhouse.",
+        "Internet may still be required to install missing operating-system packages.",
+        "The actual Raspberry Pi must pass environment, shared-library, inference and camera checks."
+    ]
+}

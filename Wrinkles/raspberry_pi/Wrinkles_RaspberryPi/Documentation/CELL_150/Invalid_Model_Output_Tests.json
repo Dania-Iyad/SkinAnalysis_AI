@@ -1,0 +1,26 @@
+[
+  {
+    "test": "wrong_shape",
+    "rejected": true
+  },
+  {
+    "test": "wrong_dtype",
+    "rejected": true
+  },
+  {
+    "test": "nan_output",
+    "rejected": true
+  },
+  {
+    "test": "infinite_output",
+    "rejected": true
+  },
+  {
+    "test": "negative_probability",
+    "rejected": true
+  },
+  {
+    "test": "probability_above_one",
+    "rejected": true
+  }
+]

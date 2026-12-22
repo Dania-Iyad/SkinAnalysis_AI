@@ -1,0 +1,16 @@
+{
+  "kaggle_results_are_not_raspberry_pi_results": true,
+  "ram_measurement_is_process_level": true,
+  "ram_measurement_includes_runtime_and_dependencies": true,
+  "model_only_ram_verified": false,
+  "thermal_throttling_on_target_tested": false,
+  "camera_capture_latency_included": false,
+  "network_latency_included": false,
+  "firebase_latency_included": false,
+  "mirror_ui_latency_included": false,
+  "other_skin_models_running_concurrently": false,
+  "formal_numerical_parity_passed": false,
+  "formal_functional_parity_passed": false,
+  "clinical_validation_performed": false,
+  "fresh_independent_evaluation_performed": false
+}

@@ -1,0 +1,45 @@
+{
+  "contract_id": "WRINKLES_V3_EXPERIMENTAL_OUTPUT_CONTRACT_V1",
+  "public_fields": {
+    "wrinkles_detected": "boolean_or_null",
+    "wrinkles_measure": "number_or_null",
+    "measurement_id": "WIAR_V1",
+    "measurement_unit": "percent_of_entire_image",
+    "result_status": "string",
+    "model_version": "string",
+    "model_variant": "string",
+    "inference_ms": "number_or_null",
+    "clinically_validated": "boolean",
+    "longitudinally_validated": "boolean"
+  },
+  "current_public_output": {
+    "wrinkles_detected": null,
+    "wrinkles_measure": null,
+    "result_status": "NOT_VALIDATED",
+    "clinically_validated": false,
+    "longitudinally_validated": false
+  },
+  "supported_current_statuses": [
+    "NOT_VALIDATED",
+    "INVALID_INPUT",
+    "INFERENCE_FAILED",
+    "INVALID_MODEL_OUTPUT"
+  ],
+  "private_experimental_diagnostics": {
+    "requires_explicit_experimental_mode": true,
+    "default_enabled": false,
+    "status": "EXPERIMENTAL_NOT_VALIDATED",
+    "may_populate_public_validated_fields": false,
+    "may_trigger_medical_recommendations": false,
+    "may_trigger_improvement_tracking": false,
+    "automatic_firestore_storage_allowed": false
+  },
+  "raw_images_in_output": false,
+  "probability_maps_in_output": false,
+  "segmentation_masks_in_output": false,
+  "confidence_claimed_as_medical_certainty": false,
+  "firebase_integration_tested": false,
+  "flutter_integration_tested": false,
+  "production_approved": false,
+  "deployment_approved": false
+}

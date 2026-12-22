@@ -1,0 +1,772 @@
+[
+  {
+    "name": "Public_INFERENCE_FAILED_Example",
+    "payload": {
+      "wrinkles_detected": null,
+      "wrinkles_measure": null,
+      "measurement_id": "WIAR_V1",
+      "measurement_unit": "percent_of_entire_image",
+      "result_status": "INFERENCE_FAILED",
+      "model_version": "WRINKLES_V3_DETECTION_EXPERIMENTAL",
+      "model_variant": "TFLITE_FLOAT32",
+      "inference_ms": null,
+      "clinically_validated": false,
+      "longitudinally_validated": false
+    },
+    "expected_valid": true
+  },
+  {
+    "name": "Public_INVALID_INPUT_Example",
+    "payload": {
+      "wrinkles_detected": null,
+      "wrinkles_measure": null,
+      "measurement_id": "WIAR_V1",
+      "measurement_unit": "percent_of_entire_image",
+      "result_status": "INVALID_INPUT",
+      "model_version": "WRINKLES_V3_DETECTION_EXPERIMENTAL",
+      "model_variant": "TFLITE_FLOAT32",
+      "inference_ms": null,
+      "clinically_validated": false,
+      "longitudinally_validated": false
+    },
+    "expected_valid": true
+  },
+  {
+    "name": "Public_INVALID_MODEL_OUTPUT_Example",
+    "payload": {
+      "wrinkles_detected": null,
+      "wrinkles_measure": null,
+      "measurement_id": "WIAR_V1",
+      "measurement_unit": "percent_of_entire_image",
+      "result_status": "INVALID_MODEL_OUTPUT",
+      "model_version": "WRINKLES_V3_DETECTION_EXPERIMENTAL",
+      "model_variant": "TFLITE_FLOAT32",
+      "inference_ms": null,
+      "clinically_validated": false,
+      "longitudinally_validated": false
+    },
+    "expected_valid": true
+  },
+  {
+    "name": "Public_Not_Validated_Example",
+    "payload": {
+      "wrinkles_detected": null,
+      "wrinkles_measure": null,
+      "measurement_id": "WIAR_V1",
+      "measurement_unit": "percent_of_entire_image",
+      "result_status": "NOT_VALIDATED",
+      "model_version": "WRINKLES_V3_DETECTION_EXPERIMENTAL",
+      "model_variant": "TFLITE_FLOAT32",
+      "inference_ms": 25.0,
+      "clinically_validated": false,
+      "longitudinally_validated": false
+    },
+    "expected_valid": true
+  },
+  {
+    "name": "timing_null",
+    "payload": {
+      "wrinkles_detected": null,
+      "wrinkles_measure": null,
+      "measurement_id": "WIAR_V1",
+      "measurement_unit": "percent_of_entire_image",
+      "result_status": "NOT_VALIDATED",
+      "model_version": "WRINKLES_V3_DETECTION_EXPERIMENTAL",
+      "model_variant": "TFLITE_FLOAT32",
+      "inference_ms": null,
+      "clinically_validated": false,
+      "longitudinally_validated": false
+    },
+    "expected_valid": true
+  },
+  {
+    "name": "timing_zero",
+    "payload": {
+      "wrinkles_detected": null,
+      "wrinkles_measure": null,
+      "measurement_id": "WIAR_V1",
+      "measurement_unit": "percent_of_entire_image",
+      "result_status": "NOT_VALIDATED",
+      "model_version": "WRINKLES_V3_DETECTION_EXPERIMENTAL",
+      "model_variant": "TFLITE_FLOAT32",
+      "inference_ms": 0,
+      "clinically_validated": false,
+      "longitudinally_validated": false
+    },
+    "expected_valid": true
+  },
+  {
+    "name": "timing_integer",
+    "payload": {
+      "wrinkles_detected": null,
+      "wrinkles_measure": null,
+      "measurement_id": "WIAR_V1",
+      "measurement_unit": "percent_of_entire_image",
+      "result_status": "NOT_VALIDATED",
+      "model_version": "WRINKLES_V3_DETECTION_EXPERIMENTAL",
+      "model_variant": "TFLITE_FLOAT32",
+      "inference_ms": 25,
+      "clinically_validated": false,
+      "longitudinally_validated": false
+    },
+    "expected_valid": true
+  },
+  {
+    "name": "timing_float",
+    "payload": {
+      "wrinkles_detected": null,
+      "wrinkles_measure": null,
+      "measurement_id": "WIAR_V1",
+      "measurement_unit": "percent_of_entire_image",
+      "result_status": "NOT_VALIDATED",
+      "model_version": "WRINKLES_V3_DETECTION_EXPERIMENTAL",
+      "model_variant": "TFLITE_FLOAT32",
+      "inference_ms": 25.75,
+      "clinically_validated": false,
+      "longitudinally_validated": false
+    },
+    "expected_valid": true
+  },
+  {
+    "name": "missing_wrinkles_detected",
+    "payload": {
+      "wrinkles_measure": null,
+      "measurement_id": "WIAR_V1",
+      "measurement_unit": "percent_of_entire_image",
+      "result_status": "NOT_VALIDATED",
+      "model_version": "WRINKLES_V3_DETECTION_EXPERIMENTAL",
+      "model_variant": "TFLITE_FLOAT32",
+      "inference_ms": 25.0,
+      "clinically_validated": false,
+      "longitudinally_validated": false
+    },
+    "expected_valid": false
+  },
+  {
+    "name": "missing_wrinkles_measure",
+    "payload": {
+      "wrinkles_detected": null,
+      "measurement_id": "WIAR_V1",
+      "measurement_unit": "percent_of_entire_image",
+      "result_status": "NOT_VALIDATED",
+      "model_version": "WRINKLES_V3_DETECTION_EXPERIMENTAL",
+      "model_variant": "TFLITE_FLOAT32",
+      "inference_ms": 25.0,
+      "clinically_validated": false,
+      "longitudinally_validated": false
+    },
+    "expected_valid": false
+  },
+  {
+    "name": "missing_measurement_id",
+    "payload": {
+      "wrinkles_detected": null,
+      "wrinkles_measure": null,
+      "measurement_unit": "percent_of_entire_image",
+      "result_status": "NOT_VALIDATED",
+      "model_version": "WRINKLES_V3_DETECTION_EXPERIMENTAL",
+      "model_variant": "TFLITE_FLOAT32",
+      "inference_ms": 25.0,
+      "clinically_validated": false,
+      "longitudinally_validated": false
+    },
+    "expected_valid": false
+  },
+  {
+    "name": "missing_measurement_unit",
+    "payload": {
+      "wrinkles_detected": null,
+      "wrinkles_measure": null,
+      "measurement_id": "WIAR_V1",
+      "result_status": "NOT_VALIDATED",
+      "model_version": "WRINKLES_V3_DETECTION_EXPERIMENTAL",
+      "model_variant": "TFLITE_FLOAT32",
+      "inference_ms": 25.0,
+      "clinically_validated": false,
+      "longitudinally_validated": false
+    },
+    "expected_valid": false
+  },
+  {
+    "name": "missing_result_status",
+    "payload": {
+      "wrinkles_detected": null,
+      "wrinkles_measure": null,
+      "measurement_id": "WIAR_V1",
+      "measurement_unit": "percent_of_entire_image",
+      "model_version": "WRINKLES_V3_DETECTION_EXPERIMENTAL",
+      "model_variant": "TFLITE_FLOAT32",
+      "inference_ms": 25.0,
+      "clinically_validated": false,
+      "longitudinally_validated": false
+    },
+    "expected_valid": false
+  },
+  {
+    "name": "missing_model_version",
+    "payload": {
+      "wrinkles_detected": null,
+      "wrinkles_measure": null,
+      "measurement_id": "WIAR_V1",
+      "measurement_unit": "percent_of_entire_image",
+      "result_status": "NOT_VALIDATED",
+      "model_variant": "TFLITE_FLOAT32",
+      "inference_ms": 25.0,
+      "clinically_validated": false,
+      "longitudinally_validated": false
+    },
+    "expected_valid": false
+  },
+  {
+    "name": "missing_model_variant",
+    "payload": {
+      "wrinkles_detected": null,
+      "wrinkles_measure": null,
+      "measurement_id": "WIAR_V1",
+      "measurement_unit": "percent_of_entire_image",
+      "result_status": "NOT_VALIDATED",
+      "model_version": "WRINKLES_V3_DETECTION_EXPERIMENTAL",
+      "inference_ms": 25.0,
+      "clinically_validated": false,
+      "longitudinally_validated": false
+    },
+    "expected_valid": false
+  },
+  {
+    "name": "missing_inference_ms",
+    "payload": {
+      "wrinkles_detected": null,
+      "wrinkles_measure": null,
+      "measurement_id": "WIAR_V1",
+      "measurement_unit": "percent_of_entire_image",
+      "result_status": "NOT_VALIDATED",
+      "model_version": "WRINKLES_V3_DETECTION_EXPERIMENTAL",
+      "model_variant": "TFLITE_FLOAT32",
+      "clinically_validated": false,
+      "longitudinally_validated": false
+    },
+    "expected_valid": false
+  },
+  {
+    "name": "missing_clinically_validated",
+    "payload": {
+      "wrinkles_detected": null,
+      "wrinkles_measure": null,
+      "measurement_id": "WIAR_V1",
+      "measurement_unit": "percent_of_entire_image",
+      "result_status": "NOT_VALIDATED",
+      "model_version": "WRINKLES_V3_DETECTION_EXPERIMENTAL",
+      "model_variant": "TFLITE_FLOAT32",
+      "inference_ms": 25.0,
+      "longitudinally_validated": false
+    },
+    "expected_valid": false
+  },
+  {
+    "name": "missing_longitudinally_validated",
+    "payload": {
+      "wrinkles_detected": null,
+      "wrinkles_measure": null,
+      "measurement_id": "WIAR_V1",
+      "measurement_unit": "percent_of_entire_image",
+      "result_status": "NOT_VALIDATED",
+      "model_version": "WRINKLES_V3_DETECTION_EXPERIMENTAL",
+      "model_variant": "TFLITE_FLOAT32",
+      "inference_ms": 25.0,
+      "clinically_validated": false
+    },
+    "expected_valid": false
+  },
+  {
+    "name": "invalid_wrinkles_detected_0",
+    "payload": {
+      "wrinkles_detected": true,
+      "wrinkles_measure": null,
+      "measurement_id": "WIAR_V1",
+      "measurement_unit": "percent_of_entire_image",
+      "result_status": "NOT_VALIDATED",
+      "model_version": "WRINKLES_V3_DETECTION_EXPERIMENTAL",
+      "model_variant": "TFLITE_FLOAT32",
+      "inference_ms": 25.0,
+      "clinically_validated": false,
+      "longitudinally_validated": false
+    },
+    "expected_valid": false
+  },
+  {
+    "name": "invalid_wrinkles_detected_1",
+    "payload": {
+      "wrinkles_detected": false,
+      "wrinkles_measure": null,
+      "measurement_id": "WIAR_V1",
+      "measurement_unit": "percent_of_entire_image",
+      "result_status": "NOT_VALIDATED",
+      "model_version": "WRINKLES_V3_DETECTION_EXPERIMENTAL",
+      "model_variant": "TFLITE_FLOAT32",
+      "inference_ms": 25.0,
+      "clinically_validated": false,
+      "longitudinally_validated": false
+    },
+    "expected_valid": false
+  },
+  {
+    "name": "invalid_wrinkles_detected_2",
+    "payload": {
+      "wrinkles_detected": "false",
+      "wrinkles_measure": null,
+      "measurement_id": "WIAR_V1",
+      "measurement_unit": "percent_of_entire_image",
+      "result_status": "NOT_VALIDATED",
+      "model_version": "WRINKLES_V3_DETECTION_EXPERIMENTAL",
+      "model_variant": "TFLITE_FLOAT32",
+      "inference_ms": 25.0,
+      "clinically_validated": false,
+      "longitudinally_validated": false
+    },
+    "expected_valid": false
+  },
+  {
+    "name": "invalid_wrinkles_measure_3",
+    "payload": {
+      "wrinkles_detected": null,
+      "wrinkles_measure": 0,
+      "measurement_id": "WIAR_V1",
+      "measurement_unit": "percent_of_entire_image",
+      "result_status": "NOT_VALIDATED",
+      "model_version": "WRINKLES_V3_DETECTION_EXPERIMENTAL",
+      "model_variant": "TFLITE_FLOAT32",
+      "inference_ms": 25.0,
+      "clinically_validated": false,
+      "longitudinally_validated": false
+    },
+    "expected_valid": false
+  },
+  {
+    "name": "invalid_wrinkles_measure_4",
+    "payload": {
+      "wrinkles_detected": null,
+      "wrinkles_measure": 15.5,
+      "measurement_id": "WIAR_V1",
+      "measurement_unit": "percent_of_entire_image",
+      "result_status": "NOT_VALIDATED",
+      "model_version": "WRINKLES_V3_DETECTION_EXPERIMENTAL",
+      "model_variant": "TFLITE_FLOAT32",
+      "inference_ms": 25.0,
+      "clinically_validated": false,
+      "longitudinally_validated": false
+    },
+    "expected_valid": false
+  },
+  {
+    "name": "invalid_wrinkles_measure_5",
+    "payload": {
+      "wrinkles_detected": null,
+      "wrinkles_measure": -1,
+      "measurement_id": "WIAR_V1",
+      "measurement_unit": "percent_of_entire_image",
+      "result_status": "NOT_VALIDATED",
+      "model_version": "WRINKLES_V3_DETECTION_EXPERIMENTAL",
+      "model_variant": "TFLITE_FLOAT32",
+      "inference_ms": 25.0,
+      "clinically_validated": false,
+      "longitudinally_validated": false
+    },
+    "expected_valid": false
+  },
+  {
+    "name": "invalid_clinically_validated_6",
+    "payload": {
+      "wrinkles_detected": null,
+      "wrinkles_measure": null,
+      "measurement_id": "WIAR_V1",
+      "measurement_unit": "percent_of_entire_image",
+      "result_status": "NOT_VALIDATED",
+      "model_version": "WRINKLES_V3_DETECTION_EXPERIMENTAL",
+      "model_variant": "TFLITE_FLOAT32",
+      "inference_ms": 25.0,
+      "clinically_validated": true,
+      "longitudinally_validated": false
+    },
+    "expected_valid": false
+  },
+  {
+    "name": "invalid_clinically_validated_7",
+    "payload": {
+      "wrinkles_detected": null,
+      "wrinkles_measure": null,
+      "measurement_id": "WIAR_V1",
+      "measurement_unit": "percent_of_entire_image",
+      "result_status": "NOT_VALIDATED",
+      "model_version": "WRINKLES_V3_DETECTION_EXPERIMENTAL",
+      "model_variant": "TFLITE_FLOAT32",
+      "inference_ms": 25.0,
+      "clinically_validated": null,
+      "longitudinally_validated": false
+    },
+    "expected_valid": false
+  },
+  {
+    "name": "invalid_longitudinally_validated_8",
+    "payload": {
+      "wrinkles_detected": null,
+      "wrinkles_measure": null,
+      "measurement_id": "WIAR_V1",
+      "measurement_unit": "percent_of_entire_image",
+      "result_status": "NOT_VALIDATED",
+      "model_version": "WRINKLES_V3_DETECTION_EXPERIMENTAL",
+      "model_variant": "TFLITE_FLOAT32",
+      "inference_ms": 25.0,
+      "clinically_validated": false,
+      "longitudinally_validated": true
+    },
+    "expected_valid": false
+  },
+  {
+    "name": "invalid_longitudinally_validated_9",
+    "payload": {
+      "wrinkles_detected": null,
+      "wrinkles_measure": null,
+      "measurement_id": "WIAR_V1",
+      "measurement_unit": "percent_of_entire_image",
+      "result_status": "NOT_VALIDATED",
+      "model_version": "WRINKLES_V3_DETECTION_EXPERIMENTAL",
+      "model_variant": "TFLITE_FLOAT32",
+      "inference_ms": 25.0,
+      "clinically_validated": false,
+      "longitudinally_validated": null
+    },
+    "expected_valid": false
+  },
+  {
+    "name": "invalid_result_status_10",
+    "payload": {
+      "wrinkles_detected": null,
+      "wrinkles_measure": null,
+      "measurement_id": "WIAR_V1",
+      "measurement_unit": "percent_of_entire_image",
+      "result_status": "VALID",
+      "model_version": "WRINKLES_V3_DETECTION_EXPERIMENTAL",
+      "model_variant": "TFLITE_FLOAT32",
+      "inference_ms": 25.0,
+      "clinically_validated": false,
+      "longitudinally_validated": false
+    },
+    "expected_valid": false
+  },
+  {
+    "name": "invalid_result_status_11",
+    "payload": {
+      "wrinkles_detected": null,
+      "wrinkles_measure": null,
+      "measurement_id": "WIAR_V1",
+      "measurement_unit": "percent_of_entire_image",
+      "result_status": "DETECTION_ONLY",
+      "model_version": "WRINKLES_V3_DETECTION_EXPERIMENTAL",
+      "model_variant": "TFLITE_FLOAT32",
+      "inference_ms": 25.0,
+      "clinically_validated": false,
+      "longitudinally_validated": false
+    },
+    "expected_valid": false
+  },
+  {
+    "name": "invalid_result_status_12",
+    "payload": {
+      "wrinkles_detected": null,
+      "wrinkles_measure": null,
+      "measurement_id": "WIAR_V1",
+      "measurement_unit": "percent_of_entire_image",
+      "result_status": "UNKNOWN",
+      "model_version": "WRINKLES_V3_DETECTION_EXPERIMENTAL",
+      "model_variant": "TFLITE_FLOAT32",
+      "inference_ms": 25.0,
+      "clinically_validated": false,
+      "longitudinally_validated": false
+    },
+    "expected_valid": false
+  },
+  {
+    "name": "invalid_result_status_13",
+    "payload": {
+      "wrinkles_detected": null,
+      "wrinkles_measure": null,
+      "measurement_id": "WIAR_V1",
+      "measurement_unit": "percent_of_entire_image",
+      "result_status": null,
+      "model_version": "WRINKLES_V3_DETECTION_EXPERIMENTAL",
+      "model_variant": "TFLITE_FLOAT32",
+      "inference_ms": 25.0,
+      "clinically_validated": false,
+      "longitudinally_validated": false
+    },
+    "expected_valid": false
+  },
+  {
+    "name": "invalid_model_variant_14",
+    "payload": {
+      "wrinkles_detected": null,
+      "wrinkles_measure": null,
+      "measurement_id": "WIAR_V1",
+      "measurement_unit": "percent_of_entire_image",
+      "result_status": "NOT_VALIDATED",
+      "model_version": "WRINKLES_V3_DETECTION_EXPERIMENTAL",
+      "model_variant": "TFLITE_FLOAT16",
+      "inference_ms": 25.0,
+      "clinically_validated": false,
+      "longitudinally_validated": false
+    },
+    "expected_valid": false
+  },
+  {
+    "name": "invalid_model_version_15",
+    "payload": {
+      "wrinkles_detected": null,
+      "wrinkles_measure": null,
+      "measurement_id": "WIAR_V1",
+      "measurement_unit": "percent_of_entire_image",
+      "result_status": "NOT_VALIDATED",
+      "model_version": "UNKNOWN_MODEL",
+      "model_variant": "TFLITE_FLOAT32",
+      "inference_ms": 25.0,
+      "clinically_validated": false,
+      "longitudinally_validated": false
+    },
+    "expected_valid": false
+  },
+  {
+    "name": "invalid_measurement_id_16",
+    "payload": {
+      "wrinkles_detected": null,
+      "wrinkles_measure": null,
+      "measurement_id": "OTHER_INDEX",
+      "measurement_unit": "percent_of_entire_image",
+      "result_status": "NOT_VALIDATED",
+      "model_version": "WRINKLES_V3_DETECTION_EXPERIMENTAL",
+      "model_variant": "TFLITE_FLOAT32",
+      "inference_ms": 25.0,
+      "clinically_validated": false,
+      "longitudinally_validated": false
+    },
+    "expected_valid": false
+  },
+  {
+    "name": "invalid_measurement_unit_17",
+    "payload": {
+      "wrinkles_detected": null,
+      "wrinkles_measure": null,
+      "measurement_id": "WIAR_V1",
+      "measurement_unit": "severity",
+      "result_status": "NOT_VALIDATED",
+      "model_version": "WRINKLES_V3_DETECTION_EXPERIMENTAL",
+      "model_variant": "TFLITE_FLOAT32",
+      "inference_ms": 25.0,
+      "clinically_validated": false,
+      "longitudinally_validated": false
+    },
+    "expected_valid": false
+  },
+  {
+    "name": "invalid_inference_ms_18",
+    "payload": {
+      "wrinkles_detected": null,
+      "wrinkles_measure": null,
+      "measurement_id": "WIAR_V1",
+      "measurement_unit": "percent_of_entire_image",
+      "result_status": "NOT_VALIDATED",
+      "model_version": "WRINKLES_V3_DETECTION_EXPERIMENTAL",
+      "model_variant": "TFLITE_FLOAT32",
+      "inference_ms": -1,
+      "clinically_validated": false,
+      "longitudinally_validated": false
+    },
+    "expected_valid": false
+  },
+  {
+    "name": "invalid_inference_ms_19",
+    "payload": {
+      "wrinkles_detected": null,
+      "wrinkles_measure": null,
+      "measurement_id": "WIAR_V1",
+      "measurement_unit": "percent_of_entire_image",
+      "result_status": "NOT_VALIDATED",
+      "model_version": "WRINKLES_V3_DETECTION_EXPERIMENTAL",
+      "model_variant": "TFLITE_FLOAT32",
+      "inference_ms": "25",
+      "clinically_validated": false,
+      "longitudinally_validated": false
+    },
+    "expected_valid": false
+  },
+  {
+    "name": "invalid_inference_ms_20",
+    "payload": {
+      "wrinkles_detected": null,
+      "wrinkles_measure": null,
+      "measurement_id": "WIAR_V1",
+      "measurement_unit": "percent_of_entire_image",
+      "result_status": "NOT_VALIDATED",
+      "model_version": "WRINKLES_V3_DETECTION_EXPERIMENTAL",
+      "model_variant": "TFLITE_FLOAT32",
+      "inference_ms": true,
+      "clinically_validated": false,
+      "longitudinally_validated": false
+    },
+    "expected_valid": false
+  },
+  {
+    "name": "forbidden_experimental_diagnostics",
+    "payload": {
+      "wrinkles_detected": null,
+      "wrinkles_measure": null,
+      "measurement_id": "WIAR_V1",
+      "measurement_unit": "percent_of_entire_image",
+      "result_status": "NOT_VALIDATED",
+      "model_version": "WRINKLES_V3_DETECTION_EXPERIMENTAL",
+      "model_variant": "TFLITE_FLOAT32",
+      "inference_ms": 25.0,
+      "clinically_validated": false,
+      "longitudinally_validated": false,
+      "experimental_diagnostics": {}
+    },
+    "expected_valid": false
+  },
+  {
+    "name": "forbidden_raw_image",
+    "payload": {
+      "wrinkles_detected": null,
+      "wrinkles_measure": null,
+      "measurement_id": "WIAR_V1",
+      "measurement_unit": "percent_of_entire_image",
+      "result_status": "NOT_VALIDATED",
+      "model_version": "WRINKLES_V3_DETECTION_EXPERIMENTAL",
+      "model_variant": "TFLITE_FLOAT32",
+      "inference_ms": 25.0,
+      "clinically_validated": false,
+      "longitudinally_validated": false,
+      "raw_image": "image_data"
+    },
+    "expected_valid": false
+  },
+  {
+    "name": "forbidden_probability_map",
+    "payload": {
+      "wrinkles_detected": null,
+      "wrinkles_measure": null,
+      "measurement_id": "WIAR_V1",
+      "measurement_unit": "percent_of_entire_image",
+      "result_status": "NOT_VALIDATED",
+      "model_version": "WRINKLES_V3_DETECTION_EXPERIMENTAL",
+      "model_variant": "TFLITE_FLOAT32",
+      "inference_ms": 25.0,
+      "clinically_validated": false,
+      "longitudinally_validated": false,
+      "probability_map": []
+    },
+    "expected_valid": false
+  },
+  {
+    "name": "forbidden_segmentation_mask",
+    "payload": {
+      "wrinkles_detected": null,
+      "wrinkles_measure": null,
+      "measurement_id": "WIAR_V1",
+      "measurement_unit": "percent_of_entire_image",
+      "result_status": "NOT_VALIDATED",
+      "model_version": "WRINKLES_V3_DETECTION_EXPERIMENTAL",
+      "model_variant": "TFLITE_FLOAT32",
+      "inference_ms": 25.0,
+      "clinically_validated": false,
+      "longitudinally_validated": false,
+      "segmentation_mask": []
+    },
+    "expected_valid": false
+  },
+  {
+    "name": "forbidden_improvement_percentage",
+    "payload": {
+      "wrinkles_detected": null,
+      "wrinkles_measure": null,
+      "measurement_id": "WIAR_V1",
+      "measurement_unit": "percent_of_entire_image",
+      "result_status": "NOT_VALIDATED",
+      "model_version": "WRINKLES_V3_DETECTION_EXPERIMENTAL",
+      "model_variant": "TFLITE_FLOAT32",
+      "inference_ms": 25.0,
+      "clinically_validated": false,
+      "longitudinally_validated": false,
+      "improvement_percentage": 10
+    },
+    "expected_valid": false
+  },
+  {
+    "name": "forbidden_severity",
+    "payload": {
+      "wrinkles_detected": null,
+      "wrinkles_measure": null,
+      "measurement_id": "WIAR_V1",
+      "measurement_unit": "percent_of_entire_image",
+      "result_status": "NOT_VALIDATED",
+      "model_version": "WRINKLES_V3_DETECTION_EXPERIMENTAL",
+      "model_variant": "TFLITE_FLOAT32",
+      "inference_ms": 25.0,
+      "clinically_validated": false,
+      "longitudinally_validated": false,
+      "severity": "severe"
+    },
+    "expected_valid": false
+  },
+  {
+    "name": "forbidden_medical_recommendation",
+    "payload": {
+      "wrinkles_detected": null,
+      "wrinkles_measure": null,
+      "measurement_id": "WIAR_V1",
+      "measurement_unit": "percent_of_entire_image",
+      "result_status": "NOT_VALIDATED",
+      "model_version": "WRINKLES_V3_DETECTION_EXPERIMENTAL",
+      "model_variant": "TFLITE_FLOAT32",
+      "inference_ms": 25.0,
+      "clinically_validated": false,
+      "longitudinally_validated": false,
+      "medical_recommendation": "example"
+    },
+    "expected_valid": false
+  },
+  {
+    "name": "forbidden_confidence",
+    "payload": {
+      "wrinkles_detected": null,
+      "wrinkles_measure": null,
+      "measurement_id": "WIAR_V1",
+      "measurement_unit": "percent_of_entire_image",
+      "result_status": "NOT_VALIDATED",
+      "model_version": "WRINKLES_V3_DETECTION_EXPERIMENTAL",
+      "model_variant": "TFLITE_FLOAT32",
+      "inference_ms": 25.0,
+      "clinically_validated": false,
+      "longitudinally_validated": false,
+      "confidence": 0.95
+    },
+    "expected_valid": false
+  },
+  {
+    "name": "root_null",
+    "payload": null,
+    "expected_valid": false
+  },
+  {
+    "name": "root_array",
+    "payload": [],
+    "expected_valid": false
+  },
+  {
+    "name": "root_string",
+    "payload": "result",
+    "expected_valid": false
+  },
+  {
+    "name": "root_empty_object",
+    "payload": {},
+    "expected_valid": false
+  }
+]

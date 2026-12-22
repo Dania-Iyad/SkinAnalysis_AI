@@ -1,0 +1,126 @@
+[
+    {
+        "package": "ai-edge-litert",
+        "version": "2.4.0",
+        "filename": "ai_edge_litert-2.4.0-cp313-cp313-manylinux_2_27_aarch64.whl",
+        "size_bytes": 16436397,
+        "size_mib": 15.674969673156738,
+        "sha256": "8b4b2ac6e9a79bf67f78d43d984791af41ff7cc92fc876eb1101ba675c35346f",
+        "wheel_tags": [
+            "cp313-cp313-manylinux_2_27_aarch64"
+        ],
+        "target_compatible": true
+    },
+    {
+        "package": "backports-strenum",
+        "version": "1.2.8",
+        "filename": "backports_strenum-1.2.8-py3-none-any.whl",
+        "size_bytes": 7862,
+        "size_mib": 0.0074977874755859375,
+        "sha256": "fc297cb26971f7d5e15a478a06a78575197f81daea47975771b1aae996dcccf4",
+        "wheel_tags": [
+            "py3-none-any"
+        ],
+        "target_compatible": true
+    },
+    {
+        "package": "flatbuffers",
+        "version": "25.12.19",
+        "filename": "flatbuffers-25.12.19-py2.py3-none-any.whl",
+        "size_bytes": 26661,
+        "size_mib": 0.02542591094970703,
+        "sha256": "7634f50c427838bb021c2d66a3d1168e9d199b0607e6329399f04846d42e20b4",
+        "wheel_tags": [
+            "py2-none-any",
+            "py3-none-any"
+        ],
+        "target_compatible": true
+    },
+    {
+        "package": "ml-dtypes",
+        "version": "0.7.0",
+        "filename": "ml_dtypes-0.7.0-cp313-cp313-manylinux_2_27_aarch64.manylinux_2_28_aarch64.whl",
+        "size_bytes": 436745,
+        "size_mib": 0.41651248931884766,
+        "sha256": "9e0f30247d011782286f9f5b8b0a3fad3f4f945d2a92cb9964c68d566ed17878",
+        "wheel_tags": [
+            "cp313-cp313-manylinux_2_27_aarch64",
+            "cp313-cp313-manylinux_2_28_aarch64"
+        ],
+        "target_compatible": true
+    },
+    {
+        "package": "numpy",
+        "version": "2.1.3",
+        "filename": "numpy-2.1.3-cp313-cp313-manylinux_2_17_aarch64.manylinux2014_aarch64.whl",
+        "size_bytes": 13602451,
+        "size_mib": 12.972308158874512,
+        "sha256": "c181ba05ce8299c7aa3125c27b9c2167bca4a4445b7ce73d5febc411ca692e43",
+        "wheel_tags": [
+            "cp313-cp313-manylinux2014_aarch64",
+            "cp313-cp313-manylinux_2_17_aarch64"
+        ],
+        "target_compatible": true
+    },
+    {
+        "package": "opencv-contrib-python",
+        "version": "4.14.0.94",
+        "filename": "opencv_contrib_python-4.14.0.94-cp37-abi3-manylinux_2_28_aarch64.whl",
+        "size_bytes": 57172315,
+        "size_mib": 54.52376842498779,
+        "sha256": "20f1fc01919fd2116d4fc19d9656c9137d735acdccd64207ba302a17289e5d01",
+        "wheel_tags": [
+            "cp37-abi3-manylinux_2_28_aarch64"
+        ],
+        "target_compatible": true
+    },
+    {
+        "package": "pillow",
+        "version": "13.0.0",
+        "filename": "pillow-13.0.0-cp313-cp313-manylinux_2_27_aarch64.manylinux_2_28_aarch64.whl",
+        "size_bytes": 6515908,
+        "size_mib": 6.214054107666016,
+        "sha256": "19b66ca0a4d25cc0200b381ce824c7ea090db61427315e73cfb05dbf1b35c369",
+        "wheel_tags": [
+            "cp313-cp313-manylinux_2_27_aarch64",
+            "cp313-cp313-manylinux_2_28_aarch64"
+        ],
+        "target_compatible": true
+    },
+    {
+        "package": "protobuf",
+        "version": "7.36.2",
+        "filename": "protobuf-7.36.2-cp310-abi3-manylinux2014_aarch64.whl",
+        "size_bytes": 344219,
+        "size_mib": 0.32827281951904297,
+        "sha256": "e11e1f0180583a2af89db6a2ecd9e8dc40aa6d2988ca175bfd0e6d12ea72d74e",
+        "wheel_tags": [
+            "cp310-abi3-manylinux2014_aarch64"
+        ],
+        "target_compatible": true
+    },
+    {
+        "package": "tqdm",
+        "version": "4.70.1",
+        "filename": "tqdm-4.70.1-py3-none-any.whl",
+        "size_bytes": 80199,
+        "size_mib": 0.07648372650146484,
+        "sha256": "c293e525e6fef9c20e8728fd4612df02a0aa31bb5fe91ecd93e123b1b7bffa73",
+        "wheel_tags": [
+            "py3-none-any"
+        ],
+        "target_compatible": true
+    },
+    {
+        "package": "typing-extensions",
+        "version": "4.16.0",
+        "filename": "typing_extensions-4.16.0-py3-none-any.whl",
+        "size_bytes": 45571,
+        "size_mib": 0.04345989227294922,
+        "sha256": "481caa481374e813c1b176ada14e97f1f67a4539ce9cfeb3f350d78d6370c2e8",
+        "wheel_tags": [
+            "py3-none-any"
+        ],
+        "target_compatible": true
+    }
+]

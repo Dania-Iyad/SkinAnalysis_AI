@@ -1,0 +1,93 @@
+{
+  "threads": 1,
+  "runtime": "TENSORFLOW_LITE_FALLBACK",
+  "runtime_version": "2.21.0",
+  "runtime_fallback_reason": "PackageNotFoundError: No package metadata was found for ai-edge-litert",
+  "python": "3.13.16",
+  "architecture": "x86_64",
+  "initialization_ms": 40.855114,
+  "baseline_process_rss_mib": 103.20703125,
+  "after_runtime_import_rss_mib": 833.0625,
+  "before_interpreter_initialization_rss_mib": 835.77734375,
+  "after_interpreter_initialization_rss_mib": 881.79296875,
+  "after_warmup_rss_mib": 906.578125,
+  "final_process_rss_mib": 923.6640625,
+  "peak_process_rss_mib": 2818.78515625,
+  "maximum_sampled_rss_mib": 956.71875,
+  "timed_inferences": 140,
+  "warmup_inferences": 10,
+  "repeatability": {
+    "EXTERNAL_normal2.jpeg": {
+      "max_absolute_difference": 0.0,
+      "max_mask_disagreement_pixels": 0,
+      "detection_disagreements": 0
+    },
+    "EXTERNAL_oily.avif": {
+      "max_absolute_difference": 0.0,
+      "max_mask_disagreement_pixels": 0,
+      "detection_disagreements": 0
+    },
+    "EXTERNAL_w2.webp": {
+      "max_absolute_difference": 0.0,
+      "max_mask_disagreement_pixels": 0,
+      "detection_disagreements": 0
+    },
+    "EXTERNAL_images (1).jpeg": {
+      "max_absolute_difference": 0.0,
+      "max_mask_disagreement_pixels": 0,
+      "detection_disagreements": 0
+    },
+    "EXTERNAL_11.avif": {
+      "max_absolute_difference": 0.0,
+      "max_mask_disagreement_pixels": 0,
+      "detection_disagreements": 0
+    },
+    "EXTERNAL_w4.jpg": {
+      "max_absolute_difference": 0.0,
+      "max_mask_disagreement_pixels": 0,
+      "detection_disagreements": 0
+    },
+    "EXTERNAL_w6.jpeg": {
+      "max_absolute_difference": 0.0,
+      "max_mask_disagreement_pixels": 0,
+      "detection_disagreements": 0
+    },
+    "EXTERNAL_w3.avif": {
+      "max_absolute_difference": 0.0,
+      "max_mask_disagreement_pixels": 0,
+      "detection_disagreements": 0
+    },
+    "EXTERNAL_normal1.jpeg": {
+      "max_absolute_difference": 0.0,
+      "max_mask_disagreement_pixels": 0,
+      "detection_disagreements": 0
+    },
+    "EXTERNAL_dry2.jpeg": {
+      "max_absolute_difference": 0.0,
+      "max_mask_disagreement_pixels": 0,
+      "detection_disagreements": 0
+    },
+    "EXTERNAL_images.jpeg": {
+      "max_absolute_difference": 0.0,
+      "max_mask_disagreement_pixels": 0,
+      "detection_disagreements": 0
+    },
+    "EXTERNAL_w5.jpg": {
+      "max_absolute_difference": 0.0,
+      "max_mask_disagreement_pixels": 0,
+      "detection_disagreements": 0
+    },
+    "EXTERNAL_12.avif": {
+      "max_absolute_difference": 0.0,
+      "max_mask_disagreement_pixels": 0,
+      "detection_disagreements": 0
+    },
+    "EXTERNAL_w1.avif": {
+      "max_absolute_difference": 0.0,
+      "max_mask_disagreement_pixels": 0,
+      "detection_disagreements": 0
+    }
+  },
+  "model_only_ram_measurement": false,
+  "actual_raspberry_pi_measurement": false
+}

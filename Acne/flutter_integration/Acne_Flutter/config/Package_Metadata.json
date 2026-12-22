@@ -1,0 +1,16 @@
+{
+    "package": "Acne_Omayma_Flutter",
+    "package_version": "1.0.0-experimental",
+    "responsible": "Omayma",
+    "candidate_id": "ACNE_EXPERIMENTAL_CELL58_V1",
+    "source_model_sha256": "62c308e56f81fa10a60ec9f72f1b7a9bf0030eaba570cd1ae1504fa955c17d69",
+    "model_included": false,
+    "ai_inference_in_flutter": false,
+    "firebase_schema_approved": false,
+    "python_contract_verified": true,
+    "dart_execution_verified": false,
+    "actual_raspberry_pi_verified": false,
+    "live_firebase_verified": false,
+    "clinically_validated": false,
+    "status": "READY_FOR_APPLICATION_INTEGRATION_REVIEW"
+}

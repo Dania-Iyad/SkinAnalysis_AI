@@ -1,0 +1,25 @@
+{
+  "kaggle_python": "3.13.16",
+  "kaggle_architecture": "x86_64",
+  "kaggle_numpy": "2.1.3",
+  "runtime_information": {
+    "runtime": "TENSORFLOW_LITE_TEST_FALLBACK",
+    "runtime_version": "2.21.0",
+    "runtime_fallback_reason": "PackageNotFoundError: No package metadata was found for ai-edge-litert",
+    "num_threads": 1,
+    "initialization_ms": 18.342086,
+    "model_variant": "TFLITE_FLOAT32",
+    "experimental_mode": false,
+    "deployment_approved": false
+  },
+  "target_device": "Raspberry Pi 4",
+  "target_os": "Raspberry Pi OS Trixie 64-bit",
+  "target_architecture": "aarch64",
+  "target_python": "3.13.x",
+  "target_python_abi": "cp313",
+  "target_runtime": "LiteRT 2.4.0",
+  "tensorflow_required_on_pi": false,
+  "pytorch_required_on_pi": false,
+  "packages_installed_or_modified": false,
+  "actual_target_environment_verified": false
+}

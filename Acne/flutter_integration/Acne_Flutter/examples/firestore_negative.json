@@ -1,0 +1,8 @@
+{
+    "acneStatus": "completed",
+    "acne": {
+        "acne_detected": false,
+        "acne_measure": 0,
+        "acne_locations": []
+    }
+}

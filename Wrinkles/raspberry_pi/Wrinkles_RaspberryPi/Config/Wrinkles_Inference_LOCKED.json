@@ -1,0 +1,96 @@
+{
+  "configuration_id": "WRINKLES_V3_DEPLOYMENT_INFERENCE_V1",
+  "model_version": "WRINKLES_V3_DETECTION_EXPERIMENTAL",
+  "selected_candidate": "V3_EPOCH_002",
+  "model_variant": "TFLITE_FLOAT32",
+  "model_relative_path": "Models/Wrinkles_V3_Experimental_Float32.tflite",
+  "model_sha256": "a413daf3847c803015983d5fde7163024c9be14229e02edd40378d2d701f416b",
+  "source_configuration_sha256": "a969d0256deab843ab9ac83e9fd0388f8ee65ba13314e315a8c8d11707c647b3",
+  "selection_sha256": "1b9cac86529c2cfff2ba981604fe5950fd9bc2522eb84a80e2efe82349a381ba",
+  "experimental_acceptance_sha256": "4dc7695e8d08498b70e6a8247932b6c39f85acc7f89776524de74f0bcbe86d3a",
+  "preprocessing_sha256": "e35562fa4cf05f0a0fc5ffdca854c8c4c1dcffd08e581f9460b24025be9a4e18",
+  "frozen_preprocessing_sha256": "2a60b14426e08d2a487295d614c9e1f2a2e361ffd6c7bef8d613b48b962919b9",
+  "input": {
+    "image_scope": "WHOLE_FACE",
+    "shape": [
+      1,
+      320,
+      320,
+      3
+    ],
+    "color_space": "RGB",
+    "dtype": "float32",
+    "pixel_range": [
+      0,
+      255
+    ],
+    "resize": "DIRECT_BILINEAR",
+    "external_normalization": false,
+    "internal_preprocessing": true
+  },
+  "output": {
+    "shape": [
+      1,
+      320,
+      320,
+      1
+    ],
+    "dtype": "float32",
+    "type": "WRINKLE_PROBABILITY_MAP",
+    "range": [
+      0,
+      1
+    ]
+  },
+  "segmentation_threshold": {
+    "exact_float32_value": 0.07000000029802322,
+    "display_value": 0.07,
+    "comparison": ">=",
+    "comparison_dtype": "float32",
+    "selected_on_validation": true,
+    "frozen": true
+  },
+  "detection_rule": {
+    "score": "PREDICTED_FOREGROUND_PIXEL_COUNT",
+    "minimum_foreground_pixels": 300,
+    "comparison": ">=",
+    "total_image_pixels": 102400,
+    "minimum_foreground_pct": 0.29296875,
+    "postprocessing": "NONE",
+    "frozen": true,
+    "validated": false
+  },
+  "runtime": "AI_EDGE_LITERT",
+  "runtime_version": "2.4.0",
+  "target_device": "Raspberry Pi 4",
+  "target_architecture": "aarch64",
+  "target_python": "3.13.x",
+  "target_os": "Raspberry Pi OS Trixie 64-bit",
+  "target_accelerator": "CPU",
+  "shared_virtual_environment_required": true,
+  "allowed_thread_counts": [
+    1,
+    2,
+    4
+  ],
+  "default_threads": 1,
+  "kaggle_candidate_threads": 4,
+  "raspberry_pi_thread_count_locked": false,
+  "experimental_mode_default": false,
+  "public_detection_validated": false,
+  "public_measurement_validated": false,
+  "clinically_validated": false,
+  "longitudinally_validated": false,
+  "formal_numerical_parity_passed": false,
+  "formal_functional_parity_passed": false,
+  "formal_parity_failure_waived": false,
+  "float16_excluded_from_deployment": true,
+  "raw_image_storage_enabled": false,
+  "probability_map_export_enabled": false,
+  "medical_recommendations_enabled": false,
+  "improvement_tracking_enabled": false,
+  "cloud_inference_enabled": false,
+  "actual_raspberry_pi_verified": false,
+  "production_approved": false,
+  "deployment_approved": false
+}

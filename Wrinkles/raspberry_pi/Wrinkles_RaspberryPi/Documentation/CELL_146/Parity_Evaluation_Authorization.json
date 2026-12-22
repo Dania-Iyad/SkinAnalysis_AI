@@ -1,0 +1,12 @@
+{
+  "user_authorization": "كمل",
+  "authorization_context": "Approval to proceed after presentation of proposed parity acceptance criteria",
+  "protocol_path": "/kaggle/working/SmartMirror_AI/Wrinkles/04_Deployment/Parity_Evaluation/CELL_145_Parity_Protocol_20261202T163401_083105Z/Wrinkles_TFLite_Parity_Protocol_PROPOSED.json",
+  "protocol_sha256": "36d97b452697ecf4c50c75f5cf4733e9bdc99113adf1af0daed3bb03ed67571f",
+  "criteria_approved": true,
+  "real_image_inference_authorized": true,
+  "threshold_retuning_authorized": false,
+  "training_authorized": false,
+  "protected_test_authorized": false,
+  "production_approved": false
+}

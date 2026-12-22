@@ -1,0 +1,10 @@
+{
+  "runtime": "TENSORFLOW_LITE_TEST_FALLBACK",
+  "runtime_version": "2.21.0",
+  "runtime_fallback_reason": "PackageNotFoundError: No package metadata was found for ai-edge-litert",
+  "num_threads": 1,
+  "initialization_ms": 17.307003,
+  "model_variant": "TFLITE_FLOAT32",
+  "experimental_mode": true,
+  "deployment_approved": false
+}

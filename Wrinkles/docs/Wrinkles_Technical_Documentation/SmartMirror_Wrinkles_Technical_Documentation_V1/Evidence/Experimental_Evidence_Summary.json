@@ -1,0 +1,33 @@
+{
+  "development_validation": {
+    "positive_images": 137,
+    "weak_negative_images": 31,
+    "confirmed_negative_images": 0,
+    "sensitivity": 0.927007299270073,
+    "weak_negative_rejection_rate": 1.0,
+    "proxy_balanced_accuracy": 0.9635036496350364,
+    "ungated_macro_dice": 0.48224018462728524,
+    "gated_macro_dice": 0.45077415169367874,
+    "segmentation_gate_passed": false,
+    "true_specificity_established": false,
+    "scope": "DEVELOPMENT_VALIDATION_ONLY"
+  },
+  "external_exploratory_evaluation": {
+    "images": 14,
+    "true_positive_against_user_labels": 6,
+    "true_negative_against_user_labels": 6,
+    "false_positive_against_user_labels": 1,
+    "false_negative_against_user_labels": 1,
+    "accuracy_against_user_labels": 0.8571428571428571,
+    "sensitivity_against_user_labels": 0.8571428571428571,
+    "specificity_against_user_labels": 0.8571428571428571,
+    "independent_validation": false,
+    "confirmed_negative_ground_truth": false,
+    "scope": "EXPLORATORY_REGRESSION_ONLY"
+  },
+  "parity": {
+    "strict_cache_probability_parity_verified": false,
+    "functional_parity_verified": true,
+    "future_tflite_parity_exemption": false
+  }
+}

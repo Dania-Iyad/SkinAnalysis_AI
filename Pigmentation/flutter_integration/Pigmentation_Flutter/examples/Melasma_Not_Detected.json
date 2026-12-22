@@ -1,0 +1,24 @@
+{
+  "schemaVersion": "1.0-draft",
+  "status": "experimental",
+  "modelScope": "melasma_focused",
+  "modelVersion": "V4_Epoch06",
+  "modelVariant": "Float32",
+  "modelSha256": "ffeaa803bcb8b6d0743a146b4ef8eed3ff5f8242365de20a48c797f8cff2ee9a",
+  "configurationSha256": "0ee264836db986749f5813d6a4f09c6424c95fae824c36146ee69ca879437af4",
+  "pigmentationDetected": null,
+  "pigmentationMeasure": null,
+  "experimental": {
+    "melasmaDetected": false,
+    "approximatePigmentationIndex": 0.0,
+    "measurementType": "thresholded_soft_melasma_index",
+    "measurementUnit": "index_0_100",
+    "measurementVersion": "1.0-experimental"
+  },
+  "inferenceMs": 16.30421300069429,
+  "measurementValidated": false,
+  "longitudinalComparisonValidated": false,
+  "progressCalculationEnabled": false,
+  "clinicallyValidated": false,
+  "productionApproved": false
+}

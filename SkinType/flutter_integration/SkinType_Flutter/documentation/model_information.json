@@ -1,0 +1,36 @@
+{
+    "project": "Smart Mirror",
+    "component": "Skin Type Classification",
+    "package_version": "1.0",
+    "architecture": "MobileNetV3Small",
+    "primary_model": "skin_type_float32.tflite",
+    "alternative_model": "skin_type_float16.tflite",
+    "input_shape": [
+        1,
+        224,
+        224,
+        3
+    ],
+    "input_dtype": "float32",
+    "input_pixel_range": [
+        0,
+        255
+    ],
+    "color_format": "RGB",
+    "class_mapping": {
+        "0": "dry",
+        "1": "normal",
+        "2": "oily"
+    },
+    "external_normalization": false,
+    "internal_model_preprocessing": true,
+    "face_focused_input_required": true,
+    "target_architecture": "aarch64",
+    "target_python": "3.13.x",
+    "target_os": "Raspberry Pi OS 64-bit Trixie",
+    "inference_runtime": "LiteRT 2.4.0",
+    "camera_strategy": "Separate system Python process",
+    "clinically_validated": false,
+    "raspberry_pi_verified": false,
+    "production_ready": false
+}

@@ -1,0 +1,43 @@
+threads,sample_key,maximum_probability_difference,mean_probability_difference,mask_disagreement_pixels,reference_foreground_pixels,benchmark_foreground_pixels,detection_agreement,repeatability_max_difference,repeatability_mask_disagreement,repeatability_detection_disagreements
+1,EXTERNAL_11.avif,0.0,0.0,0,79,79,True,0.0,0,0
+1,EXTERNAL_12.avif,0.0,0.0,0,173,173,True,0.0,0,0
+1,EXTERNAL_dry2.jpeg,0.0,0.0,0,667,667,True,0.0,0,0
+1,EXTERNAL_images (1).jpeg,0.0,0.0,0,2,2,True,0.0,0,0
+1,EXTERNAL_images.jpeg,0.0,0.0,0,136,136,True,0.0,0,0
+1,EXTERNAL_normal1.jpeg,0.0,0.0,0,368,368,True,0.0,0,0
+1,EXTERNAL_normal2.jpeg,0.0,0.0,0,99,99,True,0.0,0,0
+1,EXTERNAL_oily.avif,0.0,0.0,0,80,80,True,0.0,0,0
+1,EXTERNAL_w1.avif,0.0,0.0,0,193,193,True,0.0,0,0
+1,EXTERNAL_w2.webp,0.0,0.0,0,1272,1272,True,0.0,0,0
+1,EXTERNAL_w3.avif,0.0,0.0,0,4975,4975,True,0.0,0,0
+1,EXTERNAL_w4.jpg,0.0,0.0,0,1689,1689,True,0.0,0,0
+1,EXTERNAL_w5.jpg,0.0,0.0,0,1321,1321,True,0.0,0,0
+1,EXTERNAL_w6.jpeg,0.0,0.0,0,350,350,True,0.0,0,0
+2,EXTERNAL_11.avif,0.0,0.0,0,79,79,True,0.0,0,0
+2,EXTERNAL_12.avif,0.0,0.0,0,173,173,True,0.0,0,0
+2,EXTERNAL_dry2.jpeg,0.0,0.0,0,667,667,True,0.0,0,0
+2,EXTERNAL_images (1).jpeg,0.0,0.0,0,2,2,True,0.0,0,0
+2,EXTERNAL_images.jpeg,0.0,0.0,0,136,136,True,0.0,0,0
+2,EXTERNAL_normal1.jpeg,0.0,0.0,0,368,368,True,0.0,0,0
+2,EXTERNAL_normal2.jpeg,0.0,0.0,0,99,99,True,0.0,0,0
+2,EXTERNAL_oily.avif,0.0,0.0,0,80,80,True,0.0,0,0
+2,EXTERNAL_w1.avif,0.0,0.0,0,193,193,True,0.0,0,0
+2,EXTERNAL_w2.webp,0.0,0.0,0,1272,1272,True,0.0,0,0
+2,EXTERNAL_w3.avif,0.0,0.0,0,4975,4975,True,0.0,0,0
+2,EXTERNAL_w4.jpg,0.0,0.0,0,1689,1689,True,0.0,0,0
+2,EXTERNAL_w5.jpg,0.0,0.0,0,1321,1321,True,0.0,0,0
+2,EXTERNAL_w6.jpeg,0.0,0.0,0,350,350,True,0.0,0,0
+4,EXTERNAL_11.avif,0.0,0.0,0,79,79,True,0.0,0,0
+4,EXTERNAL_12.avif,0.0,0.0,0,173,173,True,0.0,0,0
+4,EXTERNAL_dry2.jpeg,0.0,0.0,0,667,667,True,0.0,0,0
+4,EXTERNAL_images (1).jpeg,0.0,0.0,0,2,2,True,0.0,0,0
+4,EXTERNAL_images.jpeg,0.0,0.0,0,136,136,True,0.0,0,0
+4,EXTERNAL_normal1.jpeg,0.0,0.0,0,368,368,True,0.0,0,0
+4,EXTERNAL_normal2.jpeg,0.0,0.0,0,99,99,True,0.0,0,0
+4,EXTERNAL_oily.avif,0.0,0.0,0,80,80,True,0.0,0,0
+4,EXTERNAL_w1.avif,0.0,0.0,0,193,193,True,0.0,0,0
+4,EXTERNAL_w2.webp,0.0,0.0,0,1272,1272,True,0.0,0,0
+4,EXTERNAL_w3.avif,0.0,0.0,0,4975,4975,True,0.0,0,0
+4,EXTERNAL_w4.jpg,0.0,0.0,0,1689,1689,True,0.0,0,0
+4,EXTERNAL_w5.jpg,0.0,0.0,0,1321,1321,True,0.0,0,0
+4,EXTERNAL_w6.jpeg,0.0,0.0,0,350,350,True,0.0,0,0

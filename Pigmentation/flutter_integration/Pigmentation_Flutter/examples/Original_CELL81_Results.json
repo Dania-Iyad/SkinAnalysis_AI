@@ -1,0 +1,416 @@
+[
+  {
+    "image_id": "EXTERNAL_MELASMA/1.webp",
+    "result": {
+      "status": "experimental_unvalidated_capture",
+      "model_version": "V4_Epoch06",
+      "model_variant": "Float32",
+      "model_scope": "melasma_focused",
+      "configuration_id": "MELASMA_V4_E06_EXP_V1",
+      "pigmentation_detected": null,
+      "pigmentation_measure": null,
+      "measurement_type": "thresholded_soft_melasma_index",
+      "measurement_unit": "index_0_100",
+      "measurement_version": "1.0-experimental",
+      "measurement_validated": false,
+      "longitudinal_comparison_validated": false,
+      "clinically_validated": false,
+      "capture_quality_validated": false,
+      "whole_face_verified": false,
+      "production_approved": false,
+      "experimental_prediction": {
+        "pigmentation_detected": true,
+        "pigmentation_measure": 17.447990102694032
+      },
+      "diagnostics": {
+        "classification_probability": 0.5678014755249023,
+        "foreground_pixels": 3350,
+        "raw_mi": 17.447990102694032,
+        "preprocessing_ms": 202.1017010010837,
+        "inference_ms": 15.545861999271438,
+        "image_quality": {
+          "height": 2251,
+          "width": 2000,
+          "mean_brightness": 131.5501692581075,
+          "brightness_std": 45.08807074659235,
+          "dark_pixel_fraction": 0.00015948467347845401,
+          "bright_pixel_fraction": 0.0,
+          "laplacian_variance": 3.7949624538909177,
+          "constant_image": false,
+          "quality_thresholds_validated": false,
+          "capture_quality_validated": false,
+          "whole_face_verified": false
+        },
+        "runtime_backend": "Injected_Test_Interpreter"
+      }
+    }
+  },
+  {
+    "image_id": "EXTERNAL_MELASMA/2.avif",
+    "result": {
+      "status": "experimental_unvalidated_capture",
+      "model_version": "V4_Epoch06",
+      "model_variant": "Float32",
+      "model_scope": "melasma_focused",
+      "configuration_id": "MELASMA_V4_E06_EXP_V1",
+      "pigmentation_detected": null,
+      "pigmentation_measure": null,
+      "measurement_type": "thresholded_soft_melasma_index",
+      "measurement_unit": "index_0_100",
+      "measurement_version": "1.0-experimental",
+      "measurement_validated": false,
+      "longitudinal_comparison_validated": false,
+      "clinically_validated": false,
+      "capture_quality_validated": false,
+      "whole_face_verified": false,
+      "production_approved": false,
+      "experimental_prediction": {
+        "pigmentation_detected": true,
+        "pigmentation_measure": 13.271002220010683
+      },
+      "diagnostics": {
+        "classification_probability": 0.99820876121521,
+        "foreground_pixels": 911,
+        "raw_mi": 13.271002220010683,
+        "preprocessing_ms": 89.51161699951626,
+        "inference_ms": 15.544885001872899,
+        "image_quality": {
+          "height": 1333,
+          "width": 2000,
+          "mean_brightness": 129.8556991747937,
+          "brightness_std": 52.575212978479335,
+          "dark_pixel_fraction": 0.025753563390847712,
+          "bright_pixel_fraction": 0.0010273818454613654,
+          "laplacian_variance": 106.22421520690101,
+          "constant_image": false,
+          "quality_thresholds_validated": false,
+          "capture_quality_validated": false,
+          "whole_face_verified": false
+        },
+        "runtime_backend": "Injected_Test_Interpreter"
+      }
+    }
+  },
+  {
+    "image_id": "EXTERNAL_MELASMA/3.avif",
+    "result": {
+      "status": "experimental_unvalidated_capture",
+      "model_version": "V4_Epoch06",
+      "model_variant": "Float32",
+      "model_scope": "melasma_focused",
+      "configuration_id": "MELASMA_V4_E06_EXP_V1",
+      "pigmentation_detected": null,
+      "pigmentation_measure": null,
+      "measurement_type": "thresholded_soft_melasma_index",
+      "measurement_unit": "index_0_100",
+      "measurement_version": "1.0-experimental",
+      "measurement_validated": false,
+      "longitudinal_comparison_validated": false,
+      "clinically_validated": false,
+      "capture_quality_validated": false,
+      "whole_face_verified": false,
+      "production_approved": false,
+      "experimental_prediction": {
+        "pigmentation_detected": true,
+        "pigmentation_measure": 8.484029954513748
+      },
+      "diagnostics": {
+        "classification_probability": 0.9978762269020081,
+        "foreground_pixels": 412,
+        "raw_mi": 8.484029954513748,
+        "preprocessing_ms": 93.60385999752907,
+        "inference_ms": 16.246587001660373,
+        "image_quality": {
+          "height": 1333,
+          "width": 2000,
+          "mean_brightness": 109.20437884471117,
+          "brightness_std": 52.38765456496612,
+          "dark_pixel_fraction": 0.01790060015003751,
+          "bright_pixel_fraction": 0.0005465116279069767,
+          "laplacian_variance": 41.28005924297524,
+          "constant_image": false,
+          "quality_thresholds_validated": false,
+          "capture_quality_validated": false,
+          "whole_face_verified": false
+        },
+        "runtime_backend": "Injected_Test_Interpreter"
+      }
+    }
+  },
+  {
+    "image_id": "EXTERNAL_MELASMA/4.png",
+    "result": {
+      "status": "experimental_unvalidated_capture",
+      "model_version": "V4_Epoch06",
+      "model_variant": "Float32",
+      "model_scope": "melasma_focused",
+      "configuration_id": "MELASMA_V4_E06_EXP_V1",
+      "pigmentation_detected": null,
+      "pigmentation_measure": null,
+      "measurement_type": "thresholded_soft_melasma_index",
+      "measurement_unit": "index_0_100",
+      "measurement_version": "1.0-experimental",
+      "measurement_validated": false,
+      "longitudinal_comparison_validated": false,
+      "clinically_validated": false,
+      "capture_quality_validated": false,
+      "whole_face_verified": false,
+      "production_approved": false,
+      "experimental_prediction": {
+        "pigmentation_detected": true,
+        "pigmentation_measure": 33.936832931750374
+      },
+      "diagnostics": {
+        "classification_probability": 0.9998626708984375,
+        "foreground_pixels": 7309,
+        "raw_mi": 33.936832931750374,
+        "preprocessing_ms": 18.913003001216566,
+        "inference_ms": 15.318013000069186,
+        "image_quality": {
+          "height": 457,
+          "width": 703,
+          "mean_brightness": 110.8128464754055,
+          "brightness_std": 37.012472212117075,
+          "dark_pixel_fraction": 6.847801388858628e-05,
+          "bright_pixel_fraction": 0.00041086808333151763,
+          "laplacian_variance": 423.18428539954493,
+          "constant_image": false,
+          "quality_thresholds_validated": false,
+          "capture_quality_validated": false,
+          "whole_face_verified": false
+        },
+        "runtime_backend": "Injected_Test_Interpreter"
+      }
+    }
+  },
+  {
+    "image_id": "EXTERNAL_CLEAR_SKIN/11.avif",
+    "result": {
+      "status": "experimental_unvalidated_capture",
+      "model_version": "V4_Epoch06",
+      "model_variant": "Float32",
+      "model_scope": "melasma_focused",
+      "configuration_id": "MELASMA_V4_E06_EXP_V1",
+      "pigmentation_detected": null,
+      "pigmentation_measure": null,
+      "measurement_type": "thresholded_soft_melasma_index",
+      "measurement_unit": "index_0_100",
+      "measurement_version": "1.0-experimental",
+      "measurement_validated": false,
+      "longitudinal_comparison_validated": false,
+      "clinically_validated": false,
+      "capture_quality_validated": false,
+      "whole_face_verified": false,
+      "production_approved": false,
+      "experimental_prediction": {
+        "pigmentation_detected": false,
+        "pigmentation_measure": 0.0
+      },
+      "diagnostics": {
+        "classification_probability": 0.025211194530129433,
+        "foreground_pixels": 0,
+        "raw_mi": 0.0033794499860069125,
+        "preprocessing_ms": 93.96029900017311,
+        "inference_ms": 16.30421300069429,
+        "image_quality": {
+          "height": 2000,
+          "width": 1442,
+          "mean_brightness": 147.4584133148405,
+          "brightness_std": 58.210962859573115,
+          "dark_pixel_fraction": 2.9472954230235784e-05,
+          "bright_pixel_fraction": 9.015256588072122e-06,
+          "laplacian_variance": 8.311191731024364,
+          "constant_image": false,
+          "quality_thresholds_validated": false,
+          "capture_quality_validated": false,
+          "whole_face_verified": false
+        },
+        "runtime_backend": "Injected_Test_Interpreter"
+      }
+    }
+  },
+  {
+    "image_id": "EXTERNAL_CLEAR_SKIN/12.avif",
+    "result": {
+      "status": "experimental_unvalidated_capture",
+      "model_version": "V4_Epoch06",
+      "model_variant": "Float32",
+      "model_scope": "melasma_focused",
+      "configuration_id": "MELASMA_V4_E06_EXP_V1",
+      "pigmentation_detected": null,
+      "pigmentation_measure": null,
+      "measurement_type": "thresholded_soft_melasma_index",
+      "measurement_unit": "index_0_100",
+      "measurement_version": "1.0-experimental",
+      "measurement_validated": false,
+      "longitudinal_comparison_validated": false,
+      "clinically_validated": false,
+      "capture_quality_validated": false,
+      "whole_face_verified": false,
+      "production_approved": false,
+      "experimental_prediction": {
+        "pigmentation_detected": false,
+        "pigmentation_measure": 0.0
+      },
+      "diagnostics": {
+        "classification_probability": 0.014638624154031277,
+        "foreground_pixels": 0,
+        "raw_mi": 0.03318779330287243,
+        "preprocessing_ms": 81.23215999876265,
+        "inference_ms": 16.64840900048148,
+        "image_quality": {
+          "height": 2000,
+          "width": 1320,
+          "mean_brightness": 168.52923863636363,
+          "brightness_std": 43.2741001388754,
+          "dark_pixel_fraction": 3.787878787878788e-07,
+          "bright_pixel_fraction": 3.409090909090909e-06,
+          "laplacian_variance": 14.071487238119689,
+          "constant_image": false,
+          "quality_thresholds_validated": false,
+          "capture_quality_validated": false,
+          "whole_face_verified": false
+        },
+        "runtime_backend": "Injected_Test_Interpreter"
+      }
+    }
+  },
+  {
+    "image_id": "EXTERNAL_CLEAR_SKIN/13.jpg",
+    "result": {
+      "status": "experimental_unvalidated_capture",
+      "model_version": "V4_Epoch06",
+      "model_variant": "Float32",
+      "model_scope": "melasma_focused",
+      "configuration_id": "MELASMA_V4_E06_EXP_V1",
+      "pigmentation_detected": null,
+      "pigmentation_measure": null,
+      "measurement_type": "thresholded_soft_melasma_index",
+      "measurement_unit": "index_0_100",
+      "measurement_version": "1.0-experimental",
+      "measurement_validated": false,
+      "longitudinal_comparison_validated": false,
+      "clinically_validated": false,
+      "capture_quality_validated": false,
+      "whole_face_verified": false,
+      "production_approved": false,
+      "experimental_prediction": {
+        "pigmentation_detected": false,
+        "pigmentation_measure": 0.0
+      },
+      "diagnostics": {
+        "classification_probability": 0.09792160987854004,
+        "foreground_pixels": 0,
+        "raw_mi": 0.12025944036265304,
+        "preprocessing_ms": 20.25976900040405,
+        "inference_ms": 15.174569001828786,
+        "image_quality": {
+          "height": 1023,
+          "width": 682,
+          "mean_brightness": 184.87211008963916,
+          "brightness_std": 46.08977970751524,
+          "dark_pixel_fraction": 9.889835828725243e-05,
+          "bright_pixel_fraction": 0.0,
+          "laplacian_variance": 65.60135769509084,
+          "constant_image": false,
+          "quality_thresholds_validated": false,
+          "capture_quality_validated": false,
+          "whole_face_verified": false
+        },
+        "runtime_backend": "Injected_Test_Interpreter"
+      }
+    }
+  },
+  {
+    "image_id": "EXTERNAL_ACNE_ONLY/14.jpeg",
+    "result": {
+      "status": "experimental_unvalidated_capture",
+      "model_version": "V4_Epoch06",
+      "model_variant": "Float32",
+      "model_scope": "melasma_focused",
+      "configuration_id": "MELASMA_V4_E06_EXP_V1",
+      "pigmentation_detected": null,
+      "pigmentation_measure": null,
+      "measurement_type": "thresholded_soft_melasma_index",
+      "measurement_unit": "index_0_100",
+      "measurement_version": "1.0-experimental",
+      "measurement_validated": false,
+      "longitudinal_comparison_validated": false,
+      "clinically_validated": false,
+      "capture_quality_validated": false,
+      "whole_face_verified": false,
+      "production_approved": false,
+      "experimental_prediction": {
+        "pigmentation_detected": false,
+        "pigmentation_measure": 0.0
+      },
+      "diagnostics": {
+        "classification_probability": 0.003814653493463993,
+        "foreground_pixels": 0,
+        "raw_mi": 0.0,
+        "preprocessing_ms": 85.2392710003187,
+        "inference_ms": 16.47030700041796,
+        "image_quality": {
+          "height": 1363,
+          "width": 1137,
+          "mean_brightness": 125.74478151369496,
+          "brightness_std": 49.55617116596638,
+          "dark_pixel_fraction": 1.2905465529178935e-06,
+          "bright_pixel_fraction": 0.0,
+          "laplacian_variance": 43.29632687542639,
+          "constant_image": false,
+          "quality_thresholds_validated": false,
+          "capture_quality_validated": false,
+          "whole_face_verified": false
+        },
+        "runtime_backend": "Injected_Test_Interpreter"
+      }
+    }
+  },
+  {
+    "image_id": "EXTERNAL_ACNE_ONLY/15.webp",
+    "result": {
+      "status": "experimental_unvalidated_capture",
+      "model_version": "V4_Epoch06",
+      "model_variant": "Float32",
+      "model_scope": "melasma_focused",
+      "configuration_id": "MELASMA_V4_E06_EXP_V1",
+      "pigmentation_detected": null,
+      "pigmentation_measure": null,
+      "measurement_type": "thresholded_soft_melasma_index",
+      "measurement_unit": "index_0_100",
+      "measurement_version": "1.0-experimental",
+      "measurement_validated": false,
+      "longitudinal_comparison_validated": false,
+      "clinically_validated": false,
+      "capture_quality_validated": false,
+      "whole_face_verified": false,
+      "production_approved": false,
+      "experimental_prediction": {
+        "pigmentation_detected": false,
+        "pigmentation_measure": 0.0
+      },
+      "diagnostics": {
+        "classification_probability": 6.744518759660423e-05,
+        "foreground_pixels": 0,
+        "raw_mi": 0.0,
+        "preprocessing_ms": 10.550525999860838,
+        "inference_ms": 14.690547999634873,
+        "image_quality": {
+          "height": 400,
+          "width": 400,
+          "mean_brightness": 106.74214375,
+          "brightness_std": 48.175952158772496,
+          "dark_pixel_fraction": 0.0276,
+          "bright_pixel_fraction": 1.25e-05,
+          "laplacian_variance": 271.5722740585938,
+          "constant_image": false,
+          "quality_thresholds_validated": false,
+          "capture_quality_validated": false,
+          "whole_face_verified": false
+        },
+        "runtime_backend": "Injected_Test_Interpreter"
+      }
+    }
+  }
+]

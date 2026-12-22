@@ -1,0 +1,12 @@
+{
+  "images": 14,
+  "all_variants_detection_agreement": 1.0,
+  "all_variants_accuracy": 0.8571428571428571,
+  "all_variants_sensitivity": 0.8571428571428571,
+  "all_variants_specificity_against_user_labels": 0.8571428571428571,
+  "false_positive": "normal1.jpeg",
+  "false_negative": "w1.avif",
+  "fresh_independent_validation": false,
+  "clinically_validated": false,
+  "historical_errors_preserved": true
+}

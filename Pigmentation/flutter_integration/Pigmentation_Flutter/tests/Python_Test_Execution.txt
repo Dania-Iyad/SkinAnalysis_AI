@@ -1,0 +1,29 @@
+test_all_nine_actual_examples (__main__.ContractTests.test_all_nine_actual_examples) ... ok
+test_boolean_index_rejected (__main__.ContractTests.test_boolean_index_rejected) ... ok
+test_float16_rejected (__main__.ContractTests.test_float16_rejected) ... ok
+test_invalid_detection_type (__main__.ContractTests.test_invalid_detection_type) ... ok
+test_invalid_inference_time (__main__.ContractTests.test_invalid_inference_time) ... ok
+test_missing_detection (__main__.ContractTests.test_missing_detection) ... ok
+test_missing_index (__main__.ContractTests.test_missing_index) ... ok
+test_missing_inference_time (__main__.ContractTests.test_missing_inference_time) ... ok
+test_negative_detection (__main__.ContractTests.test_negative_detection) ... ok
+test_negative_index (__main__.ContractTests.test_negative_index) ... ok
+test_negative_nonzero_index_rejected (__main__.ContractTests.test_negative_nonzero_index_rejected) ... ok
+test_negative_null_index_rejected (__main__.ContractTests.test_negative_null_index_rejected) ... ok
+test_no_raw_image_fields (__main__.ContractTests.test_no_raw_image_fields) ... ok
+test_nonfinite_index (__main__.ContractTests.test_nonfinite_index) ... ok
+test_out_of_range_index (__main__.ContractTests.test_out_of_range_index) ... ok
+test_positive_detection (__main__.ContractTests.test_positive_detection) ... ok
+test_positive_unavailable_index (__main__.ContractTests.test_positive_unavailable_index) ... ok
+test_positive_zero_index_rejected (__main__.ContractTests.test_positive_zero_index_rejected) ... ok
+test_production_fields_remain_null (__main__.ContractTests.test_production_fields_remain_null) ... ok
+test_progress_disabled (__main__.ContractTests.test_progress_disabled) ... ok
+test_string_index_rejected (__main__.ContractTests.test_string_index_rejected) ... ok
+test_unapproved_production_value_rejected (__main__.ContractTests.test_unapproved_production_value_rejected) ... ok
+test_validation_flags (__main__.ContractTests.test_validation_flags) ... ok
+test_wrong_model_version (__main__.ContractTests.test_wrong_model_version) ... ok
+
+----------------------------------------------------------------------
+Ran 24 tests in 0.003s
+
+OK

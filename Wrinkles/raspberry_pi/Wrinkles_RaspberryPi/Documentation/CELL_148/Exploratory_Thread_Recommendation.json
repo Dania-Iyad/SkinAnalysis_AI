@@ -1,0 +1,14 @@
+{
+  "kaggle_candidate_threads": 4,
+  "selection_metric": "MEDIAN_END_TO_END_LATENCY",
+  "eligible_thread_configurations": [
+    1,
+    2,
+    4
+  ],
+  "same_runtime_for_all_configurations": true,
+  "raspberry_pi_thread_count_locked": false,
+  "actual_raspberry_pi_benchmark_required": true,
+  "formal_parity_failure_waived": false,
+  "deployment_approved": false
+}

@@ -1,0 +1,97 @@
+[
+  {
+    "test": "none_input",
+    "rejected": true,
+    "error": "Expected a NumPy array."
+  },
+  {
+    "test": "string_input",
+    "rejected": true,
+    "error": "Expected a NumPy array."
+  },
+  {
+    "test": "empty_image",
+    "rejected": true,
+    "error": "Empty image."
+  },
+  {
+    "test": "grayscale_array",
+    "rejected": true,
+    "error": "Expected HWC image."
+  },
+  {
+    "test": "one_channel_array",
+    "rejected": true,
+    "error": "Expected exactly three RGB channels."
+  },
+  {
+    "test": "four_channel_array",
+    "rejected": true,
+    "error": "Expected exactly three RGB channels."
+  },
+  {
+    "test": "float32_camera_array",
+    "rejected": true,
+    "error": "Expected uint8 image."
+  },
+  {
+    "test": "uint16_camera_array",
+    "rejected": true,
+    "error": "Expected uint8 image."
+  },
+  {
+    "test": "unexpected_batch_dimension",
+    "rejected": true,
+    "error": "Expected HWC image."
+  },
+  {
+    "test": "batch_wrong_shape",
+    "rejected": true,
+    "error": "Invalid model input shape: (1, 224, 224, 3)"
+  },
+  {
+    "test": "batch_wrong_dtype",
+    "rejected": true,
+    "error": "Model input must be float32."
+  },
+  {
+    "test": "batch_nan",
+    "rejected": true,
+    "error": "Non-finite model input."
+  },
+  {
+    "test": "batch_infinity",
+    "rejected": true,
+    "error": "Non-finite model input."
+  },
+  {
+    "test": "batch_negative",
+    "rejected": true,
+    "error": "Pixel values below zero."
+  },
+  {
+    "test": "batch_above_255",
+    "rejected": true,
+    "error": "Pixel values above 255."
+  },
+  {
+    "test": "missing_image_file",
+    "rejected": true,
+    "error": "Image file does not exist."
+  },
+  {
+    "test": "corrupt_image_file",
+    "rejected": true,
+    "error": "Image decoding or preprocessing failed: cannot identify image file '/tmp/tmpa2g1hx2a/corrupt.jpg'"
+  },
+  {
+    "test": "directory_as_image",
+    "rejected": true,
+    "error": "Image file does not exist."
+  },
+  {
+    "test": "invalid_file_path_type",
+    "rejected": true,
+    "error": "Expected a valid file path."
+  }
+]

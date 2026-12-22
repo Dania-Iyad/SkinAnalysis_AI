@@ -1,0 +1,245 @@
+[
+  {
+    "image_id": "EXTERNAL_MELASMA/1.webp",
+    "result": {
+      "schemaVersion": "1.0-draft",
+      "status": "experimental",
+      "modelScope": "melasma_focused",
+      "modelVersion": "V4_Epoch06",
+      "modelVariant": "Float32",
+      "modelSha256": "ffeaa803bcb8b6d0743a146b4ef8eed3ff5f8242365de20a48c797f8cff2ee9a",
+      "configurationSha256": "0ee264836db986749f5813d6a4f09c6424c95fae824c36146ee69ca879437af4",
+      "pigmentationDetected": null,
+      "pigmentationMeasure": null,
+      "experimental": {
+        "melasmaDetected": true,
+        "approximatePigmentationIndex": 17.447990102694032,
+        "measurementType": "thresholded_soft_melasma_index",
+        "measurementUnit": "index_0_100",
+        "measurementVersion": "1.0-experimental"
+      },
+      "inferenceMs": 15.545861999271438,
+      "measurementValidated": false,
+      "longitudinalComparisonValidated": false,
+      "progressCalculationEnabled": false,
+      "clinicallyValidated": false,
+      "productionApproved": false
+    }
+  },
+  {
+    "image_id": "EXTERNAL_MELASMA/2.avif",
+    "result": {
+      "schemaVersion": "1.0-draft",
+      "status": "experimental",
+      "modelScope": "melasma_focused",
+      "modelVersion": "V4_Epoch06",
+      "modelVariant": "Float32",
+      "modelSha256": "ffeaa803bcb8b6d0743a146b4ef8eed3ff5f8242365de20a48c797f8cff2ee9a",
+      "configurationSha256": "0ee264836db986749f5813d6a4f09c6424c95fae824c36146ee69ca879437af4",
+      "pigmentationDetected": null,
+      "pigmentationMeasure": null,
+      "experimental": {
+        "melasmaDetected": true,
+        "approximatePigmentationIndex": 13.271002220010683,
+        "measurementType": "thresholded_soft_melasma_index",
+        "measurementUnit": "index_0_100",
+        "measurementVersion": "1.0-experimental"
+      },
+      "inferenceMs": 15.544885001872899,
+      "measurementValidated": false,
+      "longitudinalComparisonValidated": false,
+      "progressCalculationEnabled": false,
+      "clinicallyValidated": false,
+      "productionApproved": false
+    }
+  },
+  {
+    "image_id": "EXTERNAL_MELASMA/3.avif",
+    "result": {
+      "schemaVersion": "1.0-draft",
+      "status": "experimental",
+      "modelScope": "melasma_focused",
+      "modelVersion": "V4_Epoch06",
+      "modelVariant": "Float32",
+      "modelSha256": "ffeaa803bcb8b6d0743a146b4ef8eed3ff5f8242365de20a48c797f8cff2ee9a",
+      "configurationSha256": "0ee264836db986749f5813d6a4f09c6424c95fae824c36146ee69ca879437af4",
+      "pigmentationDetected": null,
+      "pigmentationMeasure": null,
+      "experimental": {
+        "melasmaDetected": true,
+        "approximatePigmentationIndex": 8.484029954513748,
+        "measurementType": "thresholded_soft_melasma_index",
+        "measurementUnit": "index_0_100",
+        "measurementVersion": "1.0-experimental"
+      },
+      "inferenceMs": 16.246587001660373,
+      "measurementValidated": false,
+      "longitudinalComparisonValidated": false,
+      "progressCalculationEnabled": false,
+      "clinicallyValidated": false,
+      "productionApproved": false
+    }
+  },
+  {
+    "image_id": "EXTERNAL_MELASMA/4.png",
+    "result": {
+      "schemaVersion": "1.0-draft",
+      "status": "experimental",
+      "modelScope": "melasma_focused",
+      "modelVersion": "V4_Epoch06",
+      "modelVariant": "Float32",
+      "modelSha256": "ffeaa803bcb8b6d0743a146b4ef8eed3ff5f8242365de20a48c797f8cff2ee9a",
+      "configurationSha256": "0ee264836db986749f5813d6a4f09c6424c95fae824c36146ee69ca879437af4",
+      "pigmentationDetected": null,
+      "pigmentationMeasure": null,
+      "experimental": {
+        "melasmaDetected": true,
+        "approximatePigmentationIndex": 33.936832931750374,
+        "measurementType": "thresholded_soft_melasma_index",
+        "measurementUnit": "index_0_100",
+        "measurementVersion": "1.0-experimental"
+      },
+      "inferenceMs": 15.318013000069186,
+      "measurementValidated": false,
+      "longitudinalComparisonValidated": false,
+      "progressCalculationEnabled": false,
+      "clinicallyValidated": false,
+      "productionApproved": false
+    }
+  },
+  {
+    "image_id": "EXTERNAL_CLEAR_SKIN/11.avif",
+    "result": {
+      "schemaVersion": "1.0-draft",
+      "status": "experimental",
+      "modelScope": "melasma_focused",
+      "modelVersion": "V4_Epoch06",
+      "modelVariant": "Float32",
+      "modelSha256": "ffeaa803bcb8b6d0743a146b4ef8eed3ff5f8242365de20a48c797f8cff2ee9a",
+      "configurationSha256": "0ee264836db986749f5813d6a4f09c6424c95fae824c36146ee69ca879437af4",
+      "pigmentationDetected": null,
+      "pigmentationMeasure": null,
+      "experimental": {
+        "melasmaDetected": false,
+        "approximatePigmentationIndex": 0.0,
+        "measurementType": "thresholded_soft_melasma_index",
+        "measurementUnit": "index_0_100",
+        "measurementVersion": "1.0-experimental"
+      },
+      "inferenceMs": 16.30421300069429,
+      "measurementValidated": false,
+      "longitudinalComparisonValidated": false,
+      "progressCalculationEnabled": false,
+      "clinicallyValidated": false,
+      "productionApproved": false
+    }
+  },
+  {
+    "image_id": "EXTERNAL_CLEAR_SKIN/12.avif",
+    "result": {
+      "schemaVersion": "1.0-draft",
+      "status": "experimental",
+      "modelScope": "melasma_focused",
+      "modelVersion": "V4_Epoch06",
+      "modelVariant": "Float32",
+      "modelSha256": "ffeaa803bcb8b6d0743a146b4ef8eed3ff5f8242365de20a48c797f8cff2ee9a",
+      "configurationSha256": "0ee264836db986749f5813d6a4f09c6424c95fae824c36146ee69ca879437af4",
+      "pigmentationDetected": null,
+      "pigmentationMeasure": null,
+      "experimental": {
+        "melasmaDetected": false,
+        "approximatePigmentationIndex": 0.0,
+        "measurementType": "thresholded_soft_melasma_index",
+        "measurementUnit": "index_0_100",
+        "measurementVersion": "1.0-experimental"
+      },
+      "inferenceMs": 16.64840900048148,
+      "measurementValidated": false,
+      "longitudinalComparisonValidated": false,
+      "progressCalculationEnabled": false,
+      "clinicallyValidated": false,
+      "productionApproved": false
+    }
+  },
+  {
+    "image_id": "EXTERNAL_CLEAR_SKIN/13.jpg",
+    "result": {
+      "schemaVersion": "1.0-draft",
+      "status": "experimental",
+      "modelScope": "melasma_focused",
+      "modelVersion": "V4_Epoch06",
+      "modelVariant": "Float32",
+      "modelSha256": "ffeaa803bcb8b6d0743a146b4ef8eed3ff5f8242365de20a48c797f8cff2ee9a",
+      "configurationSha256": "0ee264836db986749f5813d6a4f09c6424c95fae824c36146ee69ca879437af4",
+      "pigmentationDetected": null,
+      "pigmentationMeasure": null,
+      "experimental": {
+        "melasmaDetected": false,
+        "approximatePigmentationIndex": 0.0,
+        "measurementType": "thresholded_soft_melasma_index",
+        "measurementUnit": "index_0_100",
+        "measurementVersion": "1.0-experimental"
+      },
+      "inferenceMs": 15.174569001828786,
+      "measurementValidated": false,
+      "longitudinalComparisonValidated": false,
+      "progressCalculationEnabled": false,
+      "clinicallyValidated": false,
+      "productionApproved": false
+    }
+  },
+  {
+    "image_id": "EXTERNAL_ACNE_ONLY/14.jpeg",
+    "result": {
+      "schemaVersion": "1.0-draft",
+      "status": "experimental",
+      "modelScope": "melasma_focused",
+      "modelVersion": "V4_Epoch06",
+      "modelVariant": "Float32",
+      "modelSha256": "ffeaa803bcb8b6d0743a146b4ef8eed3ff5f8242365de20a48c797f8cff2ee9a",
+      "configurationSha256": "0ee264836db986749f5813d6a4f09c6424c95fae824c36146ee69ca879437af4",
+      "pigmentationDetected": null,
+      "pigmentationMeasure": null,
+      "experimental": {
+        "melasmaDetected": false,
+        "approximatePigmentationIndex": 0.0,
+        "measurementType": "thresholded_soft_melasma_index",
+        "measurementUnit": "index_0_100",
+        "measurementVersion": "1.0-experimental"
+      },
+      "inferenceMs": 16.47030700041796,
+      "measurementValidated": false,
+      "longitudinalComparisonValidated": false,
+      "progressCalculationEnabled": false,
+      "clinicallyValidated": false,
+      "productionApproved": false
+    }
+  },
+  {
+    "image_id": "EXTERNAL_ACNE_ONLY/15.webp",
+    "result": {
+      "schemaVersion": "1.0-draft",
+      "status": "experimental",
+      "modelScope": "melasma_focused",
+      "modelVersion": "V4_Epoch06",
+      "modelVariant": "Float32",
+      "modelSha256": "ffeaa803bcb8b6d0743a146b4ef8eed3ff5f8242365de20a48c797f8cff2ee9a",
+      "configurationSha256": "0ee264836db986749f5813d6a4f09c6424c95fae824c36146ee69ca879437af4",
+      "pigmentationDetected": null,
+      "pigmentationMeasure": null,
+      "experimental": {
+        "melasmaDetected": false,
+        "approximatePigmentationIndex": 0.0,
+        "measurementType": "thresholded_soft_melasma_index",
+        "measurementUnit": "index_0_100",
+        "measurementVersion": "1.0-experimental"
+      },
+      "inferenceMs": 14.690547999634873,
+      "measurementValidated": false,
+      "longitudinalComparisonValidated": false,
+      "progressCalculationEnabled": false,
+      "clinicallyValidated": false,
+      "productionApproved": false
+    }
+  }
+]

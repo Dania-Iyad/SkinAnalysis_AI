@@ -1,0 +1,296 @@
+[
+  {
+    "case": "square_224",
+    "interface": "RGB",
+    "shape": [
+      1,
+      224,
+      224,
+      3
+    ],
+    "dtype": "float32",
+    "mean_absolute_difference": 0.0,
+    "maximum_absolute_difference": 0.0,
+    "exact_tensor_match": true
+  },
+  {
+    "case": "square_224",
+    "interface": "BGR",
+    "shape": [
+      1,
+      224,
+      224,
+      3
+    ],
+    "dtype": "float32",
+    "mean_absolute_difference": 0.0,
+    "maximum_absolute_difference": 0.0,
+    "exact_tensor_match": true
+  },
+  {
+    "case": "portrait",
+    "interface": "RGB",
+    "shape": [
+      1,
+      224,
+      224,
+      3
+    ],
+    "dtype": "float32",
+    "mean_absolute_difference": 0.0,
+    "maximum_absolute_difference": 0.0,
+    "exact_tensor_match": true
+  },
+  {
+    "case": "portrait",
+    "interface": "BGR",
+    "shape": [
+      1,
+      224,
+      224,
+      3
+    ],
+    "dtype": "float32",
+    "mean_absolute_difference": 0.0,
+    "maximum_absolute_difference": 0.0,
+    "exact_tensor_match": true
+  },
+  {
+    "case": "landscape",
+    "interface": "RGB",
+    "shape": [
+      1,
+      224,
+      224,
+      3
+    ],
+    "dtype": "float32",
+    "mean_absolute_difference": 0.0,
+    "maximum_absolute_difference": 0.0,
+    "exact_tensor_match": true
+  },
+  {
+    "case": "landscape",
+    "interface": "BGR",
+    "shape": [
+      1,
+      224,
+      224,
+      3
+    ],
+    "dtype": "float32",
+    "mean_absolute_difference": 0.0,
+    "maximum_absolute_difference": 0.0,
+    "exact_tensor_match": true
+  },
+  {
+    "case": "odd_dimensions",
+    "interface": "RGB",
+    "shape": [
+      1,
+      224,
+      224,
+      3
+    ],
+    "dtype": "float32",
+    "mean_absolute_difference": 0.0,
+    "maximum_absolute_difference": 0.0,
+    "exact_tensor_match": true
+  },
+  {
+    "case": "odd_dimensions",
+    "interface": "BGR",
+    "shape": [
+      1,
+      224,
+      224,
+      3
+    ],
+    "dtype": "float32",
+    "mean_absolute_difference": 0.0,
+    "maximum_absolute_difference": 0.0,
+    "exact_tensor_match": true
+  },
+  {
+    "case": "small_image",
+    "interface": "RGB",
+    "shape": [
+      1,
+      224,
+      224,
+      3
+    ],
+    "dtype": "float32",
+    "mean_absolute_difference": 0.0,
+    "maximum_absolute_difference": 0.0,
+    "exact_tensor_match": true
+  },
+  {
+    "case": "small_image",
+    "interface": "BGR",
+    "shape": [
+      1,
+      224,
+      224,
+      3
+    ],
+    "dtype": "float32",
+    "mean_absolute_difference": 0.0,
+    "maximum_absolute_difference": 0.0,
+    "exact_tensor_match": true
+  },
+  {
+    "case": "large_image",
+    "interface": "RGB",
+    "shape": [
+      1,
+      224,
+      224,
+      3
+    ],
+    "dtype": "float32",
+    "mean_absolute_difference": 0.0,
+    "maximum_absolute_difference": 0.0,
+    "exact_tensor_match": true
+  },
+  {
+    "case": "large_image",
+    "interface": "BGR",
+    "shape": [
+      1,
+      224,
+      224,
+      3
+    ],
+    "dtype": "float32",
+    "mean_absolute_difference": 0.0,
+    "maximum_absolute_difference": 0.0,
+    "exact_tensor_match": true
+  },
+  {
+    "case": "channel_order_pattern",
+    "interface": "RGB",
+    "shape": [
+      1,
+      224,
+      224,
+      3
+    ],
+    "dtype": "float32",
+    "mean_absolute_difference": 0.0,
+    "maximum_absolute_difference": 0.0,
+    "exact_tensor_match": true
+  },
+  {
+    "case": "channel_order_pattern",
+    "interface": "BGR",
+    "shape": [
+      1,
+      224,
+      224,
+      3
+    ],
+    "dtype": "float32",
+    "mean_absolute_difference": 0.0,
+    "maximum_absolute_difference": 0.0,
+    "exact_tensor_match": true
+  },
+  {
+    "case": "original_skintype_reference",
+    "interface": "RGB",
+    "shape": [
+      1,
+      224,
+      224,
+      3
+    ],
+    "dtype": "float32",
+    "mean_absolute_difference": 0.0,
+    "maximum_absolute_difference": 0.0,
+    "exact_tensor_match": true
+  },
+  {
+    "case": "original_skintype_reference",
+    "interface": "BGR",
+    "shape": [
+      1,
+      224,
+      224,
+      3
+    ],
+    "dtype": "float32",
+    "mean_absolute_difference": 0.0,
+    "maximum_absolute_difference": 0.0,
+    "exact_tensor_match": true
+  },
+  {
+    "case": "synthetic_png",
+    "interface": "FILE",
+    "shape": [
+      1,
+      224,
+      224,
+      3
+    ],
+    "dtype": "float32",
+    "mean_absolute_difference": 0.0,
+    "maximum_absolute_difference": 0.0,
+    "exact_tensor_match": true
+  },
+  {
+    "case": "EXIF_1",
+    "interface": "FILE",
+    "shape": [
+      1,
+      224,
+      224,
+      3
+    ],
+    "dtype": "float32",
+    "mean_absolute_difference": 0.0,
+    "maximum_absolute_difference": 0.0,
+    "exact_tensor_match": true
+  },
+  {
+    "case": "EXIF_3",
+    "interface": "FILE",
+    "shape": [
+      1,
+      224,
+      224,
+      3
+    ],
+    "dtype": "float32",
+    "mean_absolute_difference": 0.0,
+    "maximum_absolute_difference": 0.0,
+    "exact_tensor_match": true
+  },
+  {
+    "case": "EXIF_6",
+    "interface": "FILE",
+    "shape": [
+      1,
+      224,
+      224,
+      3
+    ],
+    "dtype": "float32",
+    "mean_absolute_difference": 0.0,
+    "maximum_absolute_difference": 0.0,
+    "exact_tensor_match": true
+  },
+  {
+    "case": "EXIF_8",
+    "interface": "FILE",
+    "shape": [
+      1,
+      224,
+      224,
+      3
+    ],
+    "dtype": "float32",
+    "mean_absolute_difference": 0.0,
+    "maximum_absolute_difference": 0.0,
+    "exact_tensor_match": true
+  }
+]

@@ -1,0 +1,52 @@
+{
+    "model": "Acne",
+    "candidate_id": "ACNE_EXPERIMENTAL_CELL58_V1",
+    "model_status": "EXPERIMENTAL",
+    "responsible": "Omayma",
+    "successful_model_output": {
+        "acne_detected": {
+            "type": "boolean",
+            "description": "Predicted visible active acne presence"
+        },
+        "acne_measure": {
+            "type": "integer",
+            "minimum": 0,
+            "description": "Approximate visible active acne lesion count"
+        },
+        "acne_locations": {
+            "type": "array",
+            "item_format": [
+                "x1",
+                "y1",
+                "x2",
+                "y2"
+            ],
+            "coordinate_space": "ORIGINAL_IMAGE_PIXELS",
+            "coordinate_origin": "TOP_LEFT",
+            "purpose": "Internal verification"
+        }
+    },
+    "consistency_rules": [
+        "acne_measure equals length of acne_locations",
+        "acne_detected equals acne_measure greater than zero",
+        "Negative prediction uses false, 0 and empty array",
+        "All coordinates must be finite and valid",
+        "Inference failure must not be represented as negative acne"
+    ],
+    "failure_handling": {
+        "successful_model_result_available": false,
+        "acne_result": null,
+        "status_handled_outside_model": true
+    },
+    "flutter_ai_inference": false,
+    "raw_face_image_upload": false,
+    "raw_face_image_display": false,
+    "excluded_features": [
+        "severity_classification",
+        "acne_subtype_classification",
+        "improvement_percentage",
+        "lesion_tracking",
+        "medical_diagnosis"
+    ],
+    "firebase_schema_status": "PROPOSED_PENDING_TEAM_INTEGRATION"
+}

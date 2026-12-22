@@ -1,0 +1,15 @@
+# Dependency reference only.
+# Not a complete pubspec.yaml.
+# Resolve versions against the actual Flutter project.
+# Do not copy this file over an existing pubspec.yaml.
+
+dependencies:
+  flutter:
+    sdk: flutter
+  firebase_core: any
+  firebase_auth: any
+  cloud_firestore: any
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter

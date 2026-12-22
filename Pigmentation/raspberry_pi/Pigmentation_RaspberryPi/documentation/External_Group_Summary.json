@@ -1,0 +1,26 @@
+[
+  {
+    "source_group": "EXTERNAL_ACNE_ONLY",
+    "image_count": 2,
+    "detected_count": 0,
+    "not_detected_count": 2,
+    "technical_tests_passed": 2,
+    "independent_accuracy_evaluation": false
+  },
+  {
+    "source_group": "EXTERNAL_CLEAR_SKIN",
+    "image_count": 3,
+    "detected_count": 0,
+    "not_detected_count": 3,
+    "technical_tests_passed": 3,
+    "independent_accuracy_evaluation": false
+  },
+  {
+    "source_group": "EXTERNAL_MELASMA",
+    "image_count": 4,
+    "detected_count": 4,
+    "not_detected_count": 0,
+    "technical_tests_passed": 4,
+    "independent_accuracy_evaluation": false
+  }
+]

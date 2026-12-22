@@ -1,0 +1,9 @@
+{
+  "dart_sdk_available": false,
+  "dart_tests_executed": false,
+  "dart_tests_passed": null,
+  "dart_compilation_verified": false,
+  "flutter_application_tested": false,
+  "firebase_integration_tested": false,
+  "reason": "Dart SDK not installed in current Kaggle session"
+}

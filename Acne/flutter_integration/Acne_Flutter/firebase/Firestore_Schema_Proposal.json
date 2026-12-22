@@ -1,0 +1,22 @@
+{
+    "status": "PROPOSED_PENDING_TEAM_APPROVAL",
+    "document_path": "users/{userId}/analyses/{analysisId}",
+    "fields": {
+        "schemaVersion": "integer",
+        "userId": "authenticated Firebase UID",
+        "createdAt": "Firestore server timestamp",
+        "acneStatus": [
+            "pending",
+            "completed",
+            "failed"
+        ],
+        "acne": "AcneResult map or null"
+    },
+    "bounding_box_storage": "ARRAY_OF_MAPS",
+    "model_json_bounding_boxes": "ARRAY_OF_ARRAYS",
+    "trusted_writer": "Authenticated mirror/backend",
+    "flutter_role": "Read authenticated user's results",
+    "raw_images_allowed": false,
+    "firebase_credentials_included": false,
+    "overwrite_other_model_results": false
+}

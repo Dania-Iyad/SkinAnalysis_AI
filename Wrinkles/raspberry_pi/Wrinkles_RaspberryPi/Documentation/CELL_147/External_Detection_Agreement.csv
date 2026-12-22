@@ -1,0 +1,15 @@
+filename,reference_label,KERAS_FLOAT32,TFLITE_FLOAT16,TFLITE_FLOAT32
+11.avif,0,False,False,False
+12.avif,0,False,False,False
+dry2.jpeg,1,True,True,True
+images (1).jpeg,0,False,False,False
+images.jpeg,0,False,False,False
+normal1.jpeg,0,True,True,True
+normal2.jpeg,0,False,False,False
+oily.avif,0,False,False,False
+w1.avif,1,False,False,False
+w2.webp,1,True,True,True
+w3.avif,1,True,True,True
+w4.jpg,1,True,True,True
+w5.jpg,1,True,True,True
+w6.jpeg,1,True,True,True

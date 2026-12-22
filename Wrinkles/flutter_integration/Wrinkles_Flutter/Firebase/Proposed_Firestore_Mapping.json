@@ -1,0 +1,48 @@
+{
+  "mapping_status": "PROPOSED_PENDING_EXISTING_FIREBASE_SCHEMA_REVIEW",
+  "database": "Cloud Firestore",
+  "proposed_document_path": "users/{uid}/skinAnalyses/{analysisId}",
+  "proposed_wrinkles_field": "wrinkles",
+  "document_example": {
+    "wrinkles": {
+      "wrinkles_detected": null,
+      "wrinkles_measure": null,
+      "measurement_id": "WIAR_V1",
+      "measurement_unit": "percent_of_entire_image",
+      "result_status": "NOT_VALIDATED",
+      "model_version": "WRINKLES_V3_DETECTION_EXPERIMENTAL",
+      "model_variant": "TFLITE_FLOAT32",
+      "inference_ms": 25.0,
+      "clinically_validated": false,
+      "longitudinally_validated": false
+    }
+  },
+  "metadata_requirements": {
+    "uid_source": "Authenticated user session",
+    "analysis_id_source": "Existing application analysis identifier",
+    "timestamp_source": "Existing server timestamp mechanism",
+    "authentication_required": true
+  },
+  "storage_policy": {
+    "store_public_result_only": true,
+    "store_raw_face_image": false,
+    "store_probability_map": false,
+    "store_segmentation_mask": false,
+    "store_experimental_diagnostics_in_public_document": false,
+    "store_medical_diagnosis": false,
+    "store_improvement_percentage": false
+  },
+  "security_requirements": {
+    "owner_isolation_required": true,
+    "existing_authentication_must_be_preserved": true,
+    "trusted_writer_required": true,
+    "client_must_not_promote_validation_status": true,
+    "security_rules_review_required": true,
+    "existing_rules_modified": false,
+    "firebase_credentials_included": false
+  },
+  "firebase_connection_tested": false,
+  "firebase_write_tested": false,
+  "firebase_read_tested": false,
+  "existing_collection_structure_verified": false
+}

@@ -1,0 +1,18 @@
+{
+  "images": 182,
+  "model_size_bytes": 2339208,
+  "size_reduction_pct": 47.787587,
+  "maximum_probability_difference": 0.6588143110275269,
+  "total_mask_disagreement_pixels": 1740,
+  "maximum_mask_disagreement_per_image": 48,
+  "maximum_foreground_count_difference": 24,
+  "minimum_nonempty_mask_dice": 0.0,
+  "failed_numerical_images": 174,
+  "failed_functional_images": 41,
+  "detection_agreement": 0.9945054945054945,
+  "unique_detection_disagreement_images": 1,
+  "formal_numerical_parity_passed": false,
+  "formal_functional_parity_passed": false,
+  "selected_for_deployment": false,
+  "retained_for_documentation": true
+}

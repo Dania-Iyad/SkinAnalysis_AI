@@ -1,0 +1,12 @@
+{
+  "python": "3.13.16",
+  "tensorflow": "2.21.0",
+  "numpy": "2.1.3",
+  "architecture": "x86_64",
+  "device": "KAGGLE_CPU",
+  "tflite_num_threads": 1,
+  "target_device": "Raspberry Pi 4",
+  "target_runtime": "LiteRT 2.4.0",
+  "actual_target_runtime_tested": false,
+  "inference_times_are_formal_benchmark": false
+}

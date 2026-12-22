@@ -1,0 +1,23 @@
+{
+  "float32": {
+    "role": "PRIMARY",
+    "numerical_parity_passed": false,
+    "functional_parity_passed": false,
+    "all_parity_criteria_passed": false,
+    "eligible_for_next_performance_evaluation": false
+  },
+  "float16": {
+    "role": "ALTERNATIVE",
+    "numerical_parity_passed": false,
+    "functional_parity_passed": false,
+    "all_parity_criteria_passed": false,
+    "eligible_for_next_performance_evaluation": false
+  },
+  "threshold_retuning_required": false,
+  "threshold_retuning_performed": false,
+  "failed_criteria_waived": false,
+  "float16_selected_for_deployment": false,
+  "actual_raspberry_pi_verified": false,
+  "deployment_approved": false,
+  "production_approved": false
+}

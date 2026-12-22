@@ -1,0 +1,32 @@
+{
+    "$schema": "https://json-schema.org/draft/2020-12/schema",
+    "title": "AcneResult",
+    "type": "object",
+    "additionalProperties": false,
+    "required": [
+        "acne_detected",
+        "acne_measure",
+        "acne_locations"
+    ],
+    "properties": {
+        "acne_detected": {
+            "type": "boolean"
+        },
+        "acne_measure": {
+            "type": "integer",
+            "minimum": 0
+        },
+        "acne_locations": {
+            "type": "array",
+            "items": {
+                "type": "array",
+                "minItems": 4,
+                "maxItems": 4,
+                "items": {
+                    "type": "number",
+                    "minimum": 0
+                }
+            }
+        }
+    }
+}

@@ -1,0 +1,33 @@
+SMART MIRROR — FLUTTER INTEGRATION V1
+
+1. Read documentation/flutter_integration_guide.md.
+
+2. Configure the team's Firebase project.
+
+3. Install the Firebase Flutter dependencies.
+
+4. Copy the Dart files into your application.
+
+5. Use the mock JSON examples to develop the UI.
+
+6. Review the proposed Firestore schema with the team.
+
+7. Run flutter analyze and flutter test.
+
+8. Test Firestore access using the Firebase Emulator.
+
+9. Connect the real Raspberry Pi backend when available.
+
+IMPORTANT:
+
+The AI runs on Raspberry Pi, not Flutter.
+
+The example probabilities are artificial test data.
+
+Missing model results must remain null.
+
+Do not embed Firebase service account credentials.
+
+The other three AI model contracts will be added later.
+
+Do not treat this package as a tested production app.

@@ -1,0 +1,34 @@
+{
+    "target_class": "Acne",
+    "priority_order": [
+        "ACNE_PRESENCE_DETECTION",
+        "APPROXIMATE_ACTIVE_LESION_COUNT",
+        "ACNE_LOCALIZATION"
+    ],
+    "required_fields": {
+        "acne_detected": "boolean",
+        "acne_measure": "non-negative integer",
+        "acne_locations": "array of bounding boxes"
+    },
+    "bounding_box_format": [
+        "x_min",
+        "y_min",
+        "x_max",
+        "y_max"
+    ],
+    "coordinate_space": "Original EXIF-corrected RGB image pixels",
+    "consistency_rules": [
+        "acne_measure == len(acne_locations)",
+        "acne_detected == (acne_measure > 0)"
+    ],
+    "negative_result_example": {
+        "acne_detected": false,
+        "acne_measure": 0,
+        "acne_locations": []
+    },
+    "additional_application_fields_allowed": false,
+    "improvement_calculation": false,
+    "severity_classification": false,
+    "subtype_classification": false,
+    "medical_diagnosis": false
+}

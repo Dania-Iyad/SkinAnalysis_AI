@@ -1,0 +1,22 @@
+{
+    "package": "Acne_Shahd_RaspberryPi",
+    "package_version": "1.0.0-experimental",
+    "responsible": "Shahd",
+    "candidate_id": "ACNE_EXPERIMENTAL_CELL58_V1",
+    "model_format": "TFLITE_FLOAT32",
+    "model_sha256": "62c308e56f81fa10a60ec9f72f1b7a9bf0030eaba570cd1ae1504fa955c17d69",
+    "model_size_bytes": 4131836,
+    "kaggle_validation_parity": "178/178",
+    "external_conversion_parity": "29/29",
+    "standalone_interface_tests": "18/18",
+    "fresh_process_kaggle_verified": true,
+    "reference_fixture_count": 3,
+    "reference_fixture_type": "SYNTHETIC",
+    "arm64_wheels_included": false,
+    "requires_existing_unified_environment": true,
+    "actual_litert_backend_verified": false,
+    "actual_raspberry_pi_verified": false,
+    "camera_integration_verified": false,
+    "final_model_approved": false,
+    "status": "READY_FOR_EXPERIMENTAL_DEVICE_INTEGRATION"
+}

@@ -1,0 +1,427 @@
+{
+  "target_environment": {
+    "implementation_name": "cpython",
+    "implementation_version": "3.13.0",
+    "os_name": "posix",
+    "platform_machine": "aarch64",
+    "platform_python_implementation": "CPython",
+    "platform_release": "",
+    "platform_system": "Linux",
+    "platform_version": "",
+    "python_full_version": "3.13.0",
+    "python_version": "3.13",
+    "sys_platform": "linux",
+    "extra": ""
+  },
+  "dependencies": [
+    {
+      "package": "ai-edge-litert",
+      "requirement": "backports.strenum",
+      "active_on_target": true,
+      "locked_version": "1.2.8",
+      "satisfied_by_locked_wheels": true
+    },
+    {
+      "package": "ai-edge-litert",
+      "requirement": "flatbuffers",
+      "active_on_target": true,
+      "locked_version": "25.12.19",
+      "satisfied_by_locked_wheels": true
+    },
+    {
+      "package": "ai-edge-litert",
+      "requirement": "numpy>=1.23.2",
+      "active_on_target": true,
+      "locked_version": "2.1.3",
+      "satisfied_by_locked_wheels": true
+    },
+    {
+      "package": "ai-edge-litert",
+      "requirement": "tqdm",
+      "active_on_target": true,
+      "locked_version": "4.70.1",
+      "satisfied_by_locked_wheels": true
+    },
+    {
+      "package": "ai-edge-litert",
+      "requirement": "typing-extensions",
+      "active_on_target": true,
+      "locked_version": "4.16.0",
+      "satisfied_by_locked_wheels": true
+    },
+    {
+      "package": "ai-edge-litert",
+      "requirement": "protobuf",
+      "active_on_target": true,
+      "locked_version": "7.36.2",
+      "satisfied_by_locked_wheels": true
+    },
+    {
+      "package": "ai-edge-litert",
+      "requirement": "ml_dtypes",
+      "active_on_target": true,
+      "locked_version": "0.7.0",
+      "satisfied_by_locked_wheels": true
+    },
+    {
+      "package": "ai-edge-litert",
+      "requirement": "ai-edge-litert-sdk-intel-nightly; extra == \"npu-intel\"",
+      "active_on_target": false,
+      "locked_version": null,
+      "satisfied_by_locked_wheels": null
+    },
+    {
+      "package": "ai-edge-litert",
+      "requirement": "ai-edge-litert-sdk-intel-nightly; extra == \"npu-sdk\"",
+      "active_on_target": false,
+      "locked_version": null,
+      "satisfied_by_locked_wheels": null
+    },
+    {
+      "package": "ai-edge-litert",
+      "requirement": "ai-edge-litert-sdk-qualcomm~=0.2.0; (sys_platform != \"win32\" or platform_machine != \"ARM64\") and extra == \"npu-sdk\"",
+      "active_on_target": false,
+      "locked_version": null,
+      "satisfied_by_locked_wheels": null
+    },
+    {
+      "package": "ai-edge-litert",
+      "requirement": "ai-edge-litert-sdk-qualcomm>=2.4.0; (sys_platform == \"win32\" and platform_machine == \"ARM64\") and extra == \"npu-sdk\"",
+      "active_on_target": false,
+      "locked_version": null,
+      "satisfied_by_locked_wheels": null
+    },
+    {
+      "package": "ai-edge-litert",
+      "requirement": "ai-edge-litert-sdk-mediatek~=0.2.0; extra == \"npu-sdk\"",
+      "active_on_target": false,
+      "locked_version": null,
+      "satisfied_by_locked_wheels": null
+    },
+    {
+      "package": "ai-edge-litert",
+      "requirement": "lark; extra == \"model-utils\"",
+      "active_on_target": false,
+      "locked_version": null,
+      "satisfied_by_locked_wheels": null
+    },
+    {
+      "package": "ai-edge-litert",
+      "requirement": "xdsl==0.28.0; extra == \"model-utils\"",
+      "active_on_target": false,
+      "locked_version": null,
+      "satisfied_by_locked_wheels": null
+    },
+    {
+      "package": "ml-dtypes",
+      "requirement": "numpy>=2.0.0",
+      "active_on_target": true,
+      "locked_version": "2.1.3",
+      "satisfied_by_locked_wheels": true
+    },
+    {
+      "package": "ml-dtypes",
+      "requirement": "numpy>=2.1.0; python_version >= \"3.13\"",
+      "active_on_target": true,
+      "locked_version": "2.1.3",
+      "satisfied_by_locked_wheels": true
+    },
+    {
+      "package": "ml-dtypes",
+      "requirement": "numpy>=2.3.0; python_version >= \"3.14\"",
+      "active_on_target": false,
+      "locked_version": "2.1.3",
+      "satisfied_by_locked_wheels": null
+    },
+    {
+      "package": "ml-dtypes",
+      "requirement": "absl-py; extra == \"dev\"",
+      "active_on_target": false,
+      "locked_version": null,
+      "satisfied_by_locked_wheels": null
+    },
+    {
+      "package": "ml-dtypes",
+      "requirement": "pytest; extra == \"dev\"",
+      "active_on_target": false,
+      "locked_version": null,
+      "satisfied_by_locked_wheels": null
+    },
+    {
+      "package": "ml-dtypes",
+      "requirement": "pytest-xdist; extra == \"dev\"",
+      "active_on_target": false,
+      "locked_version": null,
+      "satisfied_by_locked_wheels": null
+    },
+    {
+      "package": "ml-dtypes",
+      "requirement": "pylint>=2.6.0; extra == \"dev\"",
+      "active_on_target": false,
+      "locked_version": null,
+      "satisfied_by_locked_wheels": null
+    },
+    {
+      "package": "ml-dtypes",
+      "requirement": "pyink; extra == \"dev\"",
+      "active_on_target": false,
+      "locked_version": null,
+      "satisfied_by_locked_wheels": null
+    },
+    {
+      "package": "opencv-contrib-python",
+      "requirement": "numpy<2.0; python_version < \"3.9\"",
+      "active_on_target": false,
+      "locked_version": "2.1.3",
+      "satisfied_by_locked_wheels": null
+    },
+    {
+      "package": "opencv-contrib-python",
+      "requirement": "numpy>=2; python_version >= \"3.9\"",
+      "active_on_target": true,
+      "locked_version": "2.1.3",
+      "satisfied_by_locked_wheels": true
+    },
+    {
+      "package": "pillow",
+      "requirement": "furo; extra == \"docs\"",
+      "active_on_target": false,
+      "locked_version": null,
+      "satisfied_by_locked_wheels": null
+    },
+    {
+      "package": "pillow",
+      "requirement": "olefile; extra == \"docs\"",
+      "active_on_target": false,
+      "locked_version": null,
+      "satisfied_by_locked_wheels": null
+    },
+    {
+      "package": "pillow",
+      "requirement": "sphinx>=8.2; extra == \"docs\"",
+      "active_on_target": false,
+      "locked_version": null,
+      "satisfied_by_locked_wheels": null
+    },
+    {
+      "package": "pillow",
+      "requirement": "sphinx-autobuild; extra == \"docs\"",
+      "active_on_target": false,
+      "locked_version": null,
+      "satisfied_by_locked_wheels": null
+    },
+    {
+      "package": "pillow",
+      "requirement": "sphinx-copybutton; extra == \"docs\"",
+      "active_on_target": false,
+      "locked_version": null,
+      "satisfied_by_locked_wheels": null
+    },
+    {
+      "package": "pillow",
+      "requirement": "sphinx-inline-tabs; extra == \"docs\"",
+      "active_on_target": false,
+      "locked_version": null,
+      "satisfied_by_locked_wheels": null
+    },
+    {
+      "package": "pillow",
+      "requirement": "sphinxext-opengraph; extra == \"docs\"",
+      "active_on_target": false,
+      "locked_version": null,
+      "satisfied_by_locked_wheels": null
+    },
+    {
+      "package": "pillow",
+      "requirement": "olefile; extra == \"fpx\"",
+      "active_on_target": false,
+      "locked_version": null,
+      "satisfied_by_locked_wheels": null
+    },
+    {
+      "package": "pillow",
+      "requirement": "olefile; extra == \"mic\"",
+      "active_on_target": false,
+      "locked_version": null,
+      "satisfied_by_locked_wheels": null
+    },
+    {
+      "package": "pillow",
+      "requirement": "arro3-compute; extra == \"test-arrow\"",
+      "active_on_target": false,
+      "locked_version": null,
+      "satisfied_by_locked_wheels": null
+    },
+    {
+      "package": "pillow",
+      "requirement": "arro3-core; extra == \"test-arrow\"",
+      "active_on_target": false,
+      "locked_version": null,
+      "satisfied_by_locked_wheels": null
+    },
+    {
+      "package": "pillow",
+      "requirement": "nanoarrow; extra == \"test-arrow\"",
+      "active_on_target": false,
+      "locked_version": null,
+      "satisfied_by_locked_wheels": null
+    },
+    {
+      "package": "pillow",
+      "requirement": "pyarrow; extra == \"test-arrow\"",
+      "active_on_target": false,
+      "locked_version": null,
+      "satisfied_by_locked_wheels": null
+    },
+    {
+      "package": "pillow",
+      "requirement": "coverage>=7.4.2; extra == \"tests\"",
+      "active_on_target": false,
+      "locked_version": null,
+      "satisfied_by_locked_wheels": null
+    },
+    {
+      "package": "pillow",
+      "requirement": "defusedxml; extra == \"tests\"",
+      "active_on_target": false,
+      "locked_version": null,
+      "satisfied_by_locked_wheels": null
+    },
+    {
+      "package": "pillow",
+      "requirement": "markdown2; extra == \"tests\"",
+      "active_on_target": false,
+      "locked_version": null,
+      "satisfied_by_locked_wheels": null
+    },
+    {
+      "package": "pillow",
+      "requirement": "olefile; extra == \"tests\"",
+      "active_on_target": false,
+      "locked_version": null,
+      "satisfied_by_locked_wheels": null
+    },
+    {
+      "package": "pillow",
+      "requirement": "packaging; extra == \"tests\"",
+      "active_on_target": false,
+      "locked_version": null,
+      "satisfied_by_locked_wheels": null
+    },
+    {
+      "package": "pillow",
+      "requirement": "psutil; (sys_platform == \"linux\" or sys_platform == \"darwin\") and extra == \"tests\"",
+      "active_on_target": false,
+      "locked_version": null,
+      "satisfied_by_locked_wheels": null
+    },
+    {
+      "package": "pillow",
+      "requirement": "pytest; extra == \"tests\"",
+      "active_on_target": false,
+      "locked_version": null,
+      "satisfied_by_locked_wheels": null
+    },
+    {
+      "package": "pillow",
+      "requirement": "pytest-cov; extra == \"tests\"",
+      "active_on_target": false,
+      "locked_version": null,
+      "satisfied_by_locked_wheels": null
+    },
+    {
+      "package": "pillow",
+      "requirement": "pytest-timeout; extra == \"tests\"",
+      "active_on_target": false,
+      "locked_version": null,
+      "satisfied_by_locked_wheels": null
+    },
+    {
+      "package": "pillow",
+      "requirement": "pytest-xdist; extra == \"tests\"",
+      "active_on_target": false,
+      "locked_version": null,
+      "satisfied_by_locked_wheels": null
+    },
+    {
+      "package": "pillow",
+      "requirement": "setuptools; extra == \"tests\"",
+      "active_on_target": false,
+      "locked_version": null,
+      "satisfied_by_locked_wheels": null
+    },
+    {
+      "package": "pillow",
+      "requirement": "trove-classifiers>=2024.10.12; extra == \"tests\"",
+      "active_on_target": false,
+      "locked_version": null,
+      "satisfied_by_locked_wheels": null
+    },
+    {
+      "package": "pillow",
+      "requirement": "defusedxml; extra == \"xmp\"",
+      "active_on_target": false,
+      "locked_version": null,
+      "satisfied_by_locked_wheels": null
+    },
+    {
+      "package": "tqdm",
+      "requirement": "colorama; platform_system == \"Windows\"",
+      "active_on_target": false,
+      "locked_version": null,
+      "satisfied_by_locked_wheels": null
+    },
+    {
+      "package": "tqdm",
+      "requirement": "requests; extra == \"discord\"",
+      "active_on_target": false,
+      "locked_version": null,
+      "satisfied_by_locked_wheels": null
+    },
+    {
+      "package": "tqdm",
+      "requirement": "envwrap; extra == \"discord\"",
+      "active_on_target": false,
+      "locked_version": null,
+      "satisfied_by_locked_wheels": null
+    },
+    {
+      "package": "tqdm",
+      "requirement": "slack-sdk; extra == \"slack\"",
+      "active_on_target": false,
+      "locked_version": null,
+      "satisfied_by_locked_wheels": null
+    },
+    {
+      "package": "tqdm",
+      "requirement": "envwrap; extra == \"slack\"",
+      "active_on_target": false,
+      "locked_version": null,
+      "satisfied_by_locked_wheels": null
+    },
+    {
+      "package": "tqdm",
+      "requirement": "requests; extra == \"telegram\"",
+      "active_on_target": false,
+      "locked_version": null,
+      "satisfied_by_locked_wheels": null
+    },
+    {
+      "package": "tqdm",
+      "requirement": "envwrap; extra == \"telegram\"",
+      "active_on_target": false,
+      "locked_version": null,
+      "satisfied_by_locked_wheels": null
+    },
+    {
+      "package": "tqdm",
+      "requirement": "ipywidgets>=6; extra == \"notebook\"",
+      "active_on_target": false,
+      "locked_version": null,
+      "satisfied_by_locked_wheels": null
+    }
+  ],
+  "conflicts": [],
+  "conflict_count": 0,
+  "actual_installation_tested": false
+}

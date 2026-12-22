@@ -1,0 +1,116 @@
+{
+  "selection_id": "WRINKLES_V3_TFLITE_VARIANT_SELECTION_V1",
+  "model_version": "WRINKLES_V3_DETECTION_EXPERIMENTAL",
+  "selected_candidate": "V3_EPOCH_002",
+  "selection_status": "SELECTED_FOR_EXPERIMENTAL_TECHNICAL_CONTINUATION",
+  "selected_variant": "TFLITE_FLOAT32",
+  "selected_model_path": "/kaggle/working/SmartMirror_AI/Wrinkles/04_Deployment/TFLite_Float32/CELL_143_Float32_Conversion_20261202T162938_516837Z/Wrinkles_V3_Experimental_Float32.tflite",
+  "selected_model_sha256": "a413daf3847c803015983d5fde7163024c9be14229e02edd40378d2d701f416b",
+  "selected_model_size_bytes": 4480176,
+  "parameter_count": 1113841,
+  "source_configuration_path": "/kaggle/working/SmartMirror_AI/Wrinkles/00_Research/DS21_Skin_Problem_MultiLabel/CELL_136_V3_Detection_Experimental_Freeze_20261202T153854_918448Z/Wrinkles_V3_Detection_Experimental_LOCKED.json",
+  "source_configuration_sha256": "a969d0256deab843ab9ac83e9fd0388f8ee65ba13314e315a8c8d11707c647b3",
+  "experimental_acceptance_path": "/kaggle/working/SmartMirror_AI/Wrinkles/00_Research/DS21_Skin_Problem_MultiLabel/CELL_142_Experimental_Acceptance_20261202T162204_448190Z/Wrinkles_V3_Experimental_Acceptance_LOCKED.json",
+  "experimental_acceptance_sha256": "4dc7695e8d08498b70e6a8247932b6c39f85acc7f89776524de74f0bcbe86d3a",
+  "parity_protocol_path": "/kaggle/working/SmartMirror_AI/Wrinkles/04_Deployment/Parity_Evaluation/CELL_146_Real_Image_Parity_20261202T163947_682007Z/Wrinkles_TFLite_Parity_Protocol_LOCKED.json",
+  "parity_protocol_sha256": "0575aa70b1593774f747b2816165b41fdb92e907aaeeeaa9f1beec5db13b52a3",
+  "parity_report_path": "/kaggle/working/SmartMirror_AI/Wrinkles/04_Deployment/Parity_Evaluation/CELL_146_Real_Image_Parity_20261202T163947_682007Z/CELL_146_Final_Report.json",
+  "parity_report_sha256": "962d8f7a38fb2a87f8b6cc2e5dae49aca286b6ec0c9cd53f43ae6edaed1ad6b1",
+  "formal_numerical_parity_passed": false,
+  "formal_functional_parity_passed": false,
+  "detection_agreement_on_182_images": 1.0,
+  "experimental_continuation_authorized": true,
+  "performance_evaluation_authorized": true,
+  "actual_hardware_verification_authorized": true,
+  "original_parity_failure_preserved": true,
+  "parity_failure_waived": false,
+  "alternative_variant": {
+    "variant": "TFLITE_FLOAT16",
+    "path": "/kaggle/working/SmartMirror_AI/Wrinkles/04_Deployment/TFLite_Float16/CELL_144_Float16_Conversion_20261202T163204_188104Z/Wrinkles_V3_Experimental_Float16.tflite",
+    "sha256": "f924734632876a638e6517bc4dae957a7a135ee35483e83bc7db4b547b32c757",
+    "status": "EXCLUDED_FROM_DEPLOYMENT",
+    "retained_for_documentation": true
+  },
+  "input": {
+    "image_scope": "WHOLE_FACE",
+    "shape": [
+      1,
+      320,
+      320,
+      3
+    ],
+    "color_space": "RGB",
+    "dtype": "float32",
+    "pixel_range": [
+      0,
+      255
+    ],
+    "resize": "DIRECT_BILINEAR",
+    "external_normalization": false,
+    "internal_preprocessing": true
+  },
+  "output": {
+    "shape": [
+      1,
+      320,
+      320,
+      1
+    ],
+    "dtype": "float32",
+    "type": "WRINKLE_PROBABILITY_MAP",
+    "range": [
+      0,
+      1
+    ]
+  },
+  "segmentation_threshold": {
+    "exact_float32_value": 0.07000000029802322,
+    "display_value": 0.07,
+    "comparison": ">=",
+    "comparison_dtype": "float32",
+    "selected_on_validation": true,
+    "frozen": true
+  },
+  "detection_rule": {
+    "score": "PREDICTED_FOREGROUND_PIXEL_COUNT",
+    "minimum_foreground_pixels": 300,
+    "comparison": ">=",
+    "total_image_pixels": 102400,
+    "minimum_foreground_pct": 0.29296875,
+    "postprocessing": "NONE",
+    "frozen": true,
+    "validated": false
+  },
+  "target_environment": {
+    "device": "Raspberry Pi 4",
+    "os": "Raspberry Pi OS Trixie 64-bit",
+    "architecture": "aarch64",
+    "python": "3.13.x",
+    "python_abi": "cp313",
+    "accelerator": "CPU",
+    "runtime": "LiteRT",
+    "runtime_version": "2.4.0",
+    "shared_virtual_environment": true
+  },
+  "public_output": {
+    "wrinkles_detected": null,
+    "wrinkles_measure": null,
+    "result_status": "NOT_VALIDATED",
+    "clinically_validated": false,
+    "longitudinally_validated": false
+  },
+  "private_experimental_output": {
+    "enabled_for_academic_demonstration": true,
+    "requires_explicit_experimental_mode": true,
+    "status": "EXPERIMENTAL_NOT_VALIDATED",
+    "medical_recommendations_allowed": false,
+    "improvement_tracking_allowed": false
+  },
+  "binary_detection_validated": false,
+  "measurement_validated": false,
+  "fresh_independent_evaluation_completed": false,
+  "redistribution_rights_verified": false,
+  "actual_raspberry_pi_test_completed": false,
+  "production_approved": false,
+  "deployment_approved": false
+}

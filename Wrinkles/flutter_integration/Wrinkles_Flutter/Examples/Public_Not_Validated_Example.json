@@ -1,0 +1,12 @@
+{
+  "wrinkles_detected": null,
+  "wrinkles_measure": null,
+  "measurement_id": "WIAR_V1",
+  "measurement_unit": "percent_of_entire_image",
+  "result_status": "NOT_VALIDATED",
+  "model_version": "WRINKLES_V3_DETECTION_EXPERIMENTAL",
+  "model_variant": "TFLITE_FLOAT32",
+  "inference_ms": 25.0,
+  "clinically_validated": false,
+  "longitudinally_validated": false
+}

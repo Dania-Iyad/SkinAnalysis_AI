@@ -1,0 +1,128 @@
+{
+  "package_version": "1.0",
+  "project": "Smart Mirror AI",
+  "module": "Pigmentation",
+  "model_title": "Melasma Detection with Approximate Pigmentation Estimation",
+  "model_version": "V4_Epoch06",
+  "model_scope": "melasma_focused",
+  "primary_objective": "binary_melasma_detection",
+  "secondary_objective": "approximate_localization_and_experimental_index",
+  "primary_model": {
+    "path": "models/pigmentation_float32.tflite",
+    "format": "TFLite Float32",
+    "sha256": "ffeaa803bcb8b6d0743a146b4ef8eed3ff5f8242365de20a48c797f8cff2ee9a",
+    "status": "PRIMARY"
+  },
+  "alternative_model": {
+    "path": "models/pigmentation_float16_HOLD.tflite",
+    "format": "TFLite Float16",
+    "sha256": "90f317ab2e107ef17ec861b07c151cd4de77ba5c4edf237c98d81c81a57fc544",
+    "status": "HOLD",
+    "automatic_selection_allowed": false
+  },
+  "configuration_sha256": "0ee264836db986749f5813d6a4f09c6424c95fae824c36146ee69ca879437af4",
+  "contract_sha256": "2bd007b52e30c86036d0161b2f5d7a79bb8af904b2e155a571576985a4a4ce5a",
+  "preprocessing_sha256": "21e996713edcc55722b6e3e6f900776a0a8429e0c2ecd96e17a18a51e8f13807",
+  "inference_sha256": "2f708239deee4b934bf28191ae8bb4558e54e04aabbf8642102ca8cfb4bdafc5",
+  "input": {
+    "image_scope": "whole_face",
+    "color_space": "RGB",
+    "shape": [
+      1,
+      224,
+      224,
+      3
+    ],
+    "dtype": "float32",
+    "pixel_range": [
+      0,
+      255
+    ],
+    "resize": "direct_bilinear",
+    "antialias": false,
+    "exif_orientation_correction": true,
+    "external_normalization": false,
+    "internal_preprocessing_preserved": true,
+    "padding": false,
+    "clahe": false,
+    "capture_quality_validation_required": true
+  },
+  "outputs": {
+    "classification": {
+      "shape": [
+        1,
+        1
+      ],
+      "dtype": "float32"
+    },
+    "segmentation": {
+      "shape": [
+        1,
+        224,
+        224,
+        1
+      ],
+      "dtype": "float32"
+    }
+  },
+  "output_tensor_mapping": {
+    "classification": 241,
+    "segmentation": 237
+  },
+  "detection_policy": {
+    "rule": "OR",
+    "classification_threshold": 0.95,
+    "segmentation_detection_threshold": 0.85,
+    "minimum_detection_pixels": 100
+  },
+  "measurement_policy": {
+    "type": "thresholded_soft_melasma_index",
+    "unit": "index_0_100",
+    "version": "1.0-experimental",
+    "threshold": 0.1,
+    "formula": "100 * mean(p * indicator(p >= 0.10))",
+    "denominator_pixels": 50176,
+    "denominator_type": "full_resized_input",
+    "negative_detection_value": 0.0,
+    "invalid_measurement_value": null,
+    "measurement_validated": false,
+    "longitudinal_comparison_validated": false,
+    "clinically_validated": false,
+    "is_validated_facial_skin_percentage": false
+  },
+  "runtime": {
+    "device": "Raspberry Pi 4",
+    "os": "Raspberry Pi OS Trixie 64-bit",
+    "architecture": "aarch64",
+    "python": "3.13.x",
+    "python_abi": "cp313",
+    "engine": "LiteRT",
+    "engine_version": "2.4.0",
+    "execution_device": "CPU",
+    "shared_virtual_environment": true,
+    "separate_environment_allowed": false,
+    "locked_libraries": {
+      "ai-edge-litert": "2.4.0",
+      "numpy": "2.1.3",
+      "opencv-contrib-python": "4.14.0.94",
+      "pillow": "13.0.0",
+      "flatbuffers": "25.12.19",
+      "ml-dtypes": "0.7.0",
+      "protobuf": "7.36.2",
+      "tqdm": "4.70.1",
+      "typing-extensions": "4.16.0",
+      "backports-strenum": "1.2.8"
+    }
+  },
+  "privacy": {
+    "local_inference": true,
+    "cloud_inference": false,
+    "facial_recognition": false,
+    "raw_user_images_saved_by_default": false
+  },
+  "measurement_validated": false,
+  "longitudinal_comparison_validated": false,
+  "clinically_validated": false,
+  "actual_raspberry_pi_tested": false,
+  "production_approved": false
+}

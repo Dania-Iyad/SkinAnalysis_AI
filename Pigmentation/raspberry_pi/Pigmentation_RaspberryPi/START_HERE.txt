@@ -1,0 +1,22 @@
+SMART MIRROR AI — PIGMENTATION MODULE
+
+1. Extract this package on Raspberry Pi 4.
+2. Run python3 tests/verify_package.py.
+3. Activate the existing Skin Type virtual environment.
+4. Run python tests/verify_runtime.py.
+5. Run python tests/smoke_test.py.
+6. Run python tests/benchmark.py.
+7. Return the actual hardware outputs to the AI team.
+
+PRIMARY MODEL: Float32.
+ALTERNATIVE MODEL: Float16 HOLD.
+
+Do not create a separate environment.
+Do not automatically upgrade libraries.
+Do not change model thresholds.
+Do not automatically switch to Float16.
+
+The primary task is binary melasma detection.
+The pigmentation estimate is approximate.
+
+Read README.md before integration.

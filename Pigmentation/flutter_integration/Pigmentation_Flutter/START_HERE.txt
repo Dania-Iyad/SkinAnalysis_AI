@@ -1,0 +1,25 @@
+SMART MIRROR AI — OMAYMA INTEGRATION PACKAGE
+
+1. Read README.md.
+2. Review config/Integration_Contract.json.
+3. Review the actual examples under examples/.
+4. Run the Dart contract tests.
+5. Integrate the Dart model and parser.
+6. Coordinate the final Firebase document schema.
+7. Test authentication and security using an emulator.
+8. Test actual Raspberry Pi to Flutter communication.
+
+PRIMARY MODEL: Float32.
+
+Main objective: Binary melasma detection.
+
+Secondary objective: Approximate pigmentation estimation.
+
+Do not run AI inference inside Flutter.
+
+Do not store raw face images.
+
+Do not treat the experimental index as a facial skin
+percentage or validated improvement measurement.
+
+Production integration requires separate approval.

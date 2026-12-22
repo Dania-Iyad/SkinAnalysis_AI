@@ -1,0 +1,65 @@
+{
+  "package_name": "SmartMirror_Pigmentation_RaspberryPi_V1",
+  "package_version": "1.0",
+  "primary_model": "Float32",
+  "primary_model_sha256": "ffeaa803bcb8b6d0743a146b4ef8eed3ff5f8242365de20a48c797f8cff2ee9a",
+  "float16_status": "HOLD",
+  "float16_sha256": "90f317ab2e107ef17ec861b07c151cd4de77ba5c4edf237c98d81c81a57fc544",
+  "configuration_sha256": "0ee264836db986749f5813d6a4f09c6424c95fae824c36146ee69ca879437af4",
+  "original_runtime_files_verified": 6,
+  "original_arm64_wheels_verified": 10,
+  "shared_preprocessing_tests_passed": 21,
+  "shared_tensor_smoke_tests_passed": 8,
+  "external_technical_tests_passed": 9,
+  "python_source_checks": [
+    {
+      "file": "src/pigmentation_inference.py",
+      "syntax_valid": true,
+      "physical_hardware_execution_tested": false
+    },
+    {
+      "file": "src/pigmentation_preprocessing.py",
+      "syntax_valid": true,
+      "physical_hardware_execution_tested": false
+    },
+    {
+      "file": "src/run_pigmentation.py",
+      "syntax_valid": true,
+      "physical_hardware_execution_tested": false
+    },
+    {
+      "file": "tests/benchmark.py",
+      "syntax_valid": true,
+      "physical_hardware_execution_tested": false
+    },
+    {
+      "file": "tests/smoke_test.py",
+      "syntax_valid": true,
+      "physical_hardware_execution_tested": false
+    },
+    {
+      "file": "tests/verify_package.py",
+      "syntax_valid": true,
+      "physical_hardware_execution_tested": false
+    },
+    {
+      "file": "tests/verify_runtime.py",
+      "syntax_valid": true,
+      "physical_hardware_execution_tested": false
+    }
+  ],
+  "original_preprocessing_preserved": true,
+  "original_inference_preserved": true,
+  "additional_hardware_test_runner_created": true,
+  "additional_runner_hardware_tested": false,
+  "additional_runner_application_contract_approved": false,
+  "raw_face_images_included": false,
+  "actual_raspberry_pi_tested": false,
+  "actual_litert_execution_verified": false,
+  "actual_camera_tested": false,
+  "actual_four_model_integration_tested": false,
+  "measurement_validated": false,
+  "longitudinal_comparison_validated": false,
+  "clinically_validated": false,
+  "production_approved": false
+}

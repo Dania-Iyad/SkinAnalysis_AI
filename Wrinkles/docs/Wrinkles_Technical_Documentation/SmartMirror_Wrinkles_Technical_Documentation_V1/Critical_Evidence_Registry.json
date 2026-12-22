@@ -1,0 +1,57 @@
+{
+  "Wrinkles_V3_Detection_Experimental_LOCKED.json": {
+    "path": "/kaggle/working/SmartMirror_AI/Wrinkles/00_Research/DS21_Skin_Problem_MultiLabel/CELL_136_V3_Detection_Experimental_Freeze_20261202T153854_918448Z/Wrinkles_V3_Detection_Experimental_LOCKED.json",
+    "sha256": "a969d0256deab843ab9ac83e9fd0388f8ee65ba13314e315a8c8d11707c647b3",
+    "size_bytes": 7557
+  },
+  "Wrinkles_V3_Experimental_Acceptance_LOCKED.json": {
+    "path": "/kaggle/working/SmartMirror_AI/Wrinkles/00_Research/DS21_Skin_Problem_MultiLabel/CELL_142_Experimental_Acceptance_20261202T162204_448190Z/Wrinkles_V3_Experimental_Acceptance_LOCKED.json",
+    "sha256": "4dc7695e8d08498b70e6a8247932b6c39f85acc7f89776524de74f0bcbe86d3a",
+    "size_bytes": 1292
+  },
+  "Wrinkles_TFLite_Variant_Selection_LOCKED.json": {
+    "path": "/kaggle/working/SmartMirror_AI/Wrinkles/04_Deployment/Parity_Evaluation/CELL_147_Variant_Selection_20261202T164355_361999Z/Wrinkles_TFLite_Variant_Selection_LOCKED.json",
+    "sha256": "1b9cac86529c2cfff2ba981604fe5950fd9bc2522eb84a80e2efe82349a381ba",
+    "size_bytes": 4666
+  },
+  "Wrinkles_Inference_Output_Contract.json": {
+    "path": "/kaggle/working/SmartMirror_AI/Wrinkles/04_Deployment/Deployment_Scripts/CELL_150_Inference_Module_20261202T164929_787456Z/Wrinkles_Inference_Output_Contract.json",
+    "sha256": "3daf1a17f96f7e3aa6ab00af25885baef1ca5de9657e4ed614e99ac098ad1d5c",
+    "size_bytes": 1485
+  },
+  "Experimental_Evidence_Summary.json": {
+    "path": "/kaggle/working/SmartMirror_AI/Wrinkles/00_Research/DS21_Skin_Problem_MultiLabel/CELL_142_Experimental_Acceptance_20261202T162204_448190Z/Experimental_Evidence_Summary.json",
+    "sha256": "52627ffc73657bfcc17f83ef288c7d9af2d2143a5fd3a2d46af75fede6c5406d",
+    "size_bytes": 1178
+  },
+  "External_14_Image_Model_Comparison.json": {
+    "path": "/kaggle/working/SmartMirror_AI/Wrinkles/04_Deployment/Parity_Evaluation/CELL_146_Real_Image_Parity_20261202T163947_682007Z/External_14_Image_Model_Comparison.json",
+    "sha256": "8a4b5fd6d112242038736b8eca6c1bed5349500ff79986ae49231b57be89f558",
+    "size_bytes": 1693
+  },
+  "Parity_Aggregate_Results.json": {
+    "path": "/kaggle/working/SmartMirror_AI/Wrinkles/04_Deployment/Parity_Evaluation/CELL_146_Real_Image_Parity_20261202T163947_682007Z/Parity_Aggregate_Results.json",
+    "sha256": "b89270182750d5d289975e1a6d3566b2b5b9184bbbc3b9c774ed1d96002182f9",
+    "size_bytes": 8399
+  },
+  "Performance_Benchmark_Summary.json": {
+    "path": "/kaggle/working/SmartMirror_AI/Wrinkles/04_Deployment/Performance_Benchmark/CELL_148_Float32_Benchmark_20261202T164522_617268Z/Performance_Benchmark_Summary.json",
+    "sha256": "573356e79279e08e8498250e746b5f233ed58d0316dccd0c2be51fd99212fe2e",
+    "size_bytes": 5053
+  },
+  "Deployment_Preprocessing_LOCKED.json": {
+    "path": "/kaggle/working/SmartMirror_AI/Wrinkles/04_Deployment/Deployment_Preprocessing/CELL_149_Deployment_Preprocessing_20261202T164753_317592Z/Deployment_Preprocessing_LOCKED.json",
+    "sha256": "b8f6b705eada5ad9391b430f311616374f85a4c4a7351f964d7b318e3c389452",
+    "size_bytes": 1918
+  },
+  "Integration_External_Metrics.json": {
+    "path": "/kaggle/working/SmartMirror_AI/Wrinkles/04_Deployment/Integration_Tests/CELL_151_Integration_Tests_20261202T165039_709842Z/Integration_External_Metrics.json",
+    "sha256": "2a21e9945a1c98b4c615aab6a795b2828401b6b4903429415c61f84f1caefb42",
+    "size_bytes": 370
+  },
+  "Static_Dependency_Audit.json": {
+    "path": "/kaggle/working/SmartMirror_AI/Wrinkles/04_Deployment/Locked_Environment/CELL_152_Locked_Runtime_20261202T165823_077500Z/Static_Dependency_Audit.json",
+    "sha256": "0d5f882b4229f8ecb073600bc7dfbb722a0fde011563c4566de6c1852347ac76",
+    "size_bytes": 12492
+  }
+}

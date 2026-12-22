@@ -1,0 +1,60 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Wrinkles Experimental V1 Public Result",
+  "description": "Current experimental release. Validated detection and measurement are unavailable.",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "wrinkles_detected",
+    "wrinkles_measure",
+    "measurement_id",
+    "measurement_unit",
+    "result_status",
+    "model_version",
+    "model_variant",
+    "inference_ms",
+    "clinically_validated",
+    "longitudinally_validated"
+  ],
+  "properties": {
+    "wrinkles_detected": {
+      "type": "null"
+    },
+    "wrinkles_measure": {
+      "type": "null"
+    },
+    "measurement_id": {
+      "const": "WIAR_V1"
+    },
+    "measurement_unit": {
+      "const": "percent_of_entire_image"
+    },
+    "result_status": {
+      "enum": [
+        "NOT_VALIDATED",
+        "INVALID_INPUT",
+        "INFERENCE_FAILED",
+        "INVALID_MODEL_OUTPUT"
+      ]
+    },
+    "model_version": {
+      "const": "WRINKLES_V3_DETECTION_EXPERIMENTAL"
+    },
+    "model_variant": {
+      "const": "TFLITE_FLOAT32"
+    },
+    "inference_ms": {
+      "type": [
+        "number",
+        "null"
+      ],
+      "minimum": 0
+    },
+    "clinically_validated": {
+      "const": false
+    },
+    "longitudinally_validated": {
+      "const": false
+    }
+  }
+}

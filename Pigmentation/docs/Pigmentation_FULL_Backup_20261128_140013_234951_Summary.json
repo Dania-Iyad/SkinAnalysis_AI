@@ -1,0 +1,21 @@
+{
+  "status": "PASS_FULL_BACKUP_VERIFIED",
+  "created_utc": "2026-11-28T14:02:10.500375+00:00",
+  "source_directory": "/kaggle/working/SmartMirror_AI/Pigmentation",
+  "source_files": 4782,
+  "verified_archived_files": 4782,
+  "source_size_gib": 2.93250491656363,
+  "backup_path": "/kaggle/working/Pigmentation_FULL_Backup_20261128_140013_234951.zip",
+  "backup_size_gib": 2.481582259759307,
+  "backup_sha256": "9f8320fa0685138a6234cc77df7d5ea69fa05658b404d0f206600b0c82c24534",
+  "trained_model_verified": true,
+  "trained_model_sha256": "8f265eb9ed7d8e8fa5e6fd9f07c814ba87d526b788e75d2e3a47b9bc0c03b629",
+  "original_files_unchanged": true,
+  "training_performed": false,
+  "model_modified": false,
+  "files_deleted": false,
+  "notebook_source_included": false,
+  "external_input_datasets_included": false,
+  "local_download_verified": false,
+  "duration_seconds": 117.38562846183777
+}

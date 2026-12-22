@@ -1,0 +1,21 @@
+{
+    "model_name": "skin_type_float32.tflite",
+    "model_sha256": "7408f5064d74c4f2bcce5bfb3748552a1b7b4600018e8b308fdcb8f6465f0612",
+    "preprocessing_sha256": "358524162015906bac090ee286148741fb515d9e5c838632c15bf23e6f3b70fd",
+    "classes": [
+        "dry",
+        "normal",
+        "oily"
+    ],
+    "input_shape": [
+        1,
+        224,
+        224,
+        3
+    ],
+    "input_dtype": "float32",
+    "num_threads": 1,
+    "sample_count": 30,
+    "probability_tolerance": 0.001,
+    "purpose": "Cross-platform deployment parity verification"
+}

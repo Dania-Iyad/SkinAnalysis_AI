@@ -1,0 +1,462 @@
+{
+  "utility": 27,
+  "stage": "FULL_BACKUP_RECOVERY_COVERAGE_VERIFICATION",
+  "full_backup_path": "/kaggle/working/SmartMirror_Wrinkles_FULL_BACKUP_20261202T173214_254173Z.zip",
+  "full_backup_sha256_verified": true,
+  "versions_checked": [
+    {
+      "version": 1,
+      "sources_found": 1,
+      "project_payload_files": 2164,
+      "counts": {
+        "NON_PROJECT_METADATA": 377,
+        "EXACT_PATH_AND_HASH": 2164
+      },
+      "project_payload_exactly_covered": true
+    },
+    {
+      "version": 2,
+      "sources_found": 1,
+      "project_payload_files": 128,
+      "counts": {
+        "NON_PROJECT_METADATA": 1,
+        "EXACT_PATH_AND_HASH": 128
+      },
+      "project_payload_exactly_covered": true
+    },
+    {
+      "version": 3,
+      "sources_found": 1,
+      "project_payload_files": 112,
+      "counts": {
+        "NON_PROJECT_METADATA": 19,
+        "EXACT_PATH_AND_HASH": 112
+      },
+      "project_payload_exactly_covered": true
+    },
+    {
+      "version": 4,
+      "sources_found": 1,
+      "project_payload_files": 43,
+      "counts": {
+        "NON_PROJECT_METADATA": 2,
+        "EXACT_PATH_AND_HASH": 43
+      },
+      "project_payload_exactly_covered": true
+    },
+    {
+      "version": 5,
+      "sources_found": 1,
+      "project_payload_files": 77,
+      "counts": {
+        "NON_PROJECT_METADATA": 2,
+        "EXACT_PATH_AND_HASH": 77
+      },
+      "project_payload_exactly_covered": true
+    },
+    {
+      "version": 6,
+      "sources_found": 1,
+      "project_payload_files": 288,
+      "counts": {
+        "NON_PROJECT_METADATA": 59,
+        "EXACT_PATH_AND_HASH": 288
+      },
+      "project_payload_exactly_covered": true
+    },
+    {
+      "version": 7,
+      "sources_found": 1,
+      "project_payload_files": 59,
+      "counts": {
+        "NON_PROJECT_METADATA": 2,
+        "EXACT_PATH_AND_HASH": 59
+      },
+      "project_payload_exactly_covered": true
+    },
+    {
+      "version": 8,
+      "sources_found": 1,
+      "project_payload_files": 252,
+      "counts": {
+        "NON_PROJECT_METADATA": 113,
+        "EXACT_PATH_AND_HASH": 252
+      },
+      "project_payload_exactly_covered": true
+    },
+    {
+      "version": 9,
+      "sources_found": 1,
+      "project_payload_files": 85,
+      "counts": {
+        "NON_PROJECT_METADATA": 38,
+        "EXACT_PATH_AND_HASH": 85
+      },
+      "project_payload_exactly_covered": true
+    },
+    {
+      "version": 10,
+      "sources_found": 1,
+      "project_payload_files": 645,
+      "counts": {
+        "NON_PROJECT_METADATA": 31,
+        "EXACT_PATH_AND_HASH": 645
+      },
+      "project_payload_exactly_covered": true
+    },
+    {
+      "version": 11,
+      "sources_found": 1,
+      "project_payload_files": 190,
+      "counts": {
+        "NON_PROJECT_METADATA": 4,
+        "EXACT_PATH_AND_HASH": 190
+      },
+      "project_payload_exactly_covered": true
+    },
+    {
+      "version": 12,
+      "sources_found": 1,
+      "project_payload_files": 480,
+      "counts": {
+        "EXACT_PATH_AND_HASH": 480,
+        "NON_PROJECT_METADATA": 11
+      },
+      "project_payload_exactly_covered": true
+    }
+  ],
+  "historical_files_examined": 5182,
+  "all_v1_to_v12_project_payloads_exactly_covered": true,
+  "coverage_issue_count": 0,
+  "coverage_issues": [],
+  "historical_metadata_files": 659,
+  "uncovered_historical_metadata_count": 35,
+  "uncovered_historical_metadata": [
+    {
+      "version": 1,
+      "source": "/kaggle/input/datasets/daniaiyad/wrinkles-session-backup-v1/SmartMirror_Wrinkles_Backup_20261129T181845_271100Z",
+      "relative_path": "RESUME_CHECKPOINT.json",
+      "size_bytes": 975,
+      "sha256": "7d298495cacb41883d80f12876fdf31ea4cff20b4c7ef3b487cf1acde4a718e9",
+      "status": "NON_PROJECT_METADATA",
+      "matching_full_backup_paths": []
+    },
+    {
+      "version": 2,
+      "source": "/kaggle/input/datasets/daniaiyad/backup-v2/Wrinkles_Session_Backup_V2_20261130T091141_284373Z",
+      "relative_path": "RESUME_CHECKPOINT_V2.json",
+      "size_bytes": 755,
+      "sha256": "b621bd494733b7c6859334e3ccc06ed0e03a0015b5d5a867d6676395c782d74d",
+      "status": "NON_PROJECT_METADATA",
+      "matching_full_backup_paths": []
+    },
+    {
+      "version": 3,
+      "source": "/kaggle/input/datasets/daniaiyad/backup3-6/Wrinkles_Session_Backup_V3_20261130T162910_730361Z",
+      "relative_path": "BACKUP_INVENTORY_V3.json",
+      "size_bytes": 35339,
+      "sha256": "807ba08c41a8753f7d4cf830237a1bc80e3af6b24311d00f909cd72f77e8e186",
+      "status": "NON_PROJECT_METADATA",
+      "matching_full_backup_paths": []
+    },
+    {
+      "version": 3,
+      "source": "/kaggle/input/datasets/daniaiyad/backup3-6/Wrinkles_Session_Backup_V3_20261130T162910_730361Z",
+      "relative_path": "DS01_FFHQ_Wrinkle_Clean_Manifest_V1/Documentation/CITATIONS.md",
+      "size_bytes": 998,
+      "sha256": "6ebd35ec64f0f9eda308aaa482403e9ccfe9da2da36b3721424fba1059bac3a0",
+      "status": "NON_PROJECT_METADATA",
+      "matching_full_backup_paths": []
+    },
+    {
+      "version": 3,
+      "source": "/kaggle/input/datasets/daniaiyad/backup3-6/Wrinkles_Session_Backup_V3_20261130T162910_730361Z",
+      "relative_path": "DS01_FFHQ_Wrinkle_Clean_Manifest_V1/Metadata/clean_dataset_inventory.csv",
+      "size_bytes": 233406,
+      "sha256": "39017a469ae30fdb5aa9f57a18112af29a7ed6e29af82748540aa5be70d1b4df",
+      "status": "NON_PROJECT_METADATA",
+      "matching_full_backup_paths": []
+    },
+    {
+      "version": 3,
+      "source": "/kaggle/input/datasets/daniaiyad/backup3-6/Wrinkles_Session_Backup_V3_20261130T162910_730361Z",
+      "relative_path": "DS01_FFHQ_Wrinkle_Clean_Manifest_V1/Metadata/storage_policy.json",
+      "size_bytes": 721,
+      "sha256": "19bbcb2cd5cd9df8ab6dbd41d8489d52a96d649d41f1c30480454ef9143b0c36",
+      "status": "NON_PROJECT_METADATA",
+      "matching_full_backup_paths": []
+    },
+    {
+      "version": 3,
+      "source": "/kaggle/input/datasets/daniaiyad/backup3-6/Wrinkles_Session_Backup_V3_20261130T162910_730361Z",
+      "relative_path": "DS01_FFHQ_Wrinkle_Clean_Manifest_V1/README.md",
+      "size_bytes": 1013,
+      "sha256": "84bc40b9e260c9112b611a884c4d3c640e32a85beac466b4222677d11fa2a16b",
+      "status": "NON_PROJECT_METADATA",
+      "matching_full_backup_paths": []
+    },
+    {
+      "version": 3,
+      "source": "/kaggle/input/datasets/daniaiyad/backup3-6/Wrinkles_Session_Backup_V3_20261130T162910_730361Z",
+      "relative_path": "DS01_FFHQ_Wrinkle_Clean_Manifest_V1/SHA256SUMS.txt",
+      "size_bytes": 1521,
+      "sha256": "4efa4d0a910a60a247150a0790f6505ed10187586fc116bf413cb337ebbeb90b",
+      "status": "NON_PROJECT_METADATA",
+      "matching_full_backup_paths": []
+    },
+    {
+      "version": 3,
+      "source": "/kaggle/input/datasets/daniaiyad/backup3-6/Wrinkles_Session_Backup_V3_20261130T162910_730361Z",
+      "relative_path": "DS01_FFHQ_Wrinkle_Clean_Manifest_V1/dataset-metadata.json",
+      "size_bytes": 164,
+      "sha256": "5de7965e9e1208fb36cf990f5ec2c3876ec3e257903957242544abc307c3210d",
+      "status": "NON_PROJECT_METADATA",
+      "matching_full_backup_paths": []
+    },
+    {
+      "version": 3,
+      "source": "/kaggle/input/datasets/daniaiyad/backup3-6/Wrinkles_Session_Backup_V3_20261130T162910_730361Z",
+      "relative_path": "DS01_FFHQ_Wrinkle_Clean_Manifest_V1/dataset_dependency.json",
+      "size_bytes": 903,
+      "sha256": "1f3b34f5ae6b373351d2d0c039c739dda6665b03a1f34034607a2859aed05665",
+      "status": "NON_PROJECT_METADATA",
+      "matching_full_backup_paths": []
+    },
+    {
+      "version": 3,
+      "source": "/kaggle/input/datasets/daniaiyad/backup3-6/Wrinkles_Session_Backup_V3_20261130T162910_730361Z",
+      "relative_path": "RESUME_CHECKPOINT_V3.json",
+      "size_bytes": 1109,
+      "sha256": "69141756ddcc5fbe36ed46148e92f972e17c737d8081404fa67ac907126db788",
+      "status": "NON_PROJECT_METADATA",
+      "matching_full_backup_paths": []
+    },
+    {
+      "version": 4,
+      "source": "/kaggle/input/datasets/daniaiyad/backup3-6/Wrinkles_Session_Backup_V4_20261130T164952_352739Z",
+      "relative_path": "BACKUP_INVENTORY_V4.json",
+      "size_bytes": 12890,
+      "sha256": "88d8055daa966d03cca9af4407a5a97d8607442e892e8c82ae618ed7c4713674",
+      "status": "NON_PROJECT_METADATA",
+      "matching_full_backup_paths": []
+    },
+    {
+      "version": 4,
+      "source": "/kaggle/input/datasets/daniaiyad/backup3-6/Wrinkles_Session_Backup_V4_20261130T164952_352739Z",
+      "relative_path": "RESUME_CHECKPOINT_V4.json",
+      "size_bytes": 1111,
+      "sha256": "19a876cf8e686413e9f8030f3c2d89bd1c7d03ad629acf03dcadd226ce64c4a5",
+      "status": "NON_PROJECT_METADATA",
+      "matching_full_backup_paths": []
+    },
+    {
+      "version": 5,
+      "source": "/kaggle/input/datasets/daniaiyad/backup3-6/Wrinkles_Session_Backup_V5_20261130T170301_788957Z",
+      "relative_path": "BACKUP_INVENTORY_V5.json",
+      "size_bytes": 24430,
+      "sha256": "0a47b6011485d3526f4f8c675570928ba95de896c662ae76a2c3773e659ae2e8",
+      "status": "NON_PROJECT_METADATA",
+      "matching_full_backup_paths": []
+    },
+    {
+      "version": 5,
+      "source": "/kaggle/input/datasets/daniaiyad/backup3-6/Wrinkles_Session_Backup_V5_20261130T170301_788957Z",
+      "relative_path": "RESUME_CHECKPOINT_V5.json",
+      "size_bytes": 1570,
+      "sha256": "e93b15f59b471a9f3f6db45279e95c910a7a0c7594e86f8075dd99f40ae43594",
+      "status": "NON_PROJECT_METADATA",
+      "matching_full_backup_paths": []
+    },
+    {
+      "version": 6,
+      "source": "/kaggle/input/datasets/daniaiyad/backup3-6/Wrinkles_Session_Backup_V6_20261130T190330_710657Z",
+      "relative_path": "BACKUP_INVENTORY_V6.json",
+      "size_bytes": 91795,
+      "sha256": "337d96de34b8be84fc4a6b9bafbca32a6b8c73b2b4fd229cf6faea0d0ae7d22f",
+      "status": "NON_PROJECT_METADATA",
+      "matching_full_backup_paths": []
+    },
+    {
+      "version": 6,
+      "source": "/kaggle/input/datasets/daniaiyad/backup3-6/Wrinkles_Session_Backup_V6_20261130T190330_710657Z",
+      "relative_path": "RESUME_CHECKPOINT_V6.json",
+      "size_bytes": 2149,
+      "sha256": "75a7ef690d4317ae74236a430c1fdd492d08e4c94b96076653beeae583d82dc6",
+      "status": "NON_PROJECT_METADATA",
+      "matching_full_backup_paths": []
+    },
+    {
+      "version": 7,
+      "source": "/kaggle/input/datasets/daniaiyad/backup7-10/Wrinkles_Session_Backup_V7_20261201T124736_701309Z",
+      "relative_path": "BACKUP_INVENTORY_V7.json",
+      "size_bytes": 17272,
+      "sha256": "5d8fccdab058f049186221cf100c7faafa2b33ce75512ef1cc966f3e4f3b5bf8",
+      "status": "NON_PROJECT_METADATA",
+      "matching_full_backup_paths": []
+    },
+    {
+      "version": 7,
+      "source": "/kaggle/input/datasets/daniaiyad/backup7-10/Wrinkles_Session_Backup_V7_20261201T124736_701309Z",
+      "relative_path": "RESUME_CHECKPOINT_V7.json",
+      "size_bytes": 1489,
+      "sha256": "44fcf57429dd598b77d6c1cb5685041c93aa8cb6dd492b6ba47fe282d7942ad5",
+      "status": "NON_PROJECT_METADATA",
+      "matching_full_backup_paths": []
+    },
+    {
+      "version": 8,
+      "source": "/kaggle/input/datasets/daniaiyad/backup7-10/Wrinkles_Session_Backup_V8_20261201T133035_248581Z",
+      "relative_path": "BACKUP_INVENTORY_V8.json",
+      "size_bytes": 81424,
+      "sha256": "8cdb9124c8ffb83894d1e46589da9a31b55c5641dc713d4b7822fa29c02adb31",
+      "status": "NON_PROJECT_METADATA",
+      "matching_full_backup_paths": []
+    },
+    {
+      "version": 8,
+      "source": "/kaggle/input/datasets/daniaiyad/backup7-10/Wrinkles_Session_Backup_V8_20261201T133035_248581Z",
+      "relative_path": "RESUME_CHECKPOINT_V8.json",
+      "size_bytes": 2335,
+      "sha256": "d92bc8b53b568ca3211b4898f11113aaaa1507d24212828c6bd8dce22edf043d",
+      "status": "NON_PROJECT_METADATA",
+      "matching_full_backup_paths": []
+    },
+    {
+      "version": 8,
+      "source": "/kaggle/input/datasets/daniaiyad/backup7-10/Wrinkles_Session_Backup_V8_20261201T133035_248581Z",
+      "relative_path": "Wrinkles_Independent_Test_Visual_Audit_20261201T132412_727382Z.zip.sha256",
+      "size_bytes": 133,
+      "sha256": "ffbdbddb1309aeaae47f1278a25697348e801da02243a7862723c13bc9b32f1d",
+      "status": "NON_PROJECT_METADATA",
+      "matching_full_backup_paths": []
+    },
+    {
+      "version": 9,
+      "source": "/kaggle/input/datasets/daniaiyad/backup7-10/Wrinkles_Session_Backup_V9_20261201T135409_729594Z",
+      "relative_path": "BACKUP_INVENTORY_V9.json",
+      "size_bytes": 26472,
+      "sha256": "0166b5780a20d1db2ac71a67ab63d7d4df34c02e07bb1ef0f4b4e370874b4fee",
+      "status": "NON_PROJECT_METADATA",
+      "matching_full_backup_paths": []
+    },
+    {
+      "version": 9,
+      "source": "/kaggle/input/datasets/daniaiyad/backup7-10/Wrinkles_Session_Backup_V9_20261201T135409_729594Z",
+      "relative_path": "RESUME_CHECKPOINT_V9.json",
+      "size_bytes": 1988,
+      "sha256": "eab81bd67d594f65b88840fe7ac7c297e50e42d44c54f7f391397cc928430003",
+      "status": "NON_PROJECT_METADATA",
+      "matching_full_backup_paths": []
+    },
+    {
+      "version": 9,
+      "source": "/kaggle/input/datasets/daniaiyad/backup7-10/Wrinkles_Session_Backup_V9_20261201T135409_729594Z",
+      "relative_path": "Wrinkles_External_Visual_Audit_20261201T134551_786791Z.zip.sha256",
+      "size_bytes": 125,
+      "sha256": "c13bf0d9cf2cb47bacfe8c7ef32601d2e874a584d42c95820e2092b693a17458",
+      "status": "NON_PROJECT_METADATA",
+      "matching_full_backup_paths": []
+    },
+    {
+      "version": 10,
+      "source": "/kaggle/input/datasets/daniaiyad/backup7-10/Wrinkles_Session_Backup_V10_20261201T145500_175126Z",
+      "relative_path": "BACKUP_FILE_INVENTORY.json",
+      "size_bytes": 304762,
+      "sha256": "a8f19c001099f1dff860fbd4b932e24865ac1bcc022030917cc47aec7623855b",
+      "status": "NON_PROJECT_METADATA",
+      "matching_full_backup_paths": []
+    },
+    {
+      "version": 10,
+      "source": "/kaggle/input/datasets/daniaiyad/backup7-10/Wrinkles_Session_Backup_V10_20261201T145500_175126Z",
+      "relative_path": "BACKUP_SHA256SUMS.txt",
+      "size_bytes": 132219,
+      "sha256": "9673bb3fed4ba38db37f59f98cdb197f85fdd5feb00adf3d0ed21c629f2b9e49",
+      "status": "NON_PROJECT_METADATA",
+      "matching_full_backup_paths": []
+    },
+    {
+      "version": 10,
+      "source": "/kaggle/input/datasets/daniaiyad/backup7-10/Wrinkles_Session_Backup_V10_20261201T145500_175126Z",
+      "relative_path": "RESUME_CHECKPOINT.json",
+      "size_bytes": 5767,
+      "sha256": "207c492b36efc65f481701fb8858d7ffe344bbedba8198b792c6933d269ba5e0",
+      "status": "NON_PROJECT_METADATA",
+      "matching_full_backup_paths": []
+    },
+    {
+      "version": 11,
+      "source": "/kaggle/input/datasets/daniaiyad/backup11/Wrinkles_Session_Backup_V11_20261201T175150_197378Z",
+      "relative_path": "BACKUP_FILE_INVENTORY.json",
+      "size_bytes": 88710,
+      "sha256": "0c7de29df6ddd068cc0a9dce8da28713f216697dcb3b58fde35826626a5d5eac",
+      "status": "NON_PROJECT_METADATA",
+      "matching_full_backup_paths": []
+    },
+    {
+      "version": 11,
+      "source": "/kaggle/input/datasets/daniaiyad/backup11/Wrinkles_Session_Backup_V11_20261201T175150_197378Z",
+      "relative_path": "BACKUP_SHA256SUMS.txt",
+      "size_bytes": 38837,
+      "sha256": "0cb0988952131bb34fb456c41ef3290142042501d4cac8fefd35f88daab1aeea",
+      "status": "NON_PROJECT_METADATA",
+      "matching_full_backup_paths": []
+    },
+    {
+      "version": 11,
+      "source": "/kaggle/input/datasets/daniaiyad/backup11/Wrinkles_Session_Backup_V11_20261201T175150_197378Z",
+      "relative_path": "EXCLUDED_FILES.json",
+      "size_bytes": 1250,
+      "sha256": "0ef3fe0d04f22a446f9ff2d37b2b15e277c2c64786be6591c3b91caf0f5d1723",
+      "status": "NON_PROJECT_METADATA",
+      "matching_full_backup_paths": []
+    },
+    {
+      "version": 11,
+      "source": "/kaggle/input/datasets/daniaiyad/backup11/Wrinkles_Session_Backup_V11_20261201T175150_197378Z",
+      "relative_path": "RESUME_CHECKPOINT.json",
+      "size_bytes": 24252,
+      "sha256": "75293df3b7fd9f4f268008d4c4a7f5e490e5787cf52bc23dce0ed792142a950c",
+      "status": "NON_PROJECT_METADATA",
+      "matching_full_backup_paths": []
+    },
+    {
+      "version": 12,
+      "source": "/kaggle/working/Wrinkles_Session_Backup_V12_20261202T171502_385050Z.zip",
+      "relative_path": "Recovery/Wrinkles_CELL_153_Resume.json",
+      "size_bytes": 2037,
+      "sha256": "0344dbdc820c7bff3453196bfa5e1b0bc9de08983f283d1c2c694feade77f22a",
+      "status": "NON_PROJECT_METADATA",
+      "matching_full_backup_paths": []
+    },
+    {
+      "version": 12,
+      "source": "/kaggle/working/Wrinkles_Session_Backup_V12_20261202T171502_385050Z.zip",
+      "relative_path": "Recovery/Wrinkles_CELL_154_Resume.json",
+      "size_bytes": 1522,
+      "sha256": "aa099bddaa939be2f080c8adcf6944b5bf42f5da440bb7d1e2d3c6abde530768",
+      "status": "NON_PROJECT_METADATA",
+      "matching_full_backup_paths": []
+    },
+    {
+      "version": 12,
+      "source": "/kaggle/working/Wrinkles_Session_Backup_V12_20261202T171502_385050Z.zip",
+      "relative_path": "Recovery/Wrinkles_CELL_155_Resume.json",
+      "size_bytes": 808,
+      "sha256": "9925119d14eb96a4dfc391cf67e6166401a7e000b5d0f63900a447e02f65e51b",
+      "status": "NON_PROJECT_METADATA",
+      "matching_full_backup_paths": []
+    }
+  ],
+  "archive_zip_candidates": [],
+  "archive_zip_coverage_verified": false,
+  "original_v1_to_v11_zip_bytes_verified": false,
+  "historical_completeness_verified": false,
+  "actual_restore_test_completed": false,
+  "local_download_integrity_verified": false,
+  "raw_datasets_required_separately": true,
+  "final_notebook_required_separately": true,
+  "old_backups_safe_to_delete": false,
+  "elapsed_seconds": 115.986,
+  "next_step": "REVIEW_COVERAGE_AND_RESTORE_TEST"
+}

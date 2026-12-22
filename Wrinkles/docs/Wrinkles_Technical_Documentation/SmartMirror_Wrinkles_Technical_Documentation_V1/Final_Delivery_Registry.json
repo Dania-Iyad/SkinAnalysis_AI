@@ -1,0 +1,24 @@
+[
+  {
+    "cell": 153,
+    "recipient": "Shahd",
+    "zip_filename": "SmartMirror_Wrinkles_RaspberryPi_V1_20261202T170413_438926Z.zip",
+    "zip_sha256": "dc854ffa616a009717e230eb79262e29b5d9a4266bf4a0a84df892fd8311c6f2",
+    "zip_size_bytes": 98190612,
+    "package_files": 111,
+    "package_status": "FINALIZED_FOR_PRIVATE_ACADEMIC_HARDWARE_TESTING",
+    "production_approved": false,
+    "deployment_approved": false
+  },
+  {
+    "cell": 154,
+    "recipient": "Omayma",
+    "zip_filename": "SmartMirror_Wrinkles_Flutter_V1_20261202T171048_746153Z.zip",
+    "zip_sha256": "9bb5527dbeba8e2a120be59fa6df5bcac8365d48058ad681b520ff336f46380c",
+    "zip_size_bytes": 22737,
+    "package_files": 24,
+    "package_status": "FINALIZED_FOR_PRIVATE_ACADEMIC_INTEGRATION",
+    "production_approved": false,
+    "deployment_approved": false
+  }
+]

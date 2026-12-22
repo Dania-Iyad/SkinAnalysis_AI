@@ -1,0 +1,40 @@
+{
+    "image": "tests/sample_images/synthetic_rgb.png",
+    "image_sha256": "dba91b1f87a859b482f50351580550de78e35d7b458fe4b303330e874a38dae6",
+    "image_type": "synthetic technical test",
+    "ground_truth_skin_type": null,
+    "reference_platform": "Kaggle x86_64 CPU",
+    "num_threads": 1,
+    "probability_tolerances": {
+        "float32": 0.001,
+        "float16": 0.01
+    },
+    "predictions": {
+        "float32": {
+            "skin_type": "normal",
+            "class_index": 1,
+            "confidence": 0.8750842213630676,
+            "probabilities": {
+                "dry": 0.05188482627272606,
+                "normal": 0.8750842213630676,
+                "oily": 0.07303095608949661
+            },
+            "model_variant": "float32",
+            "inference_ms": 4.815749000044889,
+            "clinically_validated": false
+        },
+        "float16": {
+            "skin_type": "normal",
+            "class_index": 1,
+            "confidence": 0.8762751817703247,
+            "probabilities": {
+                "dry": 0.05190744996070862,
+                "normal": 0.8762751817703247,
+                "oily": 0.07181737571954727
+            },
+            "model_variant": "float16",
+            "inference_ms": 4.8037500000646105,
+            "clinically_validated": false
+        }
+    }
+}

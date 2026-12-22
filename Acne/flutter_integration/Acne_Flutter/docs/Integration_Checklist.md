@@ -1,0 +1,21 @@
+# Omayma Integration Checklist
+
+- [ ] Confirm existing Flutter dependencies.
+- [ ] Copy Dart models and parser.
+- [ ] Confirm the shared analysis document schema.
+- [ ] Coordinate trusted result writer with Shahd.
+- [ ] Verify positive prediction.
+- [ ] Verify negative prediction.
+- [ ] Verify pending state.
+- [ ] Verify failed state.
+- [ ] Verify Firestore bounding box conversion.
+- [ ] Verify authenticated user isolation.
+- [ ] Verify authentication session changes.
+- [ ] Verify result history ordering.
+- [ ] Verify other model fields remain unchanged.
+- [ ] Verify no raw image storage or display.
+- [ ] Run Flutter analyzer.
+- [ ] Run Dart unit tests.
+- [ ] Verify Firebase emulator security rules.
+- [ ] Verify end-to-end integration.
+- [ ] Return integration verification evidence.

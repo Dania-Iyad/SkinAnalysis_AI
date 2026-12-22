@@ -1,0 +1,50 @@
+{
+  "input": "Whole Face RGB",
+  "image_file_exif_correction": true,
+  "camera_color_order_explicit": true,
+  "resize": "Direct bilinear",
+  "resize_backend": "OpenCV INTER_LINEAR",
+  "cast_to_float32_before_resize": true,
+  "input_shape": [
+    1,
+    224,
+    224,
+    3
+  ],
+  "input_dtype": "float32",
+  "pixel_range": [
+    0,
+    255
+  ],
+  "antialias": false,
+  "padding": false,
+  "external_normalization": false,
+  "internal_model_preprocessing": true,
+  "clahe": false,
+  "smoothing": false,
+  "beauty_filters": false,
+  "hue_saturation_adjustments": false,
+  "face_landmarks": false,
+  "face_segmentation": false,
+  "helper_models": false,
+  "tensorflow_required_on_pi": false,
+  "quality_assessment": {
+    "diagnostic_metrics_only": true,
+    "constant_image_rejected": true,
+    "corrupt_image_rejected": true,
+    "invalid_shape_rejected": true,
+    "transparent_image_rejected": true,
+    "brightness_threshold_validated": false,
+    "blur_threshold_validated": false,
+    "whole_face_verification_implemented": false
+  },
+  "engineering_parity_limits": {
+    "input_mean_absolute_difference": 0.01,
+    "input_maximum_absolute_difference": 0.15,
+    "detection_agreement_required": true,
+    "gated_null_agreement_required": true
+  },
+  "limits_fixed_before_evaluation": true,
+  "clinical_thresholds": false,
+  "measurement_acceptance_limit": null
+}

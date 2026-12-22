@@ -1,0 +1,58 @@
+[
+    {
+        "filename": "synthetic_01.png",
+        "result": {
+            "acne_detected": false,
+            "acne_measure": 0,
+            "acne_locations": []
+        },
+        "fallback": false,
+        "boxes_416": []
+    },
+    {
+        "filename": "synthetic_02.png",
+        "result": {
+            "acne_detected": false,
+            "acne_measure": 0,
+            "acne_locations": []
+        },
+        "fallback": false,
+        "boxes_416": []
+    },
+    {
+        "filename": "synthetic_03.png",
+        "result": {
+            "acne_detected": true,
+            "acne_measure": 2,
+            "acne_locations": [
+                [
+                    117.44294782785269,
+                    92.86937500880315,
+                    133.16743938739484,
+                    119.38164571615366
+                ],
+                [
+                    117.3256451533391,
+                    116.03603794024541,
+                    131.1789277150081,
+                    141.630194572302
+                ]
+            ]
+        },
+        "fallback": false,
+        "boxes_416": [
+            [
+                131.68804931640625,
+                66.26699829101562,
+                149.31982421875,
+                85.18484497070312
+            ],
+            [
+                131.5565185546875,
+                82.7975845336914,
+                147.09011840820312,
+                101.06031036376953
+            ]
+        ]
+    }
+]

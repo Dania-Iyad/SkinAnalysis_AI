@@ -1,0 +1,172 @@
+[
+    {
+        "relative_path": "01_target_assignment_v2.py",
+        "size_bytes": 36,
+        "sha256": "3b1a78306f067cac7880a3de29aca7ef931404564a76e5b38cf282c8f290aa2e"
+    },
+    {
+        "relative_path": "02_acne_postprocessing.py",
+        "size_bytes": 33,
+        "sha256": "a9d83655e052c69e9588a4d4ef3adc5cf3649a72c29acf0a9165947174b03e0c"
+    },
+    {
+        "relative_path": "Config/Application_Output_Contract.json",
+        "size_bytes": 958,
+        "sha256": "f4065674fa2c4d42727ca0290346655d5d33d82bd900718937433a9047be8ffc"
+    },
+    {
+        "relative_path": "Config/Locked_Deployment_Requirements.json",
+        "size_bytes": 1371,
+        "sha256": "cc501f7ba00885fd72d9ba77be4baeb11431506a51633d05e6f249e84c132197"
+    },
+    {
+        "relative_path": "Config/Package_Metadata.json",
+        "size_bytes": 886,
+        "sha256": "f02fad1c9c84c8581c43d1b05d6d91ae24abe3dc58eedf745584ac009ca9675f"
+    },
+    {
+        "relative_path": "Config/Preprocessing_Config.json",
+        "size_bytes": 1122,
+        "sha256": "96421b860d38cca7e687a7f09226fe52f5e2393fce1b58e2d05d5fca271e4d06"
+    },
+    {
+        "relative_path": "Config/Selected_Deployment_Config.json",
+        "size_bytes": 2503,
+        "sha256": "e16a13fa2e29f495a163f70badc059c476c0794c14646e943f46d522e1f09188"
+    },
+    {
+        "relative_path": "Docs/CELL_72_Report.json",
+        "size_bytes": 2758,
+        "sha256": "c678362e74388a17b964c50c0107a2d87642d0d4bbc8f9890d32ce93e5dfa6ae"
+    },
+    {
+        "relative_path": "Docs/CELL_73_Report.json",
+        "size_bytes": 6295,
+        "sha256": "ba2d540d3597de12c2325f32fa7f646509526440994e68b441cdbca7ea1d5042"
+    },
+    {
+        "relative_path": "Docs/CELL_74_Report.json",
+        "size_bytes": 1632,
+        "sha256": "91957d134818472d140c05b70ebabae56e3ec8344634acd249265149715f1848"
+    },
+    {
+        "relative_path": "Docs/HANDOVER_STATUS.md",
+        "size_bytes": 1167,
+        "sha256": "78d9fb412eab1251573e0c451cb0aef7e7ce5aa9586cb72f01b48e0b6134580e"
+    },
+    {
+        "relative_path": "Docs/Shahd_RaspberryPi_Acceptance_Checklist.json",
+        "size_bytes": 5174,
+        "sha256": "c00cd2df1e2c28ed9bbfb9117c859125a072a7e6847e771f0bd8997c6a04a302"
+    },
+    {
+        "relative_path": "Environment/SmartMirror_Runtime_V1_LOCKED.json",
+        "size_bytes": 967,
+        "sha256": "1cf828f2b06c02db1d1a8f43e80a115dbcfa673a6dde80350cb43b3b73575e5e"
+    },
+    {
+        "relative_path": "Environment/Unified_Runtime_Resource_Registry.json",
+        "size_bytes": 2,
+        "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+    },
+    {
+        "relative_path": "Environment/check_environment.py",
+        "size_bytes": 2898,
+        "sha256": "c42db2869a28f9eeeb3abd452a79c27945b2acc94d6c8d205fc32718c1d7038b"
+    },
+    {
+        "relative_path": "Environment/requirements_raspberry_pi.txt",
+        "size_bytes": 203,
+        "sha256": "a798ee42f438aeb3461a64ebf54aad7ce4b5c5314e721d057c9d8caff29b77d8"
+    },
+    {
+        "relative_path": "Examples/analyze_image.py",
+        "size_bytes": 748,
+        "sha256": "6b316fb446a902aec8360bf3fc7b75e9a781b2cb518502711ac29b9cff39407e"
+    },
+    {
+        "relative_path": "Examples/camera_integration.py",
+        "size_bytes": 1096,
+        "sha256": "a4325687e682d454fc6bc535a1545c799cb1334453f699eea94eed9dc6491135"
+    },
+    {
+        "relative_path": "Models/Acne_Experimental_Float32.tflite",
+        "size_bytes": 4131836,
+        "sha256": "62c308e56f81fa10a60ec9f72f1b7a9bf0030eaba570cd1ae1504fa955c17d69"
+    },
+    {
+        "relative_path": "README.md",
+        "size_bytes": 3447,
+        "sha256": "03a1e74c87e289ce8788c2feca9517abd800ef84d5315d48016322ffd48e4652"
+    },
+    {
+        "relative_path": "START_HERE.md",
+        "size_bytes": 1657,
+        "sha256": "2fc99baa2a0a65101318e58ddb5e09d583f6e5841069284fb15884fe1ff378fd"
+    },
+    {
+        "relative_path": "Tests/Reference/Reference_Results.json",
+        "size_bytes": 1449,
+        "sha256": "1929bc6e4e655d4ddaf93fce92acf2613b26579763584c8ce0f9ab14b3eae373"
+    },
+    {
+        "relative_path": "Tests/Reference/Reference_Tensors.npz",
+        "size_bytes": 963738,
+        "sha256": "8f4e864629136dbcc80c147af1488c1d30ea9fc77bbd10f8e34eabbfb74bf7a0"
+    },
+    {
+        "relative_path": "Tests/Reference/synthetic_01.png",
+        "size_bytes": 582,
+        "sha256": "6136c589990570da18516f44f2d24f7364234a34642efa98345ac69f583dd7f4"
+    },
+    {
+        "relative_path": "Tests/Reference/synthetic_02.png",
+        "size_bytes": 1468,
+        "sha256": "ded3e854d4d36c632a60ae0644a99c8622a0b700e1b724fe430ffcc103fbb900"
+    },
+    {
+        "relative_path": "Tests/Reference/synthetic_03.png",
+        "size_bytes": 650363,
+        "sha256": "73b935e5b299b9640481cb82d043612266a1fa8e7239e9c8b88976ae4472130f"
+    },
+    {
+        "relative_path": "Tests/verify_raspberry_pi.py",
+        "size_bytes": 11835,
+        "sha256": "dc666ccd96da2996556203acfe538734f93b3dc73db5a6dbbf010e3b10385ec4"
+    },
+    {
+        "relative_path": "postprocessing.py",
+        "size_bytes": 33,
+        "sha256": "a9d83655e052c69e9588a4d4ef3adc5cf3649a72c29acf0a9165947174b03e0c"
+    },
+    {
+        "relative_path": "src/__init__.py",
+        "size_bytes": 46,
+        "sha256": "8851a9b7e880b144506834cce59829cb5f736204477f81567ecba27483885bde"
+    },
+    {
+        "relative_path": "src/inference.py",
+        "size_bytes": 10278,
+        "sha256": "e9c06ecdf9fa3cb48d8307260fc5dadeb138129177039d0a35fc119abc6e5a9c"
+    },
+    {
+        "relative_path": "src/postprocessing.py",
+        "size_bytes": 9501,
+        "sha256": "3a34d82b60a78ab8411def1e2347cc9a0722dfe49540485ec9262529cbdb73f4"
+    },
+    {
+        "relative_path": "src/preprocessing.py",
+        "size_bytes": 3336,
+        "sha256": "af26e363afc0ee043ff3c9cf10986c0e8c1ca75810ecef5c9751941465a48a5c"
+    },
+    {
+        "relative_path": "src/target_assignment.py",
+        "size_bytes": 8372,
+        "sha256": "6c8a1ce45e6498b052059593b597d94f9f7e5525ade4d80494274d8f557622d4"
+    },
+    {
+        "relative_path": "target_assignment.py",
+        "size_bytes": 36,
+        "sha256": "3b1a78306f067cac7880a3de29aca7ef931404564a76e5b38cf282c8f290aa2e"
+    }
+]

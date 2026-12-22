@@ -1,0 +1,74 @@
+{
+  "model_version": "V4_Epoch06",
+  "configuration_id": "MELASMA_V4_E06_EXP_V1",
+  "configuration_sha256": "0ee264836db986749f5813d6a4f09c6424c95fae824c36146ee69ca879437af4",
+  "input": {
+    "image_scope": "whole_face",
+    "color_space": "RGB",
+    "shape": [
+      1,
+      224,
+      224,
+      3
+    ],
+    "dtype": "float32",
+    "pixel_range": [
+      0,
+      255
+    ],
+    "resize": "direct_bilinear",
+    "antialias": false,
+    "exif_orientation_correction": true,
+    "external_normalization": false,
+    "internal_preprocessing_preserved": true,
+    "padding": false,
+    "clahe": false,
+    "capture_quality_validation_required": true
+  },
+  "outputs": {
+    "classification": {
+      "shape": [
+        1,
+        1
+      ],
+      "dtype": "float32"
+    },
+    "segmentation": {
+      "shape": [
+        1,
+        224,
+        224,
+        1
+      ],
+      "dtype": "float32"
+    }
+  },
+  "output_tensor_mapping_source": "TFLite_Model_Manifest.json",
+  "detection_policy": {
+    "rule": "OR",
+    "classification_threshold": 0.95,
+    "segmentation_detection_threshold": 0.85,
+    "minimum_detection_pixels": 100
+  },
+  "measurement_policy": {
+    "type": "thresholded_soft_melasma_index",
+    "unit": "index_0_100",
+    "version": "1.0-experimental",
+    "threshold": 0.1,
+    "formula": "100 * mean(p * indicator(p >= 0.10))",
+    "denominator_pixels": 50176,
+    "denominator_type": "full_resized_input",
+    "negative_detection_value": 0.0,
+    "invalid_measurement_value": null,
+    "measurement_validated": false,
+    "longitudinal_comparison_validated": false,
+    "clinically_validated": false,
+    "is_validated_facial_skin_percentage": false
+  },
+  "visualization_threshold": 0.5,
+  "helper_models_used": false,
+  "facial_region_segmentation_used": false,
+  "landmark_processing_used": false,
+  "cloud_inference_used": false,
+  "runtime_capture_quality_validation_pending": true
+}

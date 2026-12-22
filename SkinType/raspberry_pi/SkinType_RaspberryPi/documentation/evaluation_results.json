@@ -1,0 +1,210 @@
+{
+    "project": "Smart Mirror",
+    "component": "Skin Type Classification",
+    "architecture": "MobileNetV3Small",
+    "selected_experiment": "Exp04_Padding_Free",
+    "dataset": "FaceSkinType",
+    "classes": [
+        "dry",
+        "normal",
+        "oily"
+    ],
+    "dataset_distribution": {
+        "training": 935,
+        "validation": 259,
+        "independent_test": 252,
+        "total": 1446
+    },
+    "keras_validation_metrics": {
+        "accuracy": 0.7335907335907336,
+        "balanced_accuracy": 0.7358524453190277,
+        "macro_f1": 0.7340807122001681,
+        "validation_loss": 0.6928460477650813,
+        "dry_recall": 0.7654320987654321,
+        "normal_recall": 0.6774193548387096,
+        "oily_recall": 0.7647058823529411,
+        "confusion_matrix": [
+            [
+                62,
+                11,
+                8
+            ],
+            [
+                19,
+                63,
+                11
+            ],
+            [
+                9,
+                11,
+                65
+            ]
+        ]
+    },
+    "keras_independent_test_metrics": {
+        "samples": 252,
+        "correct_predictions": 180,
+        "incorrect_predictions": 72,
+        "accuracy": 0.7142857142857143,
+        "balanced_accuracy": 0.714246,
+        "macro_f1": 0.714296,
+        "class_recall": {
+            "dry": 0.7439024390243902,
+            "normal": 0.7159090909090909,
+            "oily": 0.6829268292682927
+        },
+        "confusion_matrix": [
+            [
+                61,
+                12,
+                9
+            ],
+            [
+                15,
+                63,
+                10
+            ],
+            [
+                12,
+                14,
+                56
+            ]
+        ],
+        "class_order": [
+            "dry",
+            "normal",
+            "oily"
+        ]
+    },
+    "tflite_validation_metrics": [
+        {
+            "model": "Keras",
+            "samples": 259,
+            "correct": 190,
+            "accuracy": 0.7335907336,
+            "balanced_accuracy": 0.7358524453,
+            "macro_f1": 0.7340807122,
+            "dry_recall": 0.7654320988,
+            "normal_recall": 0.6774193548,
+            "oily_recall": 0.7647058824
+        },
+        {
+            "model": "Float32",
+            "samples": 259,
+            "correct": 190,
+            "accuracy": 0.7335907336,
+            "balanced_accuracy": 0.7358524453,
+            "macro_f1": 0.7340807122,
+            "dry_recall": 0.7654320988,
+            "normal_recall": 0.6774193548,
+            "oily_recall": 0.7647058824
+        },
+        {
+            "model": "Float16",
+            "samples": 259,
+            "correct": 188,
+            "accuracy": 0.7258687259,
+            "balanced_accuracy": 0.7281529896,
+            "macro_f1": 0.7264367584,
+            "dry_recall": 0.7530864198,
+            "normal_recall": 0.6666666667,
+            "oily_recall": 0.7647058824
+        }
+    ],
+    "tflite_prediction_parity": [
+        {
+            "model": "Float32",
+            "matching_predictions": 259,
+            "changed_predictions": 0,
+            "argmax_agreement": 1.0,
+            "mean_absolute_probability_difference": 9.608e-07,
+            "max_absolute_probability_difference": 6.0499e-06,
+            "keras_correct_tflite_wrong": 0,
+            "keras_wrong_tflite_correct": 0,
+            "accuracy_delta_pp": 0.0
+        },
+        {
+            "model": "Float16",
+            "matching_predictions": 257,
+            "changed_predictions": 2,
+            "argmax_agreement": 0.9922779923,
+            "mean_absolute_probability_difference": 0.0026791086,
+            "max_absolute_probability_difference": 0.0360915065,
+            "keras_correct_tflite_wrong": 2,
+            "keras_wrong_tflite_correct": 0,
+            "accuracy_delta_pp": -0.7722007722
+        }
+    ],
+    "deployment_preprocessing_comparison": [
+        {
+            "model": "float32",
+            "samples": 259,
+            "reference_accuracy": 0.7335907336,
+            "deployment_accuracy": 0.7335907336,
+            "balanced_accuracy": 0.7358524453,
+            "macro_f1": 0.7340807122,
+            "dry_recall": 0.7654320988,
+            "normal_recall": 0.6774193548,
+            "oily_recall": 0.7647058824,
+            "matching_predictions": 259,
+            "changed_predictions": 0,
+            "prediction_agreement": 1.0,
+            "mean_probability_difference": 6.794e-07,
+            "max_probability_difference": 9.1791e-06,
+            "accuracy_delta_pp": 0.0
+        },
+        {
+            "model": "float16",
+            "samples": 259,
+            "reference_accuracy": 0.7258687259,
+            "deployment_accuracy": 0.7258687259,
+            "balanced_accuracy": 0.7281529896,
+            "macro_f1": 0.7264367584,
+            "dry_recall": 0.7530864198,
+            "normal_recall": 0.6666666667,
+            "oily_recall": 0.7647058824,
+            "matching_predictions": 259,
+            "changed_predictions": 0,
+            "prediction_agreement": 1.0,
+            "mean_probability_difference": 6.741e-07,
+            "max_probability_difference": 5.3644e-06,
+            "accuracy_delta_pp": 0.0
+        }
+    ],
+    "pixel_parity": {
+        "mean_absolute_pixel_difference": 3.55430942201914e-05,
+        "maximum_absolute_pixel_difference": 0.0245361328125,
+        "overall_rmse": 0.00015106023932986632
+    },
+    "validation_inference_timing": {
+        "float32": {
+            "samples": 259,
+            "threads": 1,
+            "warmup_iterations": 5,
+            "mean_inference_ms": 2.434302073348611,
+            "median_inference_ms": 2.3373610001726774,
+            "p95_inference_ms": 3.2649416003550864,
+            "inference_successful": true
+        },
+        "float16": {
+            "samples": 259,
+            "threads": 1,
+            "warmup_iterations": 5,
+            "mean_inference_ms": 2.4459155365723793,
+            "median_inference_ms": 2.3514590011473047,
+            "p95_inference_ms": 3.2724326987590757,
+            "inference_successful": true
+        }
+    },
+    "timing_platform": "Kaggle x86_64 CPU",
+    "primary_model": "skin_type_float32.tflite",
+    "alternative_model": "skin_type_float16.tflite",
+    "primary_model_selection_reason": "Float32 preserved all 259 Keras validation classifications with zero accuracy loss.",
+    "original_performance_targets_fully_met": false,
+    "independent_test_reused_after_selection": false,
+    "tflite_independent_test_evaluated": false,
+    "raspberry_pi_verified": false,
+    "real_mirror_verified": false,
+    "clinically_validated": false,
+    "production_ready": false
+}

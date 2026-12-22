@@ -1,0 +1,10 @@
+{
+  "images_compared": 182,
+  "historical_cache_is_formal_reference": false,
+  "previous_strict_cache_parity_failure_waived": false,
+  "maximum_absolute_probability_difference": 0.00014865398406982422,
+  "mean_absolute_probability_difference": 2.0666738445072703e-08,
+  "total_mask_disagreement_pixels": 0,
+  "detection_agreement": 1.0,
+  "strict_cache_probability_parity_passed": false
+}

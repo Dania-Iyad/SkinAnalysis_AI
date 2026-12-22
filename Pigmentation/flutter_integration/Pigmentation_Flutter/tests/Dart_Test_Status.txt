@@ -1,0 +1,12 @@
+Dart SDK was not available in the Kaggle environment.
+
+Dart source files and test runner were generated.
+
+Dart analysis and execution remain pending.
+
+No SDK was installed.
+
+Run on the Flutter development machine:
+
+    dart analyze lib
+    dart tests/pigmentation_contract_test.dart

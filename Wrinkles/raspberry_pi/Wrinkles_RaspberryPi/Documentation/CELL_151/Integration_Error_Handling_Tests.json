@@ -1,0 +1,247 @@
+[
+  {
+    "test": "none_rgb",
+    "mode": "public",
+    "expected_status": "INVALID_INPUT",
+    "actual_status": "INVALID_INPUT",
+    "passed": true
+  },
+  {
+    "test": "none_rgb",
+    "mode": "experimental",
+    "expected_status": "INVALID_INPUT",
+    "actual_status": "INVALID_INPUT",
+    "passed": true
+  },
+  {
+    "test": "string_rgb",
+    "mode": "public",
+    "expected_status": "INVALID_INPUT",
+    "actual_status": "INVALID_INPUT",
+    "passed": true
+  },
+  {
+    "test": "string_rgb",
+    "mode": "experimental",
+    "expected_status": "INVALID_INPUT",
+    "actual_status": "INVALID_INPUT",
+    "passed": true
+  },
+  {
+    "test": "empty_rgb",
+    "mode": "public",
+    "expected_status": "INVALID_INPUT",
+    "actual_status": "INVALID_INPUT",
+    "passed": true
+  },
+  {
+    "test": "empty_rgb",
+    "mode": "experimental",
+    "expected_status": "INVALID_INPUT",
+    "actual_status": "INVALID_INPUT",
+    "passed": true
+  },
+  {
+    "test": "grayscale_rgb",
+    "mode": "public",
+    "expected_status": "INVALID_INPUT",
+    "actual_status": "INVALID_INPUT",
+    "passed": true
+  },
+  {
+    "test": "grayscale_rgb",
+    "mode": "experimental",
+    "expected_status": "INVALID_INPUT",
+    "actual_status": "INVALID_INPUT",
+    "passed": true
+  },
+  {
+    "test": "rgba_rgb",
+    "mode": "public",
+    "expected_status": "INVALID_INPUT",
+    "actual_status": "INVALID_INPUT",
+    "passed": true
+  },
+  {
+    "test": "rgba_rgb",
+    "mode": "experimental",
+    "expected_status": "INVALID_INPUT",
+    "actual_status": "INVALID_INPUT",
+    "passed": true
+  },
+  {
+    "test": "float_rgb",
+    "mode": "public",
+    "expected_status": "INVALID_INPUT",
+    "actual_status": "INVALID_INPUT",
+    "passed": true
+  },
+  {
+    "test": "float_rgb",
+    "mode": "experimental",
+    "expected_status": "INVALID_INPUT",
+    "actual_status": "INVALID_INPUT",
+    "passed": true
+  },
+  {
+    "test": "uint16_bgr",
+    "mode": "public",
+    "expected_status": "INVALID_INPUT",
+    "actual_status": "INVALID_INPUT",
+    "passed": true
+  },
+  {
+    "test": "uint16_bgr",
+    "mode": "experimental",
+    "expected_status": "INVALID_INPUT",
+    "actual_status": "INVALID_INPUT",
+    "passed": true
+  },
+  {
+    "test": "batch_bgr",
+    "mode": "public",
+    "expected_status": "INVALID_INPUT",
+    "actual_status": "INVALID_INPUT",
+    "passed": true
+  },
+  {
+    "test": "batch_bgr",
+    "mode": "experimental",
+    "expected_status": "INVALID_INPUT",
+    "actual_status": "INVALID_INPUT",
+    "passed": true
+  },
+  {
+    "test": "none_bgr",
+    "mode": "public",
+    "expected_status": "INVALID_INPUT",
+    "actual_status": "INVALID_INPUT",
+    "passed": true
+  },
+  {
+    "test": "none_bgr",
+    "mode": "experimental",
+    "expected_status": "INVALID_INPUT",
+    "actual_status": "INVALID_INPUT",
+    "passed": true
+  },
+  {
+    "test": "missing_file",
+    "mode": "public",
+    "expected_status": "INVALID_INPUT",
+    "actual_status": "INVALID_INPUT",
+    "passed": true
+  },
+  {
+    "test": "missing_file",
+    "mode": "experimental",
+    "expected_status": "INVALID_INPUT",
+    "actual_status": "INVALID_INPUT",
+    "passed": true
+  },
+  {
+    "test": "corrupt_file",
+    "mode": "public",
+    "expected_status": "INVALID_INPUT",
+    "actual_status": "INVALID_INPUT",
+    "passed": true
+  },
+  {
+    "test": "corrupt_file",
+    "mode": "experimental",
+    "expected_status": "INVALID_INPUT",
+    "actual_status": "INVALID_INPUT",
+    "passed": true
+  },
+  {
+    "test": "directory_input",
+    "mode": "public",
+    "expected_status": "INVALID_INPUT",
+    "actual_status": "INVALID_INPUT",
+    "passed": true
+  },
+  {
+    "test": "directory_input",
+    "mode": "experimental",
+    "expected_status": "INVALID_INPUT",
+    "actual_status": "INVALID_INPUT",
+    "passed": true
+  },
+  {
+    "test": "none_file",
+    "mode": "public",
+    "expected_status": "INVALID_INPUT",
+    "actual_status": "INVALID_INPUT",
+    "passed": true
+  },
+  {
+    "test": "none_file",
+    "mode": "experimental",
+    "expected_status": "INVALID_INPUT",
+    "actual_status": "INVALID_INPUT",
+    "passed": true
+  },
+  {
+    "test": "nan_output",
+    "mode": "experimental",
+    "expected_status": "INVALID_MODEL_OUTPUT",
+    "actual_status": "INVALID_MODEL_OUTPUT",
+    "passed": true
+  },
+  {
+    "test": "infinite_output",
+    "mode": "experimental",
+    "expected_status": "INVALID_MODEL_OUTPUT",
+    "actual_status": "INVALID_MODEL_OUTPUT",
+    "passed": true
+  },
+  {
+    "test": "wrong_shape",
+    "mode": "experimental",
+    "expected_status": "INVALID_MODEL_OUTPUT",
+    "actual_status": "INVALID_MODEL_OUTPUT",
+    "passed": true
+  },
+  {
+    "test": "wrong_dtype",
+    "mode": "experimental",
+    "expected_status": "INVALID_MODEL_OUTPUT",
+    "actual_status": "INVALID_MODEL_OUTPUT",
+    "passed": true
+  },
+  {
+    "test": "negative_probability",
+    "mode": "experimental",
+    "expected_status": "INVALID_MODEL_OUTPUT",
+    "actual_status": "INVALID_MODEL_OUTPUT",
+    "passed": true
+  },
+  {
+    "test": "probability_above_one",
+    "mode": "experimental",
+    "expected_status": "INVALID_MODEL_OUTPUT",
+    "actual_status": "INVALID_MODEL_OUTPUT",
+    "passed": true
+  },
+  {
+    "test": "injected_runtime_failure",
+    "mode": "experimental",
+    "expected_status": "INFERENCE_FAILED",
+    "actual_status": "INFERENCE_FAILED",
+    "passed": true
+  },
+  {
+    "test": "closed_interpreter",
+    "mode": "public",
+    "expected_status": "INFERENCE_FAILED",
+    "actual_status": "INFERENCE_FAILED",
+    "passed": true
+  },
+  {
+    "test": "closed_interpreter",
+    "mode": "experimental",
+    "expected_status": "INFERENCE_FAILED",
+    "actual_status": "INFERENCE_FAILED",
+    "passed": true
+  }
+]

@@ -1,0 +1,50 @@
+{
+    "project": "Smart Mirror",
+    "task": "Skin Type Classification",
+    "architecture": "MobileNetV3Small",
+    "selected_experiment": "Exp04_Padding_Free",
+    "runtime_environment": "SmartMirror_Runtime_V1",
+    "runtime_version": "2.4.0",
+    "input_shape": [
+        1,
+        224,
+        224,
+        3
+    ],
+    "input_dtype": "float32",
+    "input_color_format": "RGB",
+    "input_pixel_range": [
+        0,
+        255
+    ],
+    "resize_method": "bilinear",
+    "resize_type": "direct_resize",
+    "resize_antialias": false,
+    "padding": false,
+    "clahe": false,
+    "external_normalization": false,
+    "internal_model_preprocessing": true,
+    "roi_segmentation": false,
+    "class_mapping": {
+        "0": "dry",
+        "1": "normal",
+        "2": "oily"
+    },
+    "output_type": "softmax_probabilities",
+    "confidence_threshold": null,
+    "target_device": "Raspberry Pi 4",
+    "target_architecture": "aarch64",
+    "deployment_variant_selected": true,
+    "raspberry_pi_verified": false,
+    "real_mirror_verified": false,
+    "clinically_validated": false,
+    "production_ready": false,
+    "primary_deployment_model": "skin_type_float32.tflite",
+    "primary_deployment_model_sha256": "7408f5064d74c4f2bcce5bfb3748552a1b7b4600018e8b308fdcb8f6465f0612",
+    "alternative_deployment_model": "skin_type_float16.tflite",
+    "alternative_deployment_model_sha256": "aba424b6af2f8d62e09c3de852e95b12bf182adc845a46c4dcdf44bfe1a81945",
+    "validation_prediction_parity_verified": true,
+    "deployment_resize_parity_verified": true,
+    "deployment_preprocessing_verified": true,
+    "deployment_preprocessing_summary": "/kaggle/working/SmartMirror_SkinType/04_Deployment/Deployment_Preprocessing/step239_preprocessing_summary.json"
+}

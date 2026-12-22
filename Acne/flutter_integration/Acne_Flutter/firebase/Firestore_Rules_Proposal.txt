@@ -1,0 +1,15 @@
+// PROPOSED RULES FRAGMENT.
+// Review with the existing project's security rules.
+// Do not deploy as a complete replacement.
+//
+// Analysis writes are performed by the authorized backend.
+// Client applications must not fabricate AI results.
+//
+// Other overlapping Firestore rules must also be audited.
+
+match /users/{userId}/analyses/{analysisId} {
+  allow read: if request.auth != null
+              && request.auth.uid == userId;
+
+  allow create, update, delete: if false;
+}

@@ -1,0 +1,9 @@
+{
+    "source": "CELL_73_External_Runtime_Test",
+    "positive_example": "ACTUAL_MODEL_PREDICTION",
+    "negative_example": "ACTUAL_MODEL_PREDICTION",
+    "unavailable_example": "ILLUSTRATIVE_SYSTEM_FAILURE",
+    "clinically_verified": false,
+    "source_images_included": false,
+    "source_filenames_included": false
+}

@@ -1,0 +1,25 @@
+{
+  "examples_are_illustrative": true,
+  "example_inference_ms_is_not_a_benchmark": true,
+  "actual_runtime_examples_file": "Integration_JSON_Examples.json",
+  "public_fields": [
+    "wrinkles_detected",
+    "wrinkles_measure",
+    "measurement_id",
+    "measurement_unit",
+    "result_status",
+    "model_version",
+    "model_variant",
+    "inference_ms",
+    "clinically_validated",
+    "longitudinally_validated"
+  ],
+  "public_statuses": [
+    "NOT_VALIDATED",
+    "INVALID_INPUT",
+    "INFERENCE_FAILED",
+    "INVALID_MODEL_OUTPUT"
+  ],
+  "validated_detection_available": false,
+  "validated_measurement_available": false
+}

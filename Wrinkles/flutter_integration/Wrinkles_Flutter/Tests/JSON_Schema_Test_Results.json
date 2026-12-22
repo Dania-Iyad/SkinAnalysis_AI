@@ -1,0 +1,454 @@
+[
+  {
+    "name": "Public_INFERENCE_FAILED_Example",
+    "expected_valid": true,
+    "actual_valid": true,
+    "passed": true,
+    "errors": []
+  },
+  {
+    "name": "Public_INVALID_INPUT_Example",
+    "expected_valid": true,
+    "actual_valid": true,
+    "passed": true,
+    "errors": []
+  },
+  {
+    "name": "Public_INVALID_MODEL_OUTPUT_Example",
+    "expected_valid": true,
+    "actual_valid": true,
+    "passed": true,
+    "errors": []
+  },
+  {
+    "name": "Public_Not_Validated_Example",
+    "expected_valid": true,
+    "actual_valid": true,
+    "passed": true,
+    "errors": []
+  },
+  {
+    "name": "timing_null",
+    "expected_valid": true,
+    "actual_valid": true,
+    "passed": true,
+    "errors": []
+  },
+  {
+    "name": "timing_zero",
+    "expected_valid": true,
+    "actual_valid": true,
+    "passed": true,
+    "errors": []
+  },
+  {
+    "name": "timing_integer",
+    "expected_valid": true,
+    "actual_valid": true,
+    "passed": true,
+    "errors": []
+  },
+  {
+    "name": "timing_float",
+    "expected_valid": true,
+    "actual_valid": true,
+    "passed": true,
+    "errors": []
+  },
+  {
+    "name": "missing_wrinkles_detected",
+    "expected_valid": false,
+    "actual_valid": false,
+    "passed": true,
+    "errors": [
+      "'wrinkles_detected' is a required property"
+    ]
+  },
+  {
+    "name": "missing_wrinkles_measure",
+    "expected_valid": false,
+    "actual_valid": false,
+    "passed": true,
+    "errors": [
+      "'wrinkles_measure' is a required property"
+    ]
+  },
+  {
+    "name": "missing_measurement_id",
+    "expected_valid": false,
+    "actual_valid": false,
+    "passed": true,
+    "errors": [
+      "'measurement_id' is a required property"
+    ]
+  },
+  {
+    "name": "missing_measurement_unit",
+    "expected_valid": false,
+    "actual_valid": false,
+    "passed": true,
+    "errors": [
+      "'measurement_unit' is a required property"
+    ]
+  },
+  {
+    "name": "missing_result_status",
+    "expected_valid": false,
+    "actual_valid": false,
+    "passed": true,
+    "errors": [
+      "'result_status' is a required property"
+    ]
+  },
+  {
+    "name": "missing_model_version",
+    "expected_valid": false,
+    "actual_valid": false,
+    "passed": true,
+    "errors": [
+      "'model_version' is a required property"
+    ]
+  },
+  {
+    "name": "missing_model_variant",
+    "expected_valid": false,
+    "actual_valid": false,
+    "passed": true,
+    "errors": [
+      "'model_variant' is a required property"
+    ]
+  },
+  {
+    "name": "missing_inference_ms",
+    "expected_valid": false,
+    "actual_valid": false,
+    "passed": true,
+    "errors": [
+      "'inference_ms' is a required property"
+    ]
+  },
+  {
+    "name": "missing_clinically_validated",
+    "expected_valid": false,
+    "actual_valid": false,
+    "passed": true,
+    "errors": [
+      "'clinically_validated' is a required property"
+    ]
+  },
+  {
+    "name": "missing_longitudinally_validated",
+    "expected_valid": false,
+    "actual_valid": false,
+    "passed": true,
+    "errors": [
+      "'longitudinally_validated' is a required property"
+    ]
+  },
+  {
+    "name": "invalid_wrinkles_detected_0",
+    "expected_valid": false,
+    "actual_valid": false,
+    "passed": true,
+    "errors": [
+      "True is not of type 'null'"
+    ]
+  },
+  {
+    "name": "invalid_wrinkles_detected_1",
+    "expected_valid": false,
+    "actual_valid": false,
+    "passed": true,
+    "errors": [
+      "False is not of type 'null'"
+    ]
+  },
+  {
+    "name": "invalid_wrinkles_detected_2",
+    "expected_valid": false,
+    "actual_valid": false,
+    "passed": true,
+    "errors": [
+      "'false' is not of type 'null'"
+    ]
+  },
+  {
+    "name": "invalid_wrinkles_measure_3",
+    "expected_valid": false,
+    "actual_valid": false,
+    "passed": true,
+    "errors": [
+      "0 is not of type 'null'"
+    ]
+  },
+  {
+    "name": "invalid_wrinkles_measure_4",
+    "expected_valid": false,
+    "actual_valid": false,
+    "passed": true,
+    "errors": [
+      "15.5 is not of type 'null'"
+    ]
+  },
+  {
+    "name": "invalid_wrinkles_measure_5",
+    "expected_valid": false,
+    "actual_valid": false,
+    "passed": true,
+    "errors": [
+      "-1 is not of type 'null'"
+    ]
+  },
+  {
+    "name": "invalid_clinically_validated_6",
+    "expected_valid": false,
+    "actual_valid": false,
+    "passed": true,
+    "errors": [
+      "False was expected"
+    ]
+  },
+  {
+    "name": "invalid_clinically_validated_7",
+    "expected_valid": false,
+    "actual_valid": false,
+    "passed": true,
+    "errors": [
+      "False was expected"
+    ]
+  },
+  {
+    "name": "invalid_longitudinally_validated_8",
+    "expected_valid": false,
+    "actual_valid": false,
+    "passed": true,
+    "errors": [
+      "False was expected"
+    ]
+  },
+  {
+    "name": "invalid_longitudinally_validated_9",
+    "expected_valid": false,
+    "actual_valid": false,
+    "passed": true,
+    "errors": [
+      "False was expected"
+    ]
+  },
+  {
+    "name": "invalid_result_status_10",
+    "expected_valid": false,
+    "actual_valid": false,
+    "passed": true,
+    "errors": [
+      "'VALID' is not one of ['NOT_VALIDATED', 'INVALID_INPUT', 'INFERENCE_FAILED', 'INVALID_MODEL_OUTPUT']"
+    ]
+  },
+  {
+    "name": "invalid_result_status_11",
+    "expected_valid": false,
+    "actual_valid": false,
+    "passed": true,
+    "errors": [
+      "'DETECTION_ONLY' is not one of ['NOT_VALIDATED', 'INVALID_INPUT', 'INFERENCE_FAILED', 'INVALID_MODEL_OUTPUT']"
+    ]
+  },
+  {
+    "name": "invalid_result_status_12",
+    "expected_valid": false,
+    "actual_valid": false,
+    "passed": true,
+    "errors": [
+      "'UNKNOWN' is not one of ['NOT_VALIDATED', 'INVALID_INPUT', 'INFERENCE_FAILED', 'INVALID_MODEL_OUTPUT']"
+    ]
+  },
+  {
+    "name": "invalid_result_status_13",
+    "expected_valid": false,
+    "actual_valid": false,
+    "passed": true,
+    "errors": [
+      "None is not one of ['NOT_VALIDATED', 'INVALID_INPUT', 'INFERENCE_FAILED', 'INVALID_MODEL_OUTPUT']"
+    ]
+  },
+  {
+    "name": "invalid_model_variant_14",
+    "expected_valid": false,
+    "actual_valid": false,
+    "passed": true,
+    "errors": [
+      "'TFLITE_FLOAT32' was expected"
+    ]
+  },
+  {
+    "name": "invalid_model_version_15",
+    "expected_valid": false,
+    "actual_valid": false,
+    "passed": true,
+    "errors": [
+      "'WRINKLES_V3_DETECTION_EXPERIMENTAL' was expected"
+    ]
+  },
+  {
+    "name": "invalid_measurement_id_16",
+    "expected_valid": false,
+    "actual_valid": false,
+    "passed": true,
+    "errors": [
+      "'WIAR_V1' was expected"
+    ]
+  },
+  {
+    "name": "invalid_measurement_unit_17",
+    "expected_valid": false,
+    "actual_valid": false,
+    "passed": true,
+    "errors": [
+      "'percent_of_entire_image' was expected"
+    ]
+  },
+  {
+    "name": "invalid_inference_ms_18",
+    "expected_valid": false,
+    "actual_valid": false,
+    "passed": true,
+    "errors": [
+      "-1 is less than the minimum of 0"
+    ]
+  },
+  {
+    "name": "invalid_inference_ms_19",
+    "expected_valid": false,
+    "actual_valid": false,
+    "passed": true,
+    "errors": [
+      "'25' is not of type 'number', 'null'"
+    ]
+  },
+  {
+    "name": "invalid_inference_ms_20",
+    "expected_valid": false,
+    "actual_valid": false,
+    "passed": true,
+    "errors": [
+      "True is not of type 'number', 'null'"
+    ]
+  },
+  {
+    "name": "forbidden_experimental_diagnostics",
+    "expected_valid": false,
+    "actual_valid": false,
+    "passed": true,
+    "errors": [
+      "Additional properties are not allowed ('experimental_diagnostics' was unexpected)"
+    ]
+  },
+  {
+    "name": "forbidden_raw_image",
+    "expected_valid": false,
+    "actual_valid": false,
+    "passed": true,
+    "errors": [
+      "Additional properties are not allowed ('raw_image' was unexpected)"
+    ]
+  },
+  {
+    "name": "forbidden_probability_map",
+    "expected_valid": false,
+    "actual_valid": false,
+    "passed": true,
+    "errors": [
+      "Additional properties are not allowed ('probability_map' was unexpected)"
+    ]
+  },
+  {
+    "name": "forbidden_segmentation_mask",
+    "expected_valid": false,
+    "actual_valid": false,
+    "passed": true,
+    "errors": [
+      "Additional properties are not allowed ('segmentation_mask' was unexpected)"
+    ]
+  },
+  {
+    "name": "forbidden_improvement_percentage",
+    "expected_valid": false,
+    "actual_valid": false,
+    "passed": true,
+    "errors": [
+      "Additional properties are not allowed ('improvement_percentage' was unexpected)"
+    ]
+  },
+  {
+    "name": "forbidden_severity",
+    "expected_valid": false,
+    "actual_valid": false,
+    "passed": true,
+    "errors": [
+      "Additional properties are not allowed ('severity' was unexpected)"
+    ]
+  },
+  {
+    "name": "forbidden_medical_recommendation",
+    "expected_valid": false,
+    "actual_valid": false,
+    "passed": true,
+    "errors": [
+      "Additional properties are not allowed ('medical_recommendation' was unexpected)"
+    ]
+  },
+  {
+    "name": "forbidden_confidence",
+    "expected_valid": false,
+    "actual_valid": false,
+    "passed": true,
+    "errors": [
+      "Additional properties are not allowed ('confidence' was unexpected)"
+    ]
+  },
+  {
+    "name": "root_null",
+    "expected_valid": false,
+    "actual_valid": false,
+    "passed": true,
+    "errors": [
+      "None is not of type 'object'"
+    ]
+  },
+  {
+    "name": "root_array",
+    "expected_valid": false,
+    "actual_valid": false,
+    "passed": true,
+    "errors": [
+      "[] is not of type 'object'"
+    ]
+  },
+  {
+    "name": "root_string",
+    "expected_valid": false,
+    "actual_valid": false,
+    "passed": true,
+    "errors": [
+      "'result' is not of type 'object'"
+    ]
+  },
+  {
+    "name": "root_empty_object",
+    "expected_valid": false,
+    "actual_valid": false,
+    "passed": true,
+    "errors": [
+      "'wrinkles_detected' is a required property",
+      "'wrinkles_measure' is a required property",
+      "'measurement_id' is a required property",
+      "'measurement_unit' is a required property",
+      "'result_status' is a required property",
+      "'model_version' is a required property",
+      "'model_variant' is a required property",
+      "'inference_ms' is a required property",
+      "'clinically_validated' is a required property",
+      "'longitudinally_validated' is a required property"
+    ]
+  }
+]

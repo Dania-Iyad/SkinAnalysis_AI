@@ -1,0 +1,20 @@
+{
+    "platform": "x86_64",
+    "python": "3.13.16 (main, Oct  1 2026, 15:40:24) [GCC 13.3.0]",
+    "iterations": 20,
+    "threads": 1,
+    "models": {
+        "float32": {
+            "mean_inference_ms": 2.244868149955437,
+            "median_inference_ms": 2.253230500173231,
+            "p95_inference_ms": 2.36336245043276,
+            "mean_file_to_prediction_ms": 9.428965249935573
+        },
+        "float16": {
+            "mean_inference_ms": 2.3157292001087626,
+            "median_inference_ms": 2.316002999577904,
+            "p95_inference_ms": 2.439530000447121,
+            "mean_file_to_prediction_ms": 9.397347849699145
+        }
+    }
+}

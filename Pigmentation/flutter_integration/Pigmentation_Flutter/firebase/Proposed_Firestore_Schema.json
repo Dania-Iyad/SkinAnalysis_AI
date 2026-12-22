@@ -1,0 +1,49 @@
+{
+  "approval_status": "PROPOSED_NOT_DEPLOYED",
+  "collection_path": "users/{userId}/analyses/{analysisId}",
+  "document_fields": {
+    "schemaVersion": "string",
+    "userId": "authenticated user identifier",
+    "createdAt": "Firestore server timestamp",
+    "status": "overall analysis status",
+    "skinType": "managed by Skin Type integration",
+    "acne": "managed by Acne integration",
+    "redness": "managed by Redness integration",
+    "pigmentation": {
+      "schemaVersion": "string",
+      "status": "experimental | unavailable",
+      "modelScope": "melasma_focused",
+      "modelVersion": "V4_Epoch06",
+      "modelVariant": "Float32",
+      "modelSha256": "string | null",
+      "configurationSha256": "string | null",
+      "pigmentationDetected": "bool | null",
+      "pigmentationMeasure": "number | null",
+      "experimental": {
+        "melasmaDetected": "bool",
+        "approximatePigmentationIndex": "number | null",
+        "measurementType": "string",
+        "measurementUnit": "string",
+        "measurementVersion": "string"
+      },
+      "inferenceMs": "number | null",
+      "measurementValidated": "bool",
+      "longitudinalComparisonValidated": "bool",
+      "progressCalculationEnabled": "bool",
+      "clinicallyValidated": "bool",
+      "productionApproved": "bool"
+    },
+    "recommendations": "managed by unified recommendation system"
+  },
+  "privacy": {
+    "raw_face_images": false,
+    "image_base64": false,
+    "image_storage_urls": false,
+    "facial_recognition": false
+  },
+  "authentication_required": true,
+  "owner_isolation_required": true,
+  "firebase_credentials_included": false,
+  "firebase_security_rules_deployed": false,
+  "live_database_tested": false
+}

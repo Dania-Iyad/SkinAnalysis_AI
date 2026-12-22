@@ -1,0 +1,49 @@
+{
+  "release": "WRINKLES_EXPERIMENTAL_V1",
+  "status_mapping": {
+    "NOT_VALIDATED": {
+      "english": "Wrinkle assessment is experimental and not yet validated.",
+      "arabic": "تحليل التجاعيد تجريبي وغير معتمد بعد."
+    },
+    "INVALID_INPUT": {
+      "english": "Unable to process the provided image.",
+      "arabic": "تعذرت معالجة الصورة المدخلة."
+    },
+    "INFERENCE_FAILED": {
+      "english": "Wrinkle analysis could not be completed.",
+      "arabic": "تعذر إكمال تحليل التجاعيد."
+    },
+    "INVALID_MODEL_OUTPUT": {
+      "english": "Wrinkle analysis result is unavailable.",
+      "arabic": "نتيجة تحليل التجاعيد غير متاحة."
+    }
+  },
+  "missing_result_policy": {
+    "display": "Result unavailable",
+    "convert_null_to_false": false,
+    "convert_null_to_zero": false
+  },
+  "public_display": {
+    "show_validated_wrinkle_presence": false,
+    "show_validated_wrinkle_measure": false,
+    "show_severity": false,
+    "show_improvement": false,
+    "show_medical_recommendations": false
+  },
+  "private_academic_demo": {
+    "allowed": true,
+    "requires_explicit_experimental_mode": true,
+    "required_label": "EXPERIMENTAL_NOT_VALIDATED",
+    "separate_from_public_result": true,
+    "public_firestore_storage_allowed": false,
+    "medical_recommendations_allowed": false,
+    "improvement_tracking_allowed": false
+  },
+  "future_validated_release_requires": [
+    "New approved output contract",
+    "Independent binary detection validation",
+    "Validated numerical measurement",
+    "Target hardware verification",
+    "Explicit integration approval"
+  ]
+}

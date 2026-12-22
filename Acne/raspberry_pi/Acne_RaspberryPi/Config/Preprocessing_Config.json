@@ -1,0 +1,40 @@
+{
+    "candidate_id": "ACNE_EXPERIMENTAL_CELL58_V1",
+    "model_sha256": "62c308e56f81fa10a60ec9f72f1b7a9bf0030eaba570cd1ae1504fa955c17d69",
+    "input_scope": "WHOLE_FACE",
+    "color_space": "RGB",
+    "exif_orientation_correction": true,
+    "input_width": 416,
+    "input_height": 416,
+    "channels": 3,
+    "resize_method": "cv2.INTER_LINEAR",
+    "resize_policy": "DIRECT_RESIZE",
+    "resize_before_float32_cast": true,
+    "input_dtype": "float32",
+    "input_range": [
+        0,
+        255
+    ],
+    "input_shape": [
+        1,
+        416,
+        416,
+        3
+    ],
+    "normalization": "INTERNAL_MODEL_ONLY",
+    "external_normalization": false,
+    "padding": false,
+    "clahe": false,
+    "face_segmentation": false,
+    "landmarks": false,
+    "helper_models": false,
+    "supported_input_interfaces": [
+        "IMAGE_FILE",
+        "RGB_UINT8_ARRAY",
+        "BGR_UINT8_ARRAY"
+    ],
+    "coordinate_reference": "EXIF_CORRECTED_ORIGINAL_IMAGE",
+    "invalid_input_policy": "RAISE_EXPLICIT_ERROR",
+    "face_presence_verified_by_preprocessing": false,
+    "clinical_image_quality_verified": false
+}

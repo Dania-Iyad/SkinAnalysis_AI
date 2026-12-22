@@ -1,0 +1,25 @@
+{
+  "original_approval_status": "ACCEPTED_WITH_DOCUMENTED_LIMITATIONS",
+  "original_lock_scope": "DEVELOPMENT_REFERENCE",
+  "original_startup_warnings": {
+    "runtime": "Error in sitecustomize; set PYTHONVERBOSE for traceback:\nModuleNotFoundError: No module named 'wrapt'",
+    "dependency_check": "Error in sitecustomize; set PYTHONVERBOSE for traceback:\nModuleNotFoundError: No module named 'wrapt'"
+  },
+  "original_strict_runtime_verification_passed": false,
+  "original_arm64_static_compatibility_passed": true,
+  "original_known_limitations": [
+    "ARM64 compatibility verified through pip dependency resolution, not physical execution.",
+    "Runtime imports and APIs passed on x86_64.",
+    "Original strict runtime verification remains False due to sitecustomize startup warning.",
+    "Missing wrapt warning observed during Python startup; exact origin not fully investigated.",
+    "LiteRT model inference has not yet been tested.",
+    "Raspberry Pi OS and camera system dependencies have not yet been verified.",
+    "Actual Raspberry Pi performance is unknown.",
+    "Training and deployment use different architectures and inference engines."
+  ],
+  "original_optional_face_detector": "YuNet",
+  "original_optional_landmarks": "LBF 68",
+  "helper_models_used_by_pigmentation": false,
+  "original_runtime_lock_modified": false,
+  "actual_raspberry_pi_tested": false
+}

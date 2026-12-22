@@ -1,0 +1,35 @@
+[
+  {
+    "threads": 1,
+    "images": 14,
+    "maximum_probability_difference": 0.0,
+    "total_mask_disagreement_pixels": 0,
+    "detection_agreement": 1.0,
+    "all_140_timed_detections_agree": true,
+    "repeatability_max_difference": 0.0,
+    "repeatability_detection_disagreements": 0,
+    "repeatability_mask_disagreement": 0
+  },
+  {
+    "threads": 2,
+    "images": 14,
+    "maximum_probability_difference": 0.0,
+    "total_mask_disagreement_pixels": 0,
+    "detection_agreement": 1.0,
+    "all_140_timed_detections_agree": true,
+    "repeatability_max_difference": 0.0,
+    "repeatability_detection_disagreements": 0,
+    "repeatability_mask_disagreement": 0
+  },
+  {
+    "threads": 4,
+    "images": 14,
+    "maximum_probability_difference": 0.0,
+    "total_mask_disagreement_pixels": 0,
+    "detection_agreement": 1.0,
+    "all_140_timed_detections_agree": true,
+    "repeatability_max_difference": 0.0,
+    "repeatability_detection_disagreements": 0,
+    "repeatability_mask_disagreement": 0
+  }
+]

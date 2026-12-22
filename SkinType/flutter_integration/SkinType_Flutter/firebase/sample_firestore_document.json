@@ -1,0 +1,23 @@
+{
+    "schemaVersion": 1,
+    "userId": "DEMO_USER_ID",
+    "createdAt": "2026-01-01T12:00:00Z",
+    "status": "partial",
+    "skinType": {
+        "skin_type": "oily",
+        "class_index": 2,
+        "confidence": 0.85,
+        "probabilities": {
+            "dry": 0.05,
+            "normal": 0.1,
+            "oily": 0.85
+        },
+        "model_variant": "float32",
+        "inference_ms": 2.5,
+        "clinically_validated": false
+    },
+    "acne": null,
+    "redness": null,
+    "pigmentation": null,
+    "recommendations": null
+}

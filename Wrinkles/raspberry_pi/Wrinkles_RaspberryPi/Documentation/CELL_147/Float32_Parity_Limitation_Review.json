@@ -1,0 +1,20 @@
+{
+  "images": 182,
+  "total_compared_pixels": 18636800,
+  "total_mask_disagreement_pixels": 2,
+  "binary_mask_pixel_agreement_pct": 99.99998926854396,
+  "maximum_probability_difference": 0.00029093027114868164,
+  "mean_probability_difference": 4.734195200558627e-08,
+  "pixels_exceeding_numerical_tolerance": 659,
+  "pixels_exceeding_numerical_tolerance_pct": 0.0035360147664835165,
+  "failed_numerical_images": 113,
+  "failed_functional_images": 2,
+  "detection_agreement": 1.0,
+  "mean_nonempty_mask_dice": 0.9999829105501131,
+  "formal_numerical_parity_passed": false,
+  "formal_functional_parity_passed": false,
+  "binary_detection_agreement_passed": true,
+  "discrepancy_cause_verified": false,
+  "possible_explanation": "Floating-point differences between Keras and TFLite execution kernels; not conclusively established.",
+  "acceptance_criteria_modified": false
+}

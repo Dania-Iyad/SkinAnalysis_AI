@@ -1,0 +1,45 @@
+SMART MIRROR — SKIN TYPE RASPBERRY PI PARITY TEST
+================================================
+
+PURPOSE
+Verify prediction consistency between Kaggle and Raspberry Pi
+using 30 identical images from the original independent test set.
+
+INSTRUCTIONS
+
+1. Extract this ZIP file.
+2. Activate the existing Smart Mirror virtual environment.
+3. Open a terminal inside the extracted test folder.
+4. Run:
+
+python run_pi_parity_test.py --package "/path/to/SmartMirror_SkinType_RaspberryPi_V1"
+
+Replace the example package path with the actual path to the
+original Raspberry Pi deployment package.
+
+Do not reinstall or update libraries.
+Do not change the model.
+Do not change preprocessing.
+Do not resize or edit the supplied images.
+
+OUTPUT FILES
+
+raspberry_pi_results/raspberry_pi_predictions.csv
+raspberry_pi_results/raspberry_pi_summary.json
+
+Send both files to the model development team.
+
+PASS CRITERIA
+
+- 30/30 prediction agreement.
+- Maximum probability difference <= 0.001.
+- Original model and preprocessing SHA256 verification.
+- Original image SHA256 verification.
+
+Exact input tensor hash agreement is recorded separately.
+Minor floating-point differences may occur across platforms.
+
+This test verifies deployment parity on the selected samples.
+It does not establish clinical accuracy or camera performance.
+
+Inference time measures interpreter.invoke() only.

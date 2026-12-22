@@ -1,0 +1,15 @@
+{
+  "user_authorization": "يس",
+  "authorization_context": "User explicitly accepted excluding Float16 and continuing with Float32 despite the documented formal parity limitations.",
+  "float32_experimental_continuation_authorized": true,
+  "float32_performance_evaluation_authorized": true,
+  "float32_hardware_verification_authorized": true,
+  "float16_deployment_excluded": true,
+  "formal_parity_failure_waived": false,
+  "original_acceptance_criteria_changed": false,
+  "training_authorized": false,
+  "threshold_retuning_authorized": false,
+  "preprocessing_modification_authorized": false,
+  "production_approved": false,
+  "deployment_approved": false
+}

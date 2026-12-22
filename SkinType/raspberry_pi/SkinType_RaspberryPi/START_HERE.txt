@@ -1,0 +1,87 @@
+SMART MIRROR — SKIN TYPE V1
+RASPBERRY PI QUICK START
+
+Target:
+Raspberry Pi 4
+Raspberry Pi OS 64-bit Trixie
+Python 3.13.x
+ARM64 / aarch64
+
+STEP 1 — Extract this ZIP.
+
+Open a terminal inside the extracted package folder.
+
+STEP 2 — Check the Raspberry Pi environment.
+
+uname -m
+python3 --version
+cat /etc/os-release
+
+Expected:
+aarch64
+Python 3.13.x
+VERSION_CODENAME=trixie
+
+STEP 3 — Verify package integrity.
+
+sha256sum -c SHA256SUMS.txt
+
+STEP 4 — Install required system dependencies.
+
+bash environment/install_system_dependencies.sh
+
+This step requires internet access and sudo.
+Additional system libraries may be required.
+
+STEP 5 — Install Python packages offline.
+
+bash environment/install.sh
+
+This creates a separate virtual environment.
+It also runs the environment and inference tests.
+
+STEP 6 — Test the camera using system Python.
+
+/usr/bin/python3 tests/test_camera.py
+
+STEP 7 — Capture an image.
+
+/usr/bin/python3 src/camera_capture.py --output captured_face.jpg
+
+Make sure the image is focused on facial skin.
+
+STEP 8 — Run the skin type model.
+
+.venv/bin/python src/skin_type_inference.py --image captured_face.jpg
+
+STEP 9 — Benchmark the models.
+
+.venv/bin/python tests/benchmark.py --iterations 100 --threads 1
+
+IMPORTANT:
+
+Use Float32 as the primary model.
+
+Do not install TensorFlow or MediaPipe.
+
+Do not install another OpenCV package.
+
+Do not install Picamera2 inside the model virtual environment.
+
+Camera code uses system Python.
+Model code uses the isolated virtual environment.
+
+Do not normalize the image externally.
+The model already contains internal preprocessing.
+
+Supported classes:
+dry, normal, oily.
+
+The model is experimental and not clinically validated.
+
+Physical Raspberry Pi testing is still required.
+
+If a command fails, stop and save the complete error output.
+Do not randomly upgrade or downgrade packages.
+
+See documentation/installation_guide.md for more details.

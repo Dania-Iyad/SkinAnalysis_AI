@@ -1,0 +1,28 @@
+{
+  "source_path": "/kaggle/input/datasets/daniaiyad/deployment-package/SmartMirror_SkinType_RaspberryPi_V1/SmartMirror_SkinType_RaspberryPi_V1",
+  "reference_file_hashes": {
+    "config/SmartMirror_Runtime_V1_LOCKED.json": "9259f2e3f35b5fd98776f16e9d26d8d533c73eb431d4317d8f651cdcdf4787e6",
+    "environment/WHEEL_SHA256SUMS.txt": "26f8c5f19696beacf2399ebb4fe4ad5309b07dc3d0fbf4a8d7b0ffbb9f494da8",
+    "environment/requirements_raspberry_pi.txt": "30f985aa9b628f90308079632ea6910ea14f2b3593be4d82d1f68ffd94d0d276",
+    "environment/requirements_raspberry_pi_hashed.txt": "c7e25c698a8e7018fe6eb4b5f242c8737d5a906ed3719bb3bce23756373c7741",
+    "environment/system_requirements.json": "dd1f65f821b39efe79e2d0932481d43833451b17d86f1774411e07b02418f418",
+    "environment/wheel_manifest.json": "6e15cc25b926ecec93c72a6aff6b7f7bfb8d42577bae485659d8a02f72d1db83"
+  },
+  "original_wheel_hashes": {
+    "ai_edge_litert-2.4.0-cp313-cp313-manylinux_2_27_aarch64.whl": "8b4b2ac6e9a79bf67f78d43d984791af41ff7cc92fc876eb1101ba675c35346f",
+    "backports_strenum-1.2.8-py3-none-any.whl": "fc297cb26971f7d5e15a478a06a78575197f81daea47975771b1aae996dcccf4",
+    "flatbuffers-25.12.19-py2.py3-none-any.whl": "7634f50c427838bb021c2d66a3d1168e9d199b0607e6329399f04846d42e20b4",
+    "ml_dtypes-0.7.0-cp313-cp313-manylinux_2_27_aarch64.manylinux_2_28_aarch64.whl": "9e0f30247d011782286f9f5b8b0a3fad3f4f945d2a92cb9964c68d566ed17878",
+    "numpy-2.1.3-cp313-cp313-manylinux_2_17_aarch64.manylinux2014_aarch64.whl": "c181ba05ce8299c7aa3125c27b9c2167bca4a4445b7ce73d5febc411ca692e43",
+    "opencv_contrib_python-4.14.0.94-cp37-abi3-manylinux_2_28_aarch64.whl": "20f1fc01919fd2116d4fc19d9656c9137d735acdccd64207ba302a17289e5d01",
+    "pillow-13.0.0-cp313-cp313-manylinux_2_27_aarch64.manylinux_2_28_aarch64.whl": "19b66ca0a4d25cc0200b381ce824c7ea090db61427315e73cfb05dbf1b35c369",
+    "protobuf-7.36.2-cp310-abi3-manylinux2014_aarch64.whl": "e11e1f0180583a2af89db6a2ecd9e8dc40aa6d2988ca175bfd0e6d12ea72d74e",
+    "tqdm-4.70.1-py3-none-any.whl": "c293e525e6fef9c20e8728fd4612df02a0aa31bb5fe91ecd93e123b1b7bffa73",
+    "typing_extensions-4.16.0-py3-none-any.whl": "481caa481374e813c1b176ada14e97f1f67a4539ce9cfeb3f350d78d6370c2e8"
+  },
+  "original_zip_sha256_verified": false,
+  "original_zip_crc_verified": false,
+  "original_zip_status": "ORIGINAL_ZIP_OR_SHA256_SIDECAR_UNAVAILABLE",
+  "reference_hashes_source": "CELL_152_RUNTIME_DISCOVERY",
+  "independent_original_archive_authenticity_verified": false
+}

@@ -1,0 +1,22 @@
+[
+  {
+    "orientation": 1,
+    "frozen_parity": true,
+    "orientation_correction_verified": true
+  },
+  {
+    "orientation": 3,
+    "frozen_parity": true,
+    "orientation_correction_verified": true
+  },
+  {
+    "orientation": 6,
+    "frozen_parity": true,
+    "orientation_correction_verified": true
+  },
+  {
+    "orientation": 8,
+    "frozen_parity": true,
+    "orientation_correction_verified": true
+  }
+]

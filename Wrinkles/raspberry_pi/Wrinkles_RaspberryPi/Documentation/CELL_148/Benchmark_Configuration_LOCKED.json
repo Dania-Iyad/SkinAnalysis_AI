@@ -1,0 +1,27 @@
+{
+  "model_path": "/kaggle/working/SmartMirror_AI/Wrinkles/04_Deployment/TFLite_Float32/CELL_143_Float32_Conversion_20261202T162938_516837Z/Wrinkles_V3_Experimental_Float32.tflite",
+  "model_sha256": "a413daf3847c803015983d5fde7163024c9be14229e02edd40378d2d701f416b",
+  "preprocessing_path": "/kaggle/working/SmartMirror_AI/Wrinkles/00_Research/DS21_Skin_Problem_MultiLabel/CELL_136_V3_Detection_Experimental_Freeze_20261202T153854_918448Z/Source/preprocessing.py",
+  "preprocessing_sha256": "2a60b14426e08d2a487295d614c9e1f2a2e361ffd6c7bef8d613b48b962919b9",
+  "selected_variant": "TFLITE_FLOAT32",
+  "threads": [
+    1,
+    2,
+    4
+  ],
+  "repeats_per_image": 10,
+  "warmup_runs_per_configuration": 10,
+  "seed": 42,
+  "expected_images": 14,
+  "expected_timed_inferences": 420,
+  "segmentation_threshold": 0.07000000029802322,
+  "minimum_foreground_pixels": 300,
+  "runtime_preference": "ai-edge-litert==2.4.0",
+  "allow_tensorflow_lite_fallback": true,
+  "install_or_modify_packages": false,
+  "fresh_process_per_thread_configuration": true,
+  "benchmark_device": "KAGGLE_CPU",
+  "actual_raspberry_pi_benchmark": false,
+  "training_performed": false,
+  "deployment_approved": false
+}

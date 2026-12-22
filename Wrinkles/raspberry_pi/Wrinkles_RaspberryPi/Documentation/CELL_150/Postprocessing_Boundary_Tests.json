@@ -1,0 +1,32 @@
+[
+  {
+    "foreground_pixels": 0,
+    "expected_detection": false,
+    "actual_detection": false,
+    "technical_wiar_pct": 0.0
+  },
+  {
+    "foreground_pixels": 299,
+    "expected_detection": false,
+    "actual_detection": false,
+    "technical_wiar_pct": 0.2919921875
+  },
+  {
+    "foreground_pixels": 300,
+    "expected_detection": true,
+    "actual_detection": true,
+    "technical_wiar_pct": 0.29296875
+  },
+  {
+    "foreground_pixels": 301,
+    "expected_detection": true,
+    "actual_detection": true,
+    "technical_wiar_pct": 0.2939453125
+  },
+  {
+    "foreground_pixels": 102400,
+    "expected_detection": true,
+    "actual_detection": true,
+    "technical_wiar_pct": 100.0
+  }
+]

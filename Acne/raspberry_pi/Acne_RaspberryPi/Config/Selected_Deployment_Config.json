@@ -1,0 +1,85 @@
+{
+    "candidate_id": "ACNE_EXPERIMENTAL_CELL58_V1",
+    "model_file": "Models/Acne_Experimental_Float32.tflite",
+    "model_format": "TFLITE_FLOAT32",
+    "model_sha256": "62c308e56f81fa10a60ec9f72f1b7a9bf0030eaba570cd1ae1504fa955c17d69",
+    "source_keras_sha256": "43d853c2deffa631a7c51f33e226d18875bb7bb72c43f56da957a714412372f0",
+    "input": {
+        "tensor_name": "whole_face_rgb",
+        "tensor_index": 0,
+        "shape": [
+            1,
+            416,
+            416,
+            3
+        ],
+        "dtype": "float32",
+        "color_space": "RGB",
+        "pixel_range": [
+            0,
+            255
+        ],
+        "whole_face": true,
+        "resize": "DIRECT_BILINEAR",
+        "exif_orientation_correction": true,
+        "padding": false,
+        "clahe": false,
+        "external_normalization": false,
+        "internal_model_preprocessing": true
+    },
+    "raw_outputs": {
+        "acne_logits": {
+            "tensor_name": "Identity",
+            "tensor_index": 295,
+            "shape": [
+                1,
+                3549,
+                1
+            ],
+            "dtype": "float32"
+        },
+        "box_regression": {
+            "tensor_name": "Identity_1",
+            "tensor_index": 300,
+            "shape": [
+                1,
+                3549,
+                4
+            ],
+            "dtype": "float32"
+        }
+    },
+    "postprocessing": {
+        "detection_threshold": 0.5,
+        "counting_threshold": 0.61,
+        "nms_iou_threshold": 0.1,
+        "fallback_enabled": true,
+        "fallback_policy": "RETAIN_HIGHEST_EXISTING_DETECTION_ELIGIBLE_BOX",
+        "artificial_count_cap": null,
+        "fabricated_boxes_allowed": false
+    },
+    "application_outputs": [
+        "acne_detected",
+        "acne_measure",
+        "acne_locations"
+    ],
+    "target_environment": {
+        "device": "Raspberry Pi 4",
+        "os": "Raspberry Pi OS Trixie 64-bit",
+        "architecture": "aarch64",
+        "python": "3.13.x",
+        "python_abi": "cp313",
+        "runtime": "LiteRT",
+        "runtime_version": "2.4.0",
+        "execution": "CPU"
+    },
+    "experimental_candidate": true,
+    "numerical_parity_verified": true,
+    "functional_parity_verified": true,
+    "actual_raspberry_pi_verified": false,
+    "final_model_approved": false,
+    "model_role": "EXPERIMENTAL_DEPLOYMENT_PRIMARY",
+    "model_size_bytes": 4131836,
+    "standalone_runtime_ready": false,
+    "independent_generalization_verified": false
+}

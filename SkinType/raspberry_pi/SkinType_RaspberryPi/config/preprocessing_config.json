@@ -1,0 +1,43 @@
+{
+    "version": "1.0",
+    "module": "preprocessing.py",
+    "module_sha256": "358524162015906bac090ee286148741fb515d9e5c838632c15bf23e6f3b70fd",
+    "image_type": "Face-focused facial skin image",
+    "file_decoder": "Pillow",
+    "file_exif_orientation_correction": true,
+    "supported_array_inputs": [
+        "RGB uint8",
+        "BGR uint8"
+    ],
+    "model_color_format": "RGB",
+    "cast_before_resize": true,
+    "resize_library": "OpenCV",
+    "resize_interpolation": "INTER_LINEAR",
+    "resize_type": "direct_resize",
+    "target_size": [
+        224,
+        224
+    ],
+    "input_shape": [
+        1,
+        224,
+        224,
+        3
+    ],
+    "input_dtype": "float32",
+    "input_pixel_range": [
+        0,
+        255
+    ],
+    "external_normalization": false,
+    "internal_model_preprocessing": true,
+    "padding": false,
+    "clahe": false,
+    "roi_segmentation": false,
+    "mediapipe": false,
+    "validation_samples": 259,
+    "numerical_parity_verified": true,
+    "bitwise_identity_required": false,
+    "real_camera_input_verified": false,
+    "raspberry_pi_verified": false
+}

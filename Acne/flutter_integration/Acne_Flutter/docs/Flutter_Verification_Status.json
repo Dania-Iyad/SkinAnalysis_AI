@@ -1,0 +1,11 @@
+{
+    "flutter_available_in_kaggle": false,
+    "dart_available_in_kaggle": false,
+    "dart_compilation_verified": false,
+    "flutter_unit_tests_prepared": 16,
+    "flutter_unit_tests_executed": 0,
+    "flutter_analyzer_verified": false,
+    "firebase_emulator_verified": false,
+    "live_firebase_integration_verified": false,
+    "status": "PENDING_OMAYMA_EXISTING_FLUTTER_PROJECT"
+}

@@ -1,0 +1,34 @@
+{
+    "schemaVersion": 1,
+    "status": "proposed_integration_contract",
+    "collectionPath": "users/{uid}/analyses/{analysisId}",
+    "fields": {
+        "schemaVersion": "integer",
+        "userId": "string",
+        "createdAt": "Firestore Timestamp",
+        "status": "partial | complete | failed",
+        "skinType": "map | null",
+        "acne": "map | null",
+        "redness": "map | null",
+        "pigmentation": "map | null",
+        "recommendations": "map | null"
+    },
+    "skinTypeFields": {
+        "skin_type": "dry | normal | oily",
+        "class_index": "integer",
+        "confidence": "number between 0 and 1",
+        "probabilities": {
+            "dry": "number between 0 and 1",
+            "normal": "number between 0 and 1",
+            "oily": "number between 0 and 1"
+        },
+        "model_variant": "float32 | float16",
+        "inference_ms": "non-negative number",
+        "clinically_validated": "boolean"
+    },
+    "writePolicy": "trusted authenticated backend",
+    "readPolicy": "authenticated document owner",
+    "unavailableResults": null,
+    "rawFaceImageStored": false,
+    "createdAtSource": "server timestamp"
+}

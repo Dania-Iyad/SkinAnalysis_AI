@@ -1,0 +1,15 @@
+sample_key,filename,file_preprocessing_exact_match,rgb_array_exact_match,bgr_camera_exact_match,maximum_absolute_difference,mean_absolute_difference,shape_valid,dtype_valid,finite,pixel_min,pixel_max,preprocessing_ms
+EXTERNAL_11.avif,11.avif,True,True,True,0.0,0.0,True,True,True,0.0,255.0,51.128515
+EXTERNAL_12.avif,12.avif,True,True,True,0.0,0.0,True,True,True,0.0,255.0,82.702972
+EXTERNAL_dry2.jpeg,dry2.jpeg,True,True,True,0.0,0.0,True,True,True,0.0,248.0800018310547,19.460568
+EXTERNAL_images (1).jpeg,images (1).jpeg,True,True,True,0.0,0.0,True,True,True,0.0,255.0,4.632824
+EXTERNAL_images.jpeg,images.jpeg,True,True,True,0.0,0.0,True,True,True,0.0,255.0,5.865545
+EXTERNAL_normal1.jpeg,normal1.jpeg,True,True,True,0.0,0.0,True,True,True,0.0,255.0,12.43595
+EXTERNAL_normal2.jpeg,normal2.jpeg,True,True,True,0.0,0.0,True,True,True,0.0,233.0,19.302256
+EXTERNAL_oily.avif,oily.avif,True,True,True,0.0,0.0,True,True,True,0.0,254.964111328125,10.313002
+EXTERNAL_w1.avif,w1.avif,True,True,True,0.0,0.0,True,True,True,0.0,241.162109375,16.287056
+EXTERNAL_w2.webp,w2.webp,True,True,True,0.0,0.0,True,True,True,0.0,254.82186889648438,5.703616
+EXTERNAL_w3.avif,w3.avif,True,True,True,0.0,0.0,True,True,True,0.0,246.3798065185547,26.012941
+EXTERNAL_w4.jpg,w4.jpg,True,True,True,0.0,0.0,True,True,True,0.0,254.31396484375,8.402055
+EXTERNAL_w5.jpg,w5.jpg,True,True,True,0.0,0.0,True,True,True,0.042724609375,254.6728515625,5.982477
+EXTERNAL_w6.jpeg,w6.jpeg,True,True,True,0.0,0.0,True,True,True,1.0408203601837158,254.37939453125,171.424057

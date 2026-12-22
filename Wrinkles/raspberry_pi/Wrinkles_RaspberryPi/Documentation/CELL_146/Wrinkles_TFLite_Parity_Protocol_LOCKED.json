@@ -1,0 +1,199 @@
+{
+  "protocol_id": "WRINKLES_TFLITE_PARITY_V1",
+  "status": "APPROVED_LOCKED",
+  "selected_candidate": "V3_EPOCH_002",
+  "evaluation_scope": {
+    "development_validation": {
+      "expected_images": 168,
+      "positive_manual_mask_images": 137,
+      "weak_negative_images": 31,
+      "confirmed_negative_images": 0,
+      "source_cell": 137,
+      "purpose": "TECHNICAL_PARITY"
+    },
+    "external_exploratory": {
+      "expected_images": 14,
+      "user_labeled_positive_images": 7,
+      "user_labeled_negative_images": 7,
+      "confirmed_negative_ground_truth": false,
+      "source_cell": 138,
+      "purpose": "TECHNICAL_REGRESSION_PARITY"
+    },
+    "expected_total_images": 182,
+    "expected_real_image_inferences": 546,
+    "variants": [
+      "KERAS_FLOAT32",
+      "TFLITE_FLOAT32",
+      "TFLITE_FLOAT16"
+    ],
+    "same_preprocessed_batch_for_all_variants": true,
+    "verify_source_image_hashes_before_inference": true,
+    "protected_test_set_allowed": false,
+    "new_dataset_required": false,
+    "fresh_independent_validation": false,
+    "augmentation_allowed": false,
+    "threshold_retuning_allowed": false
+  },
+  "acceptance_criteria": {
+    "status": "APPROVED_LOCKED",
+    "reference": "CURRENT_FROZEN_KERAS_CPU_OUTPUT",
+    "historical_cache_comparison": "SEPARATE_DIAGNOSTIC_ONLY",
+    "common_requirements": {
+      "all_expected_images_processed": true,
+      "all_outputs_finite": true,
+      "all_probabilities_in_range_0_1": true,
+      "output_shape": [
+        1,
+        320,
+        320,
+        1
+      ],
+      "output_dtype": "float32",
+      "detection_agreement_required": 1.0,
+      "no_threshold_changes": true,
+      "no_preprocessing_changes": true
+    },
+    "float32": {
+      "role": "PRIMARY",
+      "maximum_absolute_probability_difference": 0.0001,
+      "maximum_per_image_mean_absolute_difference": 1e-05,
+      "maximum_mask_disagreement_pixels_per_image": 0,
+      "maximum_foreground_count_difference": 0,
+      "detection_agreement_required": 1.0
+    },
+    "float16": {
+      "role": "ALTERNATIVE",
+      "maximum_absolute_probability_difference": 0.01,
+      "maximum_per_image_mean_absolute_difference": 0.0001,
+      "maximum_mask_disagreement_pixels_per_image": 20,
+      "maximum_foreground_count_difference": 10,
+      "minimum_nonempty_mask_dice": 0.98,
+      "detection_agreement_required": 1.0,
+      "compare_against_both_keras_and_float32": true,
+      "empty_empty_mask_dice": "REPORT_SEPARATELY_NOT_INCLUDED_IN_NONEMPTY_DICE"
+    },
+    "failure_policy": {
+      "record_all_failed_criteria": true,
+      "silently_relax_tolerances": false,
+      "modify_thresholds": false,
+      "retrain_model": false,
+      "automatically_approve_failed_variant": false,
+      "continue_diagnostics_after_failure": true
+    }
+  },
+  "metrics": {
+    "per_image": [
+      "maximum_absolute_probability_difference",
+      "mean_absolute_probability_difference",
+      "p99_absolute_probability_difference",
+      "p99_9_absolute_probability_difference",
+      "pixels_exceeding_numerical_tolerance",
+      "mask_disagreement_pixels",
+      "mask_dice",
+      "mask_iou",
+      "reference_foreground_pixels",
+      "candidate_foreground_pixels",
+      "absolute_foreground_count_difference",
+      "reference_experimental_wiar_pct",
+      "candidate_experimental_wiar_pct",
+      "absolute_wiar_difference_percentage_points",
+      "reference_experimental_detection",
+      "candidate_experimental_detection",
+      "detection_agreement",
+      "distance_from_detection_threshold_pixels"
+    ],
+    "comparisons": [
+      "KERAS_VS_FLOAT32",
+      "KERAS_VS_FLOAT16",
+      "FLOAT32_VS_FLOAT16"
+    ],
+    "aggregate_scopes": [
+      "DEVELOPMENT_VALIDATION",
+      "EXTERNAL_EXPLORATORY",
+      "ALL_IMAGES"
+    ],
+    "report_worst_case_images": true,
+    "report_all_detection_disagreements": true,
+    "report_threshold_boundary_cases": true,
+    "measurement_validation_claim_allowed": false,
+    "clinical_validation_claim_allowed": false
+  },
+  "model_registry": {
+    "keras": {
+      "architecture_path": "/kaggle/working/SmartMirror_AI/Wrinkles/00_Research/DS21_Skin_Problem_MultiLabel/CELL_136_V3_Detection_Experimental_Freeze_20261202T153854_918448Z/Frozen_Model/Architecture_Definition.json",
+      "architecture_sha256": "8d99bb3b2e989f4523a974b9ca1286f010b4a72fa2e89b622143f785276d389c",
+      "weights_path": "/kaggle/working/SmartMirror_AI/Wrinkles/00_Research/DS21_Skin_Problem_MultiLabel/CELL_136_V3_Detection_Experimental_Freeze_20261202T153854_918448Z/Frozen_Model/Wrinkles_V3_Detection_Experimental.weights.h5",
+      "weights_sha256": "f91f57877d6c13eea6d7de82f966bfce0c7ad2c0ee1f2d959dbd35dec0033231"
+    },
+    "float32": {
+      "path": "/kaggle/working/SmartMirror_AI/Wrinkles/04_Deployment/TFLite_Float32/CELL_143_Float32_Conversion_20261202T162938_516837Z/Wrinkles_V3_Experimental_Float32.tflite",
+      "sha256": "a413daf3847c803015983d5fde7163024c9be14229e02edd40378d2d701f416b",
+      "size_bytes": 4480176
+    },
+    "float16": {
+      "path": "/kaggle/working/SmartMirror_AI/Wrinkles/04_Deployment/TFLite_Float16/CELL_144_Float16_Conversion_20261202T163204_188104Z/Wrinkles_V3_Experimental_Float16.tflite",
+      "sha256": "f924734632876a638e6517bc4dae957a7a135ee35483e83bc7db4b547b32c757",
+      "size_bytes": 2339208
+    },
+    "preprocessing": {
+      "path": "/kaggle/working/SmartMirror_AI/Wrinkles/00_Research/DS21_Skin_Problem_MultiLabel/CELL_136_V3_Detection_Experimental_Freeze_20261202T153854_918448Z/Source/preprocessing.py",
+      "sha256": "2a60b14426e08d2a487295d614c9e1f2a2e361ffd6c7bef8d613b48b962919b9"
+    }
+  },
+  "input": {
+    "image_scope": "WHOLE_FACE",
+    "shape": [
+      1,
+      320,
+      320,
+      3
+    ],
+    "color_space": "RGB",
+    "dtype": "float32",
+    "pixel_range": [
+      0,
+      255
+    ],
+    "resize": "DIRECT_BILINEAR",
+    "external_normalization": false,
+    "internal_preprocessing": true
+  },
+  "output": {
+    "shape": [
+      1,
+      320,
+      320,
+      1
+    ],
+    "dtype": "float32",
+    "type": "WRINKLE_PROBABILITY_MAP",
+    "range": [
+      0,
+      1
+    ]
+  },
+  "segmentation_threshold": {
+    "exact_float32_value": 0.07000000029802322,
+    "display_value": 0.07,
+    "comparison": ">=",
+    "comparison_dtype": "float32",
+    "selected_on_validation": true,
+    "frozen": true
+  },
+  "detection_rule": {
+    "score": "PREDICTED_FOREGROUND_PIXEL_COUNT",
+    "minimum_foreground_pixels": 300,
+    "comparison": ">=",
+    "total_image_pixels": 102400,
+    "minimum_foreground_pct": 0.29296875,
+    "postprocessing": "NONE",
+    "frozen": true,
+    "validated": false
+  },
+  "previous_strict_cache_parity_failed": true,
+  "previous_failure_waived": false,
+  "real_image_inference_authorized": true,
+  "actual_raspberry_pi_verified": false,
+  "production_approved": false,
+  "deployment_approved": false
+}

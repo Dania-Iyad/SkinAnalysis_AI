@@ -1,0 +1,101 @@
+{
+  "status": "PASS_DEPLOYMENT_PREPROCESSING_PARITY",
+  "model": "V4_Epoch06_Float32",
+  "model_sha256": "ffeaa803bcb8b6d0743a146b4ef8eed3ff5f8242365de20a48c797f8cff2ee9a",
+  "configuration_sha256": "0ee264836db986749f5813d6a4f09c6424c95fae824c36146ee69ca879437af4",
+  "preprocessing_module_sha256": "21e996713edcc55722b6e3e6f900776a0a8429e0c2ecd96e17a18a51e8f13807",
+  "unit_tests": 11,
+  "unit_tests_passed": 11,
+  "validation_images": 254,
+  "external_images": 9,
+  "total_images": 263,
+  "parity_passed": 263,
+  "parity_failed": 0,
+  "execution_errors": 0,
+  "overall_results": {
+    "scope": "ALL_IMAGES",
+    "images": 263,
+    "execution_completed": 263,
+    "parity_passed": 263,
+    "parity_failed": 0,
+    "detection_agreements": 263,
+    "detection_disagreements": 0,
+    "input_mean_abs": {
+      "count": 263,
+      "mean": 4.482217280611576e-05,
+      "p95": 9.141154441749676e-05,
+      "max": 0.00014163885498419404
+    },
+    "input_max_abs": {
+      "count": 263,
+      "mean": 0.004355659049726711,
+      "p95": 0.008416748046874999,
+      "max": 0.012725830078125
+    },
+    "classification_max_abs": {
+      "count": 263,
+      "mean": 1.0359782250477454e-06,
+      "p95": 5.179643630981444e-06,
+      "max": 1.3172626495361328e-05
+    },
+    "segmentation_mean_abs": {
+      "count": 263,
+      "mean": 5.825586366459472e-07,
+      "p95": 1.7282317685385343e-06,
+      "max": 3.0239473289839225e-06
+    },
+    "segmentation_max_abs": {
+      "count": 263,
+      "mean": 1.8348945694277948e-05,
+      "p95": 4.928410053253172e-05,
+      "max": 0.00012734532356262207
+    },
+    "raw_mi_absolute_difference": {
+      "count": 263,
+      "mean": 3.6198975245219896e-05,
+      "p95": 0.0001987571158679654,
+      "max": 0.00030057375884950943
+    },
+    "gated_mi_absolute_difference": {
+      "count": 263,
+      "mean": 3.127705917538346e-05,
+      "p95": 0.00017983802387320195,
+      "max": 0.00030057375884950943
+    },
+    "preprocessing_ms": {
+      "count": 263,
+      "mean": 63.87677331942624,
+      "p95": 87.40911000022605,
+      "max": 1206.6608400018595
+    }
+  },
+  "tensorflow_required_on_pi": false,
+  "deployment_dependencies": [
+    "numpy",
+    "opencv-contrib-python",
+    "pillow"
+  ],
+  "deployment_resize_backend": "OpenCV INTER_LINEAR",
+  "reference_resize_backend": "TensorFlow bilinear",
+  "input_validation_implemented": true,
+  "quality_diagnostics_implemented": true,
+  "capture_quality_thresholds_validated": false,
+  "whole_face_suitability_verified": false,
+  "training_performed": false,
+  "model_modified": false,
+  "threshold_tuning_performed": false,
+  "held_out_test_images_opened": false,
+  "held_out_test_masks_opened": false,
+  "helper_models_used": false,
+  "external_normalization_used": false,
+  "locked_library_versions_modified": false,
+  "actual_litert_2_4_0_verified": false,
+  "unified_runtime_artifacts_verified": false,
+  "raspberry_pi_test_performed": false,
+  "measurement_validated": false,
+  "clinical_validation_performed": false,
+  "longitudinal_comparison_validated": false,
+  "production_approved": false,
+  "next_stage": "CELL_81_DEPLOYMENT_INFERENCE",
+  "duration_seconds": 42.77264165878296
+}

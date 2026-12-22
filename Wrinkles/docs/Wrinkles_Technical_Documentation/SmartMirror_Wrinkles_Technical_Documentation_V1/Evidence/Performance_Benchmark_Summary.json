@@ -1,0 +1,179 @@
+[
+  {
+    "threads": 1,
+    "runtime": "TENSORFLOW_LITE_FALLBACK",
+    "runtime_version": "2.21.0",
+    "preprocessing": {
+      "count": 140,
+      "min_ms": 3.938714,
+      "mean_ms": 29.611214314285714,
+      "median_ms": 14.4764165,
+      "p95_ms": 141.41889055,
+      "p99_ms": 166.70328674999982,
+      "max_ms": 173.80732,
+      "std_ms": 38.6360759523124
+    },
+    "invoke": {
+      "count": 140,
+      "min_ms": 19.277286,
+      "mean_ms": 20.573156642857143,
+      "median_ms": 20.550808,
+      "p95_ms": 21.739133799999998,
+      "p99_ms": 22.253119319999996,
+      "max_ms": 22.371856,
+      "std_ms": 0.6382687360208312
+    },
+    "inference_with_io": {
+      "count": 140,
+      "min_ms": 19.572088,
+      "mean_ms": 20.965938757142858,
+      "median_ms": 20.927304,
+      "p95_ms": 22.143956949999996,
+      "p99_ms": 22.645443379999996,
+      "max_ms": 22.802955,
+      "std_ms": 0.6493990555565406
+    },
+    "postprocessing_validation": {
+      "count": 140,
+      "min_ms": 0.202929,
+      "mean_ms": 0.24116861428571426,
+      "median_ms": 0.236365,
+      "p95_ms": 0.27569340000000003,
+      "p99_ms": 0.3449186599999993,
+      "max_ms": 0.463005,
+      "std_ms": 0.028245354184256246
+    },
+    "end_to_end": {
+      "count": 140,
+      "min_ms": 24.477356,
+      "mean_ms": 50.81832168571429,
+      "median_ms": 36.278967,
+      "p95_ms": 161.6675968,
+      "p99_ms": 187.97695151999986,
+      "max_ms": 194.532486,
+      "std_ms": 38.538859886361955
+    },
+    "initialization_ms": 40.855114,
+    "peak_process_rss_mib": 2818.78515625,
+    "interpreter_initialization_rss_delta_mib": 46.015625,
+    "throughput_images_per_second": 19.677942262330035
+  },
+  {
+    "threads": 2,
+    "runtime": "TENSORFLOW_LITE_FALLBACK",
+    "runtime_version": "2.21.0",
+    "preprocessing": {
+      "count": 140,
+      "min_ms": 4.181682,
+      "mean_ms": 29.845760585714288,
+      "median_ms": 15.285333000000001,
+      "p95_ms": 142.80311589999997,
+      "p99_ms": 165.58093451999997,
+      "max_ms": 172.996794,
+      "std_ms": 39.151583253463905
+    },
+    "invoke": {
+      "count": 140,
+      "min_ms": 10.908705,
+      "mean_ms": 13.543120714285715,
+      "median_ms": 11.9438775,
+      "p95_ms": 17.8874452,
+      "p99_ms": 18.294899819999998,
+      "max_ms": 18.955707,
+      "std_ms": 2.6358505169688815
+    },
+    "inference_with_io": {
+      "count": 140,
+      "min_ms": 11.210314,
+      "mean_ms": 13.951185314285715,
+      "median_ms": 12.358711,
+      "p95_ms": 18.288034999999997,
+      "p99_ms": 18.67702505,
+      "max_ms": 19.366078,
+      "std_ms": 2.639249606407549
+    },
+    "postprocessing_validation": {
+      "count": 140,
+      "min_ms": 0.208714,
+      "mean_ms": 0.2535956357142857,
+      "median_ms": 0.24417149999999999,
+      "p95_ms": 0.32592085,
+      "p99_ms": 0.3677796799999998,
+      "max_ms": 0.404406,
+      "std_ms": 0.03411523284215481
+    },
+    "end_to_end": {
+      "count": 140,
+      "min_ms": 16.316665,
+      "mean_ms": 44.05054153571429,
+      "median_ms": 29.6529035,
+      "p95_ms": 154.26205664999995,
+      "p99_ms": 177.16469239999998,
+      "max_ms": 184.933141,
+      "std_ms": 38.698936704042865
+    },
+    "initialization_ms": 39.520734,
+    "peak_process_rss_mib": 2818.78515625,
+    "interpreter_initialization_rss_delta_mib": 45.94921875,
+    "throughput_images_per_second": 22.701196515126675
+  },
+  {
+    "threads": 4,
+    "runtime": "TENSORFLOW_LITE_FALLBACK",
+    "runtime_version": "2.21.0",
+    "preprocessing": {
+      "count": 140,
+      "min_ms": 4.183062,
+      "mean_ms": 30.12520782857143,
+      "median_ms": 14.481994,
+      "p95_ms": 141.31090469999992,
+      "p99_ms": 167.75881199999986,
+      "max_ms": 178.670332,
+      "std_ms": 39.333662153387486
+    },
+    "invoke": {
+      "count": 140,
+      "min_ms": 8.690408,
+      "mean_ms": 10.250942371428572,
+      "median_ms": 9.787497,
+      "p95_ms": 13.512166849999996,
+      "p99_ms": 14.286001659999993,
+      "max_ms": 16.804824,
+      "std_ms": 1.2720745263303357
+    },
+    "inference_with_io": {
+      "count": 140,
+      "min_ms": 9.054418,
+      "mean_ms": 10.669217707142856,
+      "median_ms": 10.2296905,
+      "p95_ms": 13.935561849999996,
+      "p99_ms": 14.676886209999994,
+      "max_ms": 17.274082,
+      "std_ms": 1.2795659799171888
+    },
+    "postprocessing_validation": {
+      "count": 140,
+      "min_ms": 0.201875,
+      "mean_ms": 0.35504649285714285,
+      "median_ms": 0.377591,
+      "p95_ms": 0.46207295,
+      "p99_ms": 0.47707266999999987,
+      "max_ms": 0.484791,
+      "std_ms": 0.07583164219539196
+    },
+    "end_to_end": {
+      "count": 140,
+      "min_ms": 13.834426,
+      "mean_ms": 41.14947202857143,
+      "median_ms": 26.8434895,
+      "p95_ms": 151.8186845999999,
+      "p99_ms": 178.04544155999986,
+      "max_ms": 189.288911,
+      "std_ms": 39.133892316843074
+    },
+    "initialization_ms": 41.126212,
+    "peak_process_rss_mib": 2818.78515625,
+    "interpreter_initialization_rss_delta_mib": 46.03515625,
+    "throughput_images_per_second": 24.301648373657557
+  }
+]

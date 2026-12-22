@@ -1,0 +1,66 @@
+{
+  "public_result": {
+    "wrinkles_detected": null,
+    "wrinkles_measure": null,
+    "measurement_id": "WIAR_V1",
+    "measurement_unit": "percent_of_entire_image",
+    "result_status": "NOT_VALIDATED",
+    "model_version": "WRINKLES_V3_DETECTION_EXPERIMENTAL",
+    "model_variant": "TFLITE_FLOAT32",
+    "inference_ms": 25.666964,
+    "clinically_validated": false,
+    "longitudinally_validated": false
+  },
+  "private_experimental_result": {
+    "wrinkles_detected": null,
+    "wrinkles_measure": null,
+    "measurement_id": "WIAR_V1",
+    "measurement_unit": "percent_of_entire_image",
+    "result_status": "NOT_VALIDATED",
+    "model_version": "WRINKLES_V3_DETECTION_EXPERIMENTAL",
+    "model_variant": "TFLITE_FLOAT32",
+    "inference_ms": 23.685471,
+    "clinically_validated": false,
+    "longitudinally_validated": false,
+    "experimental_diagnostics": {
+      "experimental_wrinkles_detected": false,
+      "experimental_foreground_pixels": 0,
+      "experimental_wiar_pct": 0.0,
+      "result_status": "EXPERIMENTAL_NOT_VALIDATED",
+      "binary_detection_validated": false,
+      "measurement_validated": false,
+      "measurement_unit": "percent_of_entire_image",
+      "may_trigger_medical_recommendations": false,
+      "may_trigger_improvement_tracking": false
+    }
+  },
+  "invalid_input_result": {
+    "wrinkles_detected": null,
+    "wrinkles_measure": null,
+    "measurement_id": "WIAR_V1",
+    "measurement_unit": "percent_of_entire_image",
+    "result_status": "INVALID_INPUT",
+    "model_version": "WRINKLES_V3_DETECTION_EXPERIMENTAL",
+    "model_variant": "TFLITE_FLOAT32",
+    "inference_ms": null,
+    "clinically_validated": false,
+    "longitudinally_validated": false
+  },
+  "closed_interpreter_result": {
+    "wrinkles_detected": null,
+    "wrinkles_measure": null,
+    "measurement_id": "WIAR_V1",
+    "measurement_unit": "percent_of_entire_image",
+    "result_status": "INFERENCE_FAILED",
+    "model_version": "WRINKLES_V3_DETECTION_EXPERIMENTAL",
+    "model_variant": "TFLITE_FLOAT32",
+    "inference_ms": null,
+    "clinically_validated": false,
+    "longitudinally_validated": false
+  },
+  "synthetic_model_inferences": 2,
+  "real_image_inferences": 0,
+  "synthetic_postprocessing_boundary_tests": 5,
+  "invalid_model_output_tests": 6,
+  "full_integration_tests_pending": true
+}

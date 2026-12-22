@@ -1,0 +1,25 @@
+{
+    "schemaVersion": 1,
+    "classes": [
+        {
+            "index": 0,
+            "value": "dry",
+            "english": "Dry Skin",
+            "arabic": "بشرة جافة"
+        },
+        {
+            "index": 1,
+            "value": "normal",
+            "english": "Normal Skin",
+            "arabic": "بشرة عادية"
+        },
+        {
+            "index": 2,
+            "value": "oily",
+            "english": "Oily Skin",
+            "arabic": "بشرة دهنية"
+        }
+    ],
+    "combinationSupported": false,
+    "clinicallyValidated": false
+}

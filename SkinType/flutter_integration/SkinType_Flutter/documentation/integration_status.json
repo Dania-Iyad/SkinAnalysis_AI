@@ -1,0 +1,19 @@
+{
+    "packageVersion": "1.0",
+    "schemaVersion": 1,
+    "component": "Skin Type",
+    "firestoreSchemaProposed": true,
+    "dartSourceCreated": true,
+    "mockExamplesCreated": true,
+    "unitTestsCreated": true,
+    "dartCompilationVerified": false,
+    "flutterTestsExecuted": false,
+    "firebaseProjectConfigured": false,
+    "firebaseSecurityRulesTested": false,
+    "raspberryPiUploadImplemented": false,
+    "qrSessionAuthorizationImplemented": false,
+    "liveFirestoreIntegrationVerified": false,
+    "flutterApplicationIntegrationVerified": false,
+    "remainingModelsFinalized": false,
+    "productionReady": false
+}

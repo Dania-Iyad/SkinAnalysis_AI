@@ -1,0 +1,15 @@
+sample_key,filename,scope,dataset_id,source_path,source_sha256,label_status,reference_label,label_is_confirmed_negative
+EXTERNAL_11.avif,11.avif,EXTERNAL_EXPLORATORY,EXTERNAL_14,/kaggle/input/datasets/daniaiyad/esternal-test/11.avif,c3422a44201bdc724420af16a0713e320af36711d5a80f139245577184373488,USER_PROVIDED_LABEL,0,False
+EXTERNAL_12.avif,12.avif,EXTERNAL_EXPLORATORY,EXTERNAL_14,/kaggle/input/datasets/daniaiyad/esternal-test/12.avif,c2f603d6b4abdf9931c3696cc55f56e28797aaa1b55c89a77d9892d1c95ffd18,USER_PROVIDED_LABEL,0,False
+EXTERNAL_dry2.jpeg,dry2.jpeg,EXTERNAL_EXPLORATORY,EXTERNAL_14,/kaggle/input/datasets/daniaiyad/esternal-test/dry2.jpeg,8522f05a7d4cf0c28b357676dbc531edca171d9b844e5cf7e9dd9e34962b4674,USER_PROVIDED_LABEL,1,False
+EXTERNAL_images (1).jpeg,images (1).jpeg,EXTERNAL_EXPLORATORY,EXTERNAL_14,/kaggle/input/datasets/daniaiyad/esternal-test/images (1).jpeg,2641fcb57c3138de8b45a544fddd216296e08d7d7119dbfbef922f72b3f3519c,USER_PROVIDED_LABEL,0,False
+EXTERNAL_images.jpeg,images.jpeg,EXTERNAL_EXPLORATORY,EXTERNAL_14,/kaggle/input/datasets/daniaiyad/esternal-test/images.jpeg,5d9a43bd996d27dd4e0ab8efc058444784d3fd6fc87224eacce3a323712012ce,USER_PROVIDED_LABEL,0,False
+EXTERNAL_normal1.jpeg,normal1.jpeg,EXTERNAL_EXPLORATORY,EXTERNAL_14,/kaggle/input/datasets/daniaiyad/esternal-test/normal1.jpeg,847ea68063b86fbd8385a5fe8bfeb600bf6db00745c105a3456c00b5c075914a,USER_PROVIDED_LABEL,0,False
+EXTERNAL_normal2.jpeg,normal2.jpeg,EXTERNAL_EXPLORATORY,EXTERNAL_14,/kaggle/input/datasets/daniaiyad/esternal-test/normal2.jpeg,7365840b9f55f0628e548b5108170adf477a4c93d37ad1e25c2eaf689929a395,USER_PROVIDED_LABEL,0,False
+EXTERNAL_oily.avif,oily.avif,EXTERNAL_EXPLORATORY,EXTERNAL_14,/kaggle/input/datasets/daniaiyad/esternal-test/oily.avif,ec7e32750d67c86bd9678d6bbd97e71d305c58776215304831a2035867e66268,USER_PROVIDED_LABEL,0,False
+EXTERNAL_w1.avif,w1.avif,EXTERNAL_EXPLORATORY,EXTERNAL_14,/kaggle/input/datasets/daniaiyad/esternal-test/w1.avif,fe9818695f985f7c7782cc413cfef1b042ae9c351a3fb09cb29d134b759120ca,USER_PROVIDED_LABEL,1,False
+EXTERNAL_w2.webp,w2.webp,EXTERNAL_EXPLORATORY,EXTERNAL_14,/kaggle/input/datasets/daniaiyad/esternal-test/w2.webp,800a9776b8de3c16da784a8f11e11ea72d696d5027fe13687a7620baa839327f,USER_PROVIDED_LABEL,1,False
+EXTERNAL_w3.avif,w3.avif,EXTERNAL_EXPLORATORY,EXTERNAL_14,/kaggle/input/datasets/daniaiyad/esternal-test/w3.avif,00808697e9800c8212cc6fa1c490018628a3eaeea6ac0d513085ea83b4de04ee,USER_PROVIDED_LABEL,1,False
+EXTERNAL_w4.jpg,w4.jpg,EXTERNAL_EXPLORATORY,EXTERNAL_14,/kaggle/input/datasets/daniaiyad/esternal-test/w4.jpg,cf04ff5d742ee8d50486f64561c5f1191f33aaf49e9f4495f8118a0b76e8fee4,USER_PROVIDED_LABEL,1,False
+EXTERNAL_w5.jpg,w5.jpg,EXTERNAL_EXPLORATORY,EXTERNAL_14,/kaggle/input/datasets/daniaiyad/esternal-test/w5.jpg,cfd07e3a9791a2c0f3449ea3b8f0955cddcb051846daa042b06c0a8aadbc6b18,USER_PROVIDED_LABEL,1,False
+EXTERNAL_w6.jpeg,w6.jpeg,EXTERNAL_EXPLORATORY,EXTERNAL_14,/kaggle/input/datasets/daniaiyad/esternal-test/w6.jpeg,45f8212f229b74d9836d593e7be8eb33f1be992fd1db26c700aedb675d11f87a,USER_PROVIDED_LABEL,1,False

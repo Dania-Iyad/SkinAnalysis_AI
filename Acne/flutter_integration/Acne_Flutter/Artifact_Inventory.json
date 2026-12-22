@@ -1,0 +1,132 @@
+[
+    {
+        "relative_path": "README.md",
+        "size_bytes": 3505,
+        "sha256": "b84c0acdf42c566a25422e0d269e254ede0443a002d304690892fa49f1059965"
+    },
+    {
+        "relative_path": "START_HERE.md",
+        "size_bytes": 1954,
+        "sha256": "e5c7eaec24226201b52510812e60f9b08e903644b2ecc07d469e633703a9a2b8"
+    },
+    {
+        "relative_path": "config/Acne_Output_Contract.json",
+        "size_bytes": 1697,
+        "sha256": "db8aabc987c0633652508007813917b4bce8f36f5a9392508b64875fa3a025bc"
+    },
+    {
+        "relative_path": "config/Acne_Result_Schema.json",
+        "size_bytes": 751,
+        "sha256": "55918809262c1526156335817d6b53253021ac3d915847edeb7b26d2adcb0da9"
+    },
+    {
+        "relative_path": "config/Package_Metadata.json",
+        "size_bytes": 615,
+        "sha256": "b96e4898f47ef92034e225247c696ec7443a11fb4de7d0d00eb9127b40ff7bae"
+    },
+    {
+        "relative_path": "docs/Dependencies.md",
+        "size_bytes": 405,
+        "sha256": "46ed702d4ba3f2d14f3f91a97ce61de849ba9199faf7eb88fd6e743d6af9a8b3"
+    },
+    {
+        "relative_path": "docs/Flutter_Verification_Status.json",
+        "size_bytes": 387,
+        "sha256": "6499364b6b01df6ff699bfad42f970aee2bdc93077529e69f48bc1e1afd38970"
+    },
+    {
+        "relative_path": "docs/Integration_Checklist.md",
+        "size_bytes": 794,
+        "sha256": "b5ba73ff0bac8f2e1e742c4e49efda2a52758b26095dc68bd87b6ccc40198c36"
+    },
+    {
+        "relative_path": "examples/Example_Provenance.json",
+        "size_bytes": 320,
+        "sha256": "f48569745cce0834e98cd04b27ae2563a8d499c583c88c4ee3852e3c3a5d46c9"
+    },
+    {
+        "relative_path": "examples/acne_analysis_view.dart",
+        "size_bytes": 1462,
+        "sha256": "77748ab8a2cf50bb267945492a86858402bcdc5e571b87831c051f4ce5869f6b"
+    },
+    {
+        "relative_path": "examples/actual_negative_prediction.json",
+        "size_bytes": 79,
+        "sha256": "29b12746d525716081cbe37eb4043585888570066bf2aac49d037132ff05bf25"
+    },
+    {
+        "relative_path": "examples/actual_positive_prediction.json",
+        "size_bytes": 664,
+        "sha256": "b93cbfcaa362387acc0b85900fcec2fafaa347b3cc022382b22705cc30ca266e"
+    },
+    {
+        "relative_path": "examples/analysis_unavailable.json",
+        "size_bytes": 44,
+        "sha256": "4ba728864440e7625494c078e6621541f3e2cc52adbb72fa38396605084aa10e"
+    },
+    {
+        "relative_path": "examples/firestore_completed.json",
+        "size_bytes": 923,
+        "sha256": "bbba56871db01809e311586e5ce1254146d4400a8ff694c87a7c8b8e9cb8254f"
+    },
+    {
+        "relative_path": "examples/firestore_failed.json",
+        "size_bytes": 48,
+        "sha256": "914e3793c1494f2c94d68816cf1458fe37cdc0d58a864d3d26308056f9f11b53"
+    },
+    {
+        "relative_path": "examples/firestore_negative.json",
+        "size_bytes": 142,
+        "sha256": "74e7d1280e61c77f73ee43050ab3326f7814db49050239793b67ebea5c0c8892"
+    },
+    {
+        "relative_path": "examples/firestore_pending.json",
+        "size_bytes": 49,
+        "sha256": "9ef74b7bac9ad95f6ee8178b77a445b01f66a1e30bf0d50c70f27202fecf0c97"
+    },
+    {
+        "relative_path": "firebase/Firestore_Rules_Proposal.txt",
+        "size_bytes": 480,
+        "sha256": "ceb8856061fb25ce47d08d87c00bce260f996069df5c7a9ed68fb4e46be93b2c"
+    },
+    {
+        "relative_path": "firebase/Firestore_Schema_Proposal.json",
+        "size_bytes": 743,
+        "sha256": "77caa32288ae19880c2b2ed9cf3956760505fdb4e2e753eb247d6cc49494896c"
+    },
+    {
+        "relative_path": "firebase/Storage_Adapter.py",
+        "size_bytes": 1931,
+        "sha256": "92bd16abc42a644b88f7e52b466133498031776fa2acbc46751c8161feeda01f"
+    },
+    {
+        "relative_path": "lib/acne.dart",
+        "size_bytes": 163,
+        "sha256": "784070da01d9d937495630f354e6eceb579a2ba99e62dfb2db9740ffacbf6144"
+    },
+    {
+        "relative_path": "lib/models/acne_analysis_state.dart",
+        "size_bytes": 611,
+        "sha256": "a51e31b797178e1c284d6ea8db206f3b3ab3ff30cd5e16562d51f2d380db63de"
+    },
+    {
+        "relative_path": "lib/models/acne_result.dart",
+        "size_bytes": 4745,
+        "sha256": "3ebef696b01eccf6c192149475178ec1934904d14cd3979004da4a4a83bbc90d"
+    },
+    {
+        "relative_path": "lib/services/acne_firestore_service.dart",
+        "size_bytes": 3706,
+        "sha256": "7cddabb39a14dd754510b02aeaf67a3b01cbaf6d8c40da9033da3bec13035785"
+    },
+    {
+        "relative_path": "lib/widgets/acne_result_card.dart",
+        "size_bytes": 2091,
+        "sha256": "5e8390434f687c6f3f2cfc9e4c3562a089516d69675c077bc4f27f487a20377a"
+    },
+    {
+        "relative_path": "test/acne_result_test.dart",
+        "size_bytes": 3877,
+        "sha256": "4408df70222778d2561fd729d24d30d2ec702311f0db13e9eb7998740bdb2475"
+    }
+]

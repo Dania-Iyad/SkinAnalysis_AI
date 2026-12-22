@@ -1,0 +1,13 @@
+{
+    "skin_type": "dry",
+    "class_index": 0,
+    "confidence": 0.8,
+    "probabilities": {
+        "dry": 0.8,
+        "normal": 0.15,
+        "oily": 0.05
+    },
+    "model_variant": "float32",
+    "inference_ms": 2.5,
+    "clinically_validated": false
+}

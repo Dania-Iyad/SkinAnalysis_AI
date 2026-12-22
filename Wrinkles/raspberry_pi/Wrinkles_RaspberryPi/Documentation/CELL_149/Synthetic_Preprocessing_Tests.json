@@ -1,0 +1,146 @@
+[
+  {
+    "sample": "black",
+    "original_shape": [
+      480,
+      640,
+      3
+    ],
+    "output_shape": [
+      1,
+      320,
+      320,
+      3
+    ],
+    "output_dtype": "float32",
+    "frozen_preprocessing_exact": true,
+    "camera_preprocessing_exact": true,
+    "source_unchanged": true
+  },
+  {
+    "sample": "white",
+    "original_shape": [
+      480,
+      640,
+      3
+    ],
+    "output_shape": [
+      1,
+      320,
+      320,
+      3
+    ],
+    "output_dtype": "float32",
+    "frozen_preprocessing_exact": true,
+    "camera_preprocessing_exact": true,
+    "source_unchanged": true
+  },
+  {
+    "sample": "mid_gray",
+    "original_shape": [
+      480,
+      640,
+      3
+    ],
+    "output_shape": [
+      1,
+      320,
+      320,
+      3
+    ],
+    "output_dtype": "float32",
+    "frozen_preprocessing_exact": true,
+    "camera_preprocessing_exact": true,
+    "source_unchanged": true
+  },
+  {
+    "sample": "portrait",
+    "original_shape": [
+      640,
+      480,
+      3
+    ],
+    "output_shape": [
+      1,
+      320,
+      320,
+      3
+    ],
+    "output_dtype": "float32",
+    "frozen_preprocessing_exact": true,
+    "camera_preprocessing_exact": true,
+    "source_unchanged": true
+  },
+  {
+    "sample": "landscape",
+    "original_shape": [
+      480,
+      640,
+      3
+    ],
+    "output_shape": [
+      1,
+      320,
+      320,
+      3
+    ],
+    "output_dtype": "float32",
+    "frozen_preprocessing_exact": true,
+    "camera_preprocessing_exact": true,
+    "source_unchanged": true
+  },
+  {
+    "sample": "square",
+    "original_shape": [
+      320,
+      320,
+      3
+    ],
+    "output_shape": [
+      1,
+      320,
+      320,
+      3
+    ],
+    "output_dtype": "float32",
+    "frozen_preprocessing_exact": true,
+    "camera_preprocessing_exact": true,
+    "source_unchanged": true
+  },
+  {
+    "sample": "small_image",
+    "original_shape": [
+      64,
+      64,
+      3
+    ],
+    "output_shape": [
+      1,
+      320,
+      320,
+      3
+    ],
+    "output_dtype": "float32",
+    "frozen_preprocessing_exact": true,
+    "camera_preprocessing_exact": true,
+    "source_unchanged": true
+  },
+  {
+    "sample": "channel_order",
+    "original_shape": [
+      480,
+      640,
+      3
+    ],
+    "output_shape": [
+      1,
+      320,
+      320,
+      3
+    ],
+    "output_dtype": "float32",
+    "frozen_preprocessing_exact": true,
+    "camera_preprocessing_exact": true,
+    "source_unchanged": true
+  }
+]
